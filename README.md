@@ -18,17 +18,17 @@
 
 | 顶部(国家旗帜 + 状态徽章) | 48 队详细资料网格 |
 | --- | --- |
-| ![首页 hero](assets/screenshots/01-home-hero.png) | ![48 队网格](assets/screenshots/02-home-teams-grid.png) |
+| ![首页 hero](assets/screenshots/01-home-hero.jpg) | ![48 队网格](assets/screenshots/02-home-teams-grid.jpg) |
 
 ### 球队详情页(以法国为例)
 
 | 详情页 banner + 主帅 | 26 人完整名单(按位置分组) |
 | --- | --- |
-| ![法国详情](assets/screenshots/03-team-france.png) | ![26 人名单](assets/screenshots/04-team-squad.png) |
+| ![法国详情](assets/screenshots/03-team-france.jpg) | ![26 人名单](assets/screenshots/04-team-squad.jpg) |
 
 ### 12 组分组对阵
 
-![12 组分组](assets/screenshots/05-home-groups.png)
+![12 组分组](assets/screenshots/05-home-groups.jpg)
 
 ## 主要功能
 
@@ -137,17 +137,17 @@ A **zero-dependency**, pure-static 2026 FIFA World Cup (USA · Canada · Mexico)
 
 | Hero (floating flags + status badge) | 48-Team Detail Grid |
 | --- | --- |
-| ![Home hero](assets/screenshots/01-home-hero.png) | ![Teams grid](assets/screenshots/02-home-teams-grid.png) |
+| ![Home hero](assets/screenshots/01-home-hero.jpg) | ![Teams grid](assets/screenshots/02-home-teams-grid.jpg) |
 
 ### Team Detail Page (France as example)
 
 | Detail banner + coach | 26-player squad grouped by position |
 | --- | --- |
-| ![France detail](assets/screenshots/03-team-france.png) | ![26-player squad](assets/screenshots/04-team-squad.png) |
+| ![France detail](assets/screenshots/03-team-france.jpg) | ![26-player squad](assets/screenshots/04-team-squad.jpg) |
 
 ### 12-Group Draw
 
-![12 groups](assets/screenshots/05-home-groups.png)
+![12 groups](assets/screenshots/05-home-groups.jpg)
 
 ## Features
 

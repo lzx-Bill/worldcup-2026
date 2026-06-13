@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>球队详情 · 2026 世界杯</title>
+  <meta name="description" content="2026 世界杯各参赛队详情:26 人完整名单、教练、晋级之路、世界杯历史。" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link rel="stylesheet" href="./styles/custom.css" />
+</head>
+<body class="bg-mesh">
+
+  <!-- 顶部红色免责条 -->
+  <div class="disclaimer-bar disclaimer-bar-fixed" id="disclaimerBar">
+    <span class="disclaimer-icon">⚠️</span>
+    <div>
+      <strong>信息以 FIFA 官方为准</strong> · 本页球员信息基于 2026 年 5-6 月各国官方公布的 26 人名单(2026 新规)。如发现错误,<a href="./data/teams.json" target="_blank" class="underline">查看 JSON 数据源</a> 或 <a href="index.html" class="underline">返回首页</a>。
+    </div>
+    <button class="disclaimer-close" onclick="document.getElementById('disclaimerBar').remove()" aria-label="关闭">✕</button>
+  </div>
+
+  <!-- 简化侧边导航 -->
+  <nav class="side-nav" id="sideNav" aria-label="页面导航">
+    <a href="#" data-target="back" id="backNavLink"><span class="nav-icon">🔙</span><span class="nav-text">返回</span></a>
+    <a href="#banner" data-target="banner"><span class="nav-icon">🏁</span><span class="nav-text">队名</span></a>
+    <a href="#coach" data-target="coach"><span class="nav-icon">👔</span><span class="nav-text">教练</span></a>
+    <a href="#squad" data-target="squad"><span class="nav-icon">👥</span><span class="nav-text">名单</span></a>
+  </nav>
+
+  <!-- 加载状态 / 错误状态 -->
+  <div id="loading" class="state-message">
+    <div class="spinner"></div>
+    <p>正在加载球队数据…</p>
+  </div>
+
+  <div id="errorState" class="state-message" style="display:none;">
+    <div class="error-icon">❌</div>
+    <h2>未找到该球队</h2>
+    <p id="errorDetail">请检查 URL 中的球队代码是否正确。</p>
+    <a href="#" class="back-link" id="backErrorLink">← 返回</a>
+    <a href="#" class="back-link" id="backHomeAlt" style="display:none; margin-left:0.75rem;">前往首页</a>
+  </div>
+
+  <main id="mainContent" style="display:none;">
+    <!-- Hero banner -->
+    <section id="banner" class="team-banner">
+      <div class="banner-bg"></div>
+      <div class="banner-inner">
+      <a href="#" class="back-btn" id="backBtn">← 返回</a>
+        <div class="banner-content">
+          <div class="banner-flag" id="teamFlag">🏳️</div>
+          <div class="banner-info">
+            <div class="banner-meta">
+              <span class="banner-conf" id="teamConf">—</span>
+              <span class="banner-fav" id="teamFav" style="display:none;">⭐ 夺冠热门</span>
+            </div>
+            <h1 class="banner-name" id="teamName">加载中…</h1>
+            <div class="banner-tags">
+              <span class="banner-tag">FIFA 排名 <strong id="teamRank">—</strong></span>
+              <span class="banner-tag" id="teamGroupTag">分组 <strong id="teamGroup">—</strong></span>
+              <span class="banner-tag" id="teamSquadCountTag">名单 <strong id="teamSquadCount">—</strong></span>
+            </div>
+            <p class="banner-history" id="teamHistory">—</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-6 py-12">
+
+      <!-- 主帅 + 晋级之路 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+        <div id="coach" class="tip-card" data-aos="fade-up">
+          <h4>👔 主帅</h4>
+          <div class="coach-block" id="coachBlock">加载中…</div>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🛫 晋级之路</h4>
+          <p id="teamQualifying" class="team-qualifying">—</p>
+          <h4 class="mt-6">⭐ 关键球星</h4>
+          <div id="teamKeyPlayers" class="flex flex-wrap gap-2 mt-2"></div>
+        </div>
+      </div>
+
+      <!-- 26 人完整名单 -->
+      <div id="squad" data-aos="fade-up">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+          <h2 class="text-2xl md:text-3xl font-bold">
+            📋 26 人完整名单
+          </h2>
+          <div class="text-sm text-gray-500" id="squadNote">—</div>
+        </div>
+
+        <div id="squadContent"></div>
+      </div>
+
+      <!-- 来源 -->
+      <div class="mt-12 text-xs text-gray-500" id="sourcesBlock">
+        <strong>数据来源:</strong> <span id="teamSources">—</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-500 text-sm">
+      2026 美加墨世界杯专题 · <a href="#" id="footerBackLink">返回</a> · 数据以 FIFA 官方为准
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./scripts/team.js"></script>
+</body>
+</html>

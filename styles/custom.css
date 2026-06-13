@@ -1,0 +1,1376 @@
+/* ===========================================================
+ * 2026 美加墨世界杯 — 自定义样式
+ * 品牌色:FIFA 蓝 + 红色 + 金色
+ * =========================================================== */
+
+:root {
+  --fifa-blue: #326295;
+  --fifa-red: #D10429;
+  --fifa-gold: #F5C518;
+  --bg-dark: #0a0e1a;
+  --bg-card: #111827;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 24px rgba(245, 197, 24, 0.25);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+               "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ============ 渐变背景层 ============ */
+.bg-mesh {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(50, 98, 149, 0.35) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 30%, rgba(209, 4, 41, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 100%, rgba(245, 197, 24, 0.18) 0%, transparent 50%),
+    var(--bg-dark);
+  position: relative;
+}
+
+.bg-mesh::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============ Hero 区域 ============ */
+.hero-title {
+  background: linear-gradient(135deg, #fff 0%, #F5C518 50%, #D10429 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  background: rgba(209, 4, 41, 0.15);
+  border: 1px solid rgba(209, 4, 41, 0.5);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: #ff8a99;
+  font-weight: 500;
+}
+
+.status-badge .pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--fifa-red);
+  box-shadow: 0 0 0 0 rgba(209, 4, 41, 0.7);
+  animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(209, 4, 41, 0.7); }
+  70%  { box-shadow: 0 0 0 12px rgba(209, 4, 41, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(209, 4, 41, 0); }
+}
+
+/* 浮动国旗 */
+.flag-orbit {
+  position: absolute;
+  font-size: 3.5rem;
+  opacity: 0.4;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-30px) rotate(8deg); }
+}
+
+/* ============ 数据卡片 ============ */
+.stat-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(245, 197, 24, 0.08), transparent);
+  transition: left 0.8s;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(245, 197, 24, 0.4);
+  box-shadow: var(--shadow-glow);
+}
+
+.stat-card:hover::before { left: 100%; }
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--fifa-gold), #fff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+/* ============ 赛制图解 ============ */
+.bracket-stage {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.bracket-stage .stage-num {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--fifa-gold);
+}
+
+.bracket-stage .stage-name {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.bracket-arrow {
+  color: var(--fifa-gold);
+  font-size: 1.5rem;
+  align-self: center;
+}
+
+/* ============ 比赛卡片 ============ */
+.match-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.match-card.live {
+  border-color: var(--fifa-red);
+  box-shadow: 0 0 0 1px var(--fifa-red), 0 0 30px rgba(209, 4, 41, 0.3);
+}
+
+.match-card.live::before {
+  content: "LIVE";
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--fifa-red);
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  animation: pulse-bg 1.6s infinite;
+}
+
+@keyframes pulse-bg {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+.match-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(245, 197, 24, 0.4);
+}
+
+.match-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.match-teams {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.team-flag { font-size: 2.5rem; }
+.team-name { font-weight: 600; font-size: 1rem; }
+
+.score {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--fifa-gold);
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+}
+
+.score.vs { color: var(--text-muted); font-size: 1.2rem; }
+
+.match-status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.match-status.live {
+  background: rgba(209, 4, 41, 0.15);
+  color: #ff6b78;
+  border: 1px solid rgba(209, 4, 41, 0.4);
+}
+.match-status.finished {
+  background: rgba(156, 163, 175, 0.15);
+  color: #9ca3af;
+  border: 1px solid rgba(156, 163, 175, 0.3);
+}
+.match-status.upcoming {
+  background: rgba(50, 98, 149, 0.15);
+  color: #6ea8d6;
+  border: 1px solid rgba(50, 98, 149, 0.4);
+}
+
+.match-scorers {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-top: 0.75rem;
+  line-height: 1.5;
+}
+
+/* ============ 城市卡片 ============ */
+.city-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  transition: all 0.3s ease;
+  border-left: 4px solid var(--fifa-blue);
+}
+
+.city-card:hover {
+  transform: translateX(4px);
+  border-left-color: var(--fifa-gold);
+}
+
+.city-card.us      { border-left-color: #1d4ed8; }
+.city-card.mexico  { border-left-color: #16a34a; }
+.city-card.canada  { border-left-color: #dc2626; }
+
+.city-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.city-stadium {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.city-meta {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.city-tag {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.5rem;
+  background: rgba(255,255,255,0.06);
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+/* ============ 球队速览 ============ */
+.confederation-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.confederation-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--fifa-gold);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.5rem;
+}
+
+.team-pill {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border-subtle);
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.team-pill:hover {
+  background: rgba(245, 197, 24, 0.1);
+  border-color: var(--fifa-gold);
+}
+
+/* ============ 中国队专题 ============ */
+.china-card {
+  background: linear-gradient(135deg, #de2910 0%, #a01810 100%);
+  border-radius: 1rem;
+  padding: 2rem;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.china-card::before {
+  content: "🇨🇳";
+  position: absolute;
+  right: -20px;
+  bottom: -40px;
+  font-size: 12rem;
+  opacity: 0.15;
+}
+
+.china-card .china-stat {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #F5C518;
+}
+
+.china-card .china-stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ============ 旅行贴士 ============ */
+.tip-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.tip-card h4 {
+  color: var(--fifa-gold);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tip-card ul {
+  list-style: none;
+  padding: 0;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.tip-card li::before {
+  content: "▸ ";
+  color: var(--fifa-gold);
+}
+
+/* ============ Footer ============ */
+footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 2rem 0;
+  margin-top: 4rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+footer .data-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: #4ade80;
+}
+
+footer .data-refresh .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  animation: pulse 1.6s infinite;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width: 640px) {
+  .stat-number { font-size: 2.5rem; }
+  .team-flag   { font-size: 2rem; }
+  .score       { font-size: 1.5rem; }
+  .hero-title  { font-size: 2.5rem !important; }
+}
+
+/* ============ 侧边导航栏(右侧文字条,常驻) ============ */
+.side-nav {
+  position: fixed;
+  right: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.4rem;
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  min-width: 88px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.side-nav::-webkit-scrollbar { width: 4px; }
+.side-nav::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 2px; }
+
+.side-nav .nav-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  padding: 0.25rem 0.5rem 0.4rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.side-nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border-radius: 0.4rem;
+  transition: all 0.2s ease;
+  position: relative;
+  white-space: nowrap;
+}
+
+.side-nav a .nav-icon {
+  font-size: 0.95rem;
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.side-nav a .nav-text { flex: 1; }
+
+.side-nav a:hover {
+  background: rgba(245, 197, 24, 0.1);
+  color: var(--text-primary);
+  transform: translateX(-2px);
+}
+
+.side-nav a.active {
+  background: rgba(245, 197, 24, 0.18);
+  color: var(--fifa-gold);
+  font-weight: 600;
+}
+
+.side-nav a.active::before {
+  content: "";
+  position: absolute;
+  left: -0.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 60%;
+  background: var(--fifa-gold);
+  border-radius: 0 2px 2px 0;
+}
+
+/* 给主内容让出右侧空间 */
+@media (min-width: 1024px) {
+  main, header { padding-right: 120px; }
+}
+
+/* 平板/手机:导航缩小到屏幕窄时折叠为图标 + 文字 */
+@media (max-width: 1023px) {
+  .side-nav {
+    right: 0.5rem;
+    min-width: auto;
+    padding: 0.5rem 0.3rem;
+  }
+  .side-nav .nav-label { display: none; }
+  .side-nav a { padding: 0.4rem 0.4rem; }
+  .side-nav a .nav-text { display: none; }
+  .side-nav a .nav-icon { font-size: 1.1rem; width: auto; }
+  main, header { padding-right: 60px; }
+}
+
+@media (max-width: 640px) {
+  .side-nav { display: none; }
+}
+
+/* ============ 分组卡 (A-L 组) ============ */
+.group-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.group-card:hover {
+  border-color: var(--fifa-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, rgba(50, 98, 149, 0.3), rgba(209, 4, 41, 0.2));
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.group-letter {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--fifa-gold);
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.3);
+  border-radius: 0.4rem;
+}
+
+.group-conf {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-align: right;
+  line-height: 1.3;
+  max-width: 60%;
+}
+
+.group-teams {
+  padding: 0.5rem 0;
+}
+
+.group-team {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.group-team:last-child { border-bottom: none; }
+
+.gt-flag  { font-size: 1.3rem; text-align: center; }
+.gt-name  { color: var(--text-primary); }
+.gt-rank  { font-size: 0.7rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+/* ============ 积分榜 ============ */
+.standings-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.standings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.standings-group {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--fifa-gold);
+}
+
+.standings-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-table th {
+  color: var(--text-muted);
+  font-weight: 500;
+  padding: 0.4rem 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.standings-table th.text-left { text-align: left; }
+
+.standings-table th.pts { color: var(--fifa-gold); }
+
+.standings-table td {
+  padding: 0.5rem 0.25rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.standings-table td.rank {
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.standings-table td.team-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: left;
+  padding-left: 0.5rem;
+  white-space: nowrap;
+}
+
+.standings-table td.team-cell .t-flag { font-size: 1.1rem; }
+
+.standings-table td.pts {
+  font-weight: 900;
+  color: var(--fifa-gold);
+  font-size: 0.95rem;
+}
+
+.standings-table td.pos { color: #4ade80; }
+.standings-table td.neg { color: #ff6b78; }
+
+.standings-table tr.qualify td.rank {
+  color: var(--fifa-gold);
+}
+
+.standings-table tr.qualify {
+  background: linear-gradient(90deg, rgba(245, 197, 24, 0.08) 0%, transparent 100%);
+}
+
+.standings-legend {
+  margin-top: 0.75rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* ============ 夺冠热门 ============ */
+.favorite-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  position: relative;
+  transition: all 0.3s;
+}
+
+.favorite-card::before {
+  content: "⭐";
+  position: absolute;
+  top: -8px;
+  right: 12px;
+  font-size: 1.2rem;
+}
+
+.favorite-card:hover {
+  border-color: var(--fifa-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(245, 197, 24, 0.15);
+}
+
+.favorite-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.favorite-rank {
+  font-size: 0.7rem;
+  background: var(--fifa-gold);
+  color: #000;
+  font-weight: 900;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favorite-flag { font-size: 2rem; }
+
+.favorite-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.favorite-meta {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.favorite-odds {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+.favorite-odds strong { color: var(--fifa-gold); font-size: 1rem; }
+
+.favorite-stars {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.favorite-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ============ 中国队关键战役 ============ */
+.china-match {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.china-match-date {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.6);
+}
+
+.china-match-opp {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 0.2rem 0;
+}
+
+.china-match-result {
+  font-size: 0.85rem;
+  color: var(--fifa-gold);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.china-match-note {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.4;
+}
+
+/* ============ 历史与纪录 ============ */
+.title-bar-row {
+  display: grid;
+  grid-template-columns: 24px 70px 1fr 50px;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  padding: 0.3rem 0;
+}
+
+.title-bar-rank {
+  color: var(--text-muted);
+  font-weight: 700;
+  text-align: center;
+}
+
+.title-bar-name { color: var(--text-primary); font-weight: 500; }
+
+.title-bar-track {
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.title-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--fifa-gold), var(--fifa-red));
+  border-radius: 4px;
+  transition: width 0.8s ease;
+}
+
+.title-bar-count {
+  color: var(--fifa-gold);
+  font-weight: 700;
+  text-align: right;
+}
+
+.record-item {
+  background: rgba(245, 197, 24, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.2);
+  border-radius: 0.5rem;
+  padding: 0.85rem;
+}
+
+.record-title {
+  font-weight: 700;
+  color: var(--fifa-gold);
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.record-detail {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* ============ 票务与转播 ============ */
+.phase-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.phase-row.phase-done {
+  background: rgba(255,255,255,0.04);
+  opacity: 0.6;
+}
+
+.phase-row.phase-active {
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.phase-status {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin-top: 0.15rem;
+}
+
+.phase-done  .phase-status { background: rgba(156,163,175,0.2); color: #9ca3af; }
+.phase-active .phase-status { background: #22c55e; color: #000; }
+.phase-future .phase-status { background: rgba(50,98,149,0.3); color: #93c5fd; }
+
+.phase-name { font-weight: 600; font-size: 0.9rem; }
+.phase-date { font-size: 0.75rem; color: var(--text-muted); }
+
+.broadcast-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+}
+
+.broadcast-row:last-child { border-bottom: none; }
+
+.broadcast-region {
+  color: var(--fifa-gold);
+  font-weight: 700;
+}
+
+.broadcast-plats { color: var(--text-secondary); }
+
+/* ============ 旅行贴士列表(原样式被 .tip-card ul 覆盖,新增适配) ============ */
+.tip-card ul li {
+  padding: 0.15rem 0;
+}
+
+/* ============ 球队详情卡(主页入口) ============ */
+.disclaimer-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  max-width: 64rem;
+  margin: 1.5rem auto 0;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, rgba(245, 197, 24, 0.12), rgba(209, 4, 41, 0.08));
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  border-radius: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.disclaimer-bar .disclaimer-icon { font-size: 1.2rem; flex-shrink: 0; }
+.disclaimer-bar a { color: var(--fifa-gold); }
+
+.disclaimer-bar-fixed {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  max-width: 100%;
+  border-radius: 0;
+  margin: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.disclaimer-close {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 0 0.5rem;
+}
+.disclaimer-close:hover { color: var(--fifa-gold); }
+
+.team-grid-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.25rem 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.team-grid-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--fifa-gold);
+  box-shadow: 0 8px 20px rgba(245, 197, 24, 0.15);
+  background: linear-gradient(145deg, rgba(245, 197, 24, 0.05), transparent);
+}
+
+.team-grid-flag {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.team-fav {
+  font-size: 1rem;
+  filter: drop-shadow(0 0 4px rgba(245, 197, 24, 0.6));
+}
+
+.team-grid-name {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.team-grid-meta {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.4rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.team-grid-meta span { white-space: nowrap; }
+
+.team-grid-coach {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.team-badge {
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.team-badge-ok {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.team-badge-pending {
+  background: rgba(245, 197, 24, 0.1);
+  color: var(--fifa-gold);
+  border: 1px solid rgba(245, 197, 24, 0.3);
+}
+
+/* ============ 详情页(team.html) ============ */
+.state-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  color: var(--text-secondary);
+  gap: 1rem;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--fifa-gold);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-icon { font-size: 4rem; }
+.back-link { color: var(--fifa-gold); text-decoration: underline; }
+
+/* Hero banner */
+.team-banner {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.banner-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(50, 98, 149, 0.4), rgba(209, 4, 41, 0.3));
+  z-index: 0;
+}
+
+.banner-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.banner-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 80rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 2.5rem 8rem;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.back-btn:hover { color: var(--fifa-gold); }
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.banner-flag {
+  font-size: 7rem;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.5));
+}
+
+.banner-name {
+  font-size: 3rem;
+  font-weight: 900;
+  margin: 0.3rem 0 0.6rem;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #fff 0%, #F5C518 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.banner-meta {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.banner-conf { color: var(--text-muted); }
+.banner-fav {
+  background: rgba(245, 197, 24, 0.2);
+  color: var(--fifa-gold);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+}
+
+.banner-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.banner-tag {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border-subtle);
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+.banner-tag strong { color: var(--text-primary); }
+
+.banner-history {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+  max-width: 36rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .banner-inner { padding: 2rem 1.5rem 2rem 4.5rem; }
+  .banner-flag  { font-size: 4.5rem; }
+  .banner-name  { font-size: 2rem; }
+}
+
+/* 主帅卡 */
+.coach-block {
+  margin-top: 0.5rem;
+}
+
+.coach-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--fifa-gold);
+  margin-bottom: 0.5rem;
+}
+
+.coach-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+
+.coach-meta strong { color: var(--text-primary); }
+
+.coach-style {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.coach-style strong { color: var(--text-secondary); }
+
+.team-qualifying {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+}
+
+.key-player-pill {
+  display: inline-block;
+  background: rgba(245, 197, 24, 0.1);
+  color: var(--fifa-gold);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+}
+
+/* 26 人名单 */
+.squad-section {
+  margin-bottom: 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.squad-section-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.pos-badge {
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  color: #000;
+  letter-spacing: 0.05em;
+}
+.pos-GK { background: #F5C518; }
+.pos-DF { background: #60a5fa; }
+.pos-MF { background: #4ade80; }
+.pos-FW { background: #f87171; }
+
+.pos-cn {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.pos-count {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.squad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.5rem;
+}
+
+.squad-player {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  grid-template-rows: auto auto;
+  gap: 0 0.5rem;
+  padding: 0.6rem 0.75rem;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+
+.squad-player:hover {
+  background: rgba(245, 197, 24, 0.08);
+  border-color: rgba(245, 197, 24, 0.3);
+}
+
+.squad-player.is-captain {
+  border-color: var(--fifa-gold);
+  background: linear-gradient(135deg, rgba(245, 197, 24, 0.12), rgba(255,255,255,0.03));
+}
+
+.sp-number {
+  grid-row: 1 / 3;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--fifa-gold);
+  text-align: center;
+  align-self: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.squad-player.is-captain .sp-number { color: var(--fifa-gold); }
+
+.sp-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.sp-cap {
+  color: var(--fifa-gold);
+  font-weight: 700;
+}
+
+.sp-club {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* 名单空状态 */
+.squad-empty {
+  background: var(--bg-card);
+  border: 1px dashed rgba(245, 197, 24, 0.3);
+  border-radius: 0.75rem;
+  padding: 3rem 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.squad-empty .empty-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+.squad-empty h3 { color: var(--fifa-gold); margin-bottom: 0.5rem; }
+.squad-empty code { background: rgba(255,255,255,0.05); padding: 0.1rem 0.3rem; border-radius: 3px; }

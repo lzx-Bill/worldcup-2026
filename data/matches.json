@@ -1,0 +1,412 @@
+{
+  "lastUpdated": "2026-06-13T10:00:00+08:00",
+  "currentStage": "小组赛第 1 轮",
+  "tournament": {
+    "name": "2026 国际足联世界杯",
+    "edition": "第 23 届",
+    "hostCountries": ["美国", "加拿大", "墨西哥"],
+    "dates": "2026-06-11 至 2026-07-19",
+    "durationDays": 39,
+    "teams": 48,
+    "matches": 104,
+    "venues": 16,
+    "groups": 12,
+    "groupSize": 4,
+    "qualifiedFromGroup": "每组前 2 + 8 个成绩最好的小组第 3 = 32 强",
+    "format": "12 个小组 × 4 队 → 32 强淘汰赛 → 16 强 → 8 强 → 半决赛 → 决赛"
+  },
+  "groups": [
+    { "name": "A", "teams": [
+      { "name": "墨西哥", "flag": "🇲🇽", "confederation": "中北美", "rank": 15, "fifaCode": "MEX" },
+      { "name": "南非",   "flag": "🇿🇦", "confederation": "非洲", "rank": 60, "fifaCode": "RSA" },
+      { "name": "韩国",   "flag": "🇰🇷", "confederation": "亚洲", "rank": 23, "fifaCode": "KOR" },
+      { "name": "捷克",   "flag": "🇨🇿", "confederation": "欧洲", "rank": 36, "fifaCode": "CZE" }
+    ]},
+    { "name": "B", "teams": [
+      { "name": "加拿大", "flag": "🇨🇦", "confederation": "中北美", "rank": 27, "fifaCode": "CAN" },
+      { "name": "波黑",   "flag": "🇧🇦", "confederation": "欧洲", "rank": 74, "fifaCode": "BIH" },
+      { "name": "卡塔尔", "flag": "🇶🇦", "confederation": "亚洲", "rank": 34, "fifaCode": "QAT" },
+      { "name": "瑞士",   "flag": "🇨🇭", "confederation": "欧洲", "rank": 19, "fifaCode": "SUI" }
+    ]},
+    { "name": "C", "teams": [
+      { "name": "巴西",   "flag": "🇧🇷", "confederation": "南美", "rank": 5,  "fifaCode": "BRA" },
+      { "name": "摩洛哥", "flag": "🇲🇦", "confederation": "非洲", "rank": 11, "fifaCode": "MAR" },
+      { "name": "海地",   "flag": "🇭🇹", "confederation": "中北美", "rank": 84, "fifaCode": "HAI" },
+      { "name": "苏格兰", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "confederation": "欧洲", "rank": 38, "fifaCode": "SCO" }
+    ]},
+    { "name": "D", "teams": [
+      { "name": "美国",     "flag": "🇺🇸", "confederation": "中北美", "rank": 16, "fifaCode": "USA" },
+      { "name": "巴拉圭",   "flag": "🇵🇾", "confederation": "南美", "rank": 42, "fifaCode": "PAR" },
+      { "name": "澳大利亚", "flag": "🇦🇺", "confederation": "亚洲", "rank": 24, "fifaCode": "AUS" },
+      { "name": "土耳其",   "flag": "🇹🇷", "confederation": "欧洲", "rank": 25, "fifaCode": "TUR" }
+    ]},
+    { "name": "E", "teams": [
+      { "name": "德国",   "flag": "🇩🇪", "confederation": "欧洲", "rank": 9,  "fifaCode": "GER" },
+      { "name": "瑞典",   "flag": "🇸🇪", "confederation": "欧洲", "rank": 28, "fifaCode": "SWE" },
+      { "name": "喀麦隆", "flag": "🇨🇲", "confederation": "非洲", "rank": 49, "fifaCode": "CMR" },
+      { "name": "厄瓜多尔","flag": "🇪🇨", "confederation": "南美", "rank": 30, "fifaCode": "ECU" }
+    ]},
+    { "name": "F", "teams": [
+      { "name": "荷兰",   "flag": "🇳🇱", "confederation": "欧洲", "rank": 7,  "fifaCode": "NED" },
+      { "name": "日本",   "flag": "🇯🇵", "confederation": "亚洲", "rank": 18, "fifaCode": "JPN" },
+      { "name": "突尼斯", "flag": "🇹🇳", "confederation": "非洲", "rank": 41, "fifaCode": "TUN" },
+      { "name": "波兰",   "flag": "🇵🇱", "confederation": "欧洲", "rank": 32, "fifaCode": "POL" }
+    ]},
+    { "name": "G", "teams": [
+      { "name": "比利时", "flag": "🇧🇪", "confederation": "欧洲", "rank": 8,  "fifaCode": "BEL" },
+      { "name": "伊朗",   "flag": "🇮🇷", "confederation": "亚洲", "rank": 20, "fifaCode": "IRN" },
+      { "name": "埃及",   "flag": "🇪🇬", "confederation": "非洲", "rank": 35, "fifaCode": "EGY" },
+      { "name": "新西兰", "flag": "🇳🇿", "confederation": "大洋洲", "rank": 86, "fifaCode": "NZL" }
+    ]},
+    { "name": "H", "teams": [
+      { "name": "西班牙", "flag": "🇪🇸", "confederation": "欧洲", "rank": 3,  "fifaCode": "ESP" },
+      { "name": "乌拉圭", "flag": "🇺🇾", "confederation": "南美", "rank": 14, "fifaCode": "URU" },
+      { "name": "沙特",   "flag": "🇸🇦", "confederation": "亚洲", "rank": 56, "fifaCode": "KSA" },
+      { "name": "佛得角", "flag": "🇨🇻", "confederation": "非洲", "rank": 65, "fifaCode": "CPV" }
+    ]},
+    { "name": "I", "teams": [
+      { "name": "法国",   "flag": "🇫🇷", "confederation": "欧洲", "rank": 2,  "fifaCode": "FRA" },
+      { "name": "塞内加尔","flag": "🇸🇳", "confederation": "非洲", "rank": 17, "fifaCode": "SEN" },
+      { "name": "挪威",   "flag": "🇳🇴", "confederation": "欧洲", "rank": 29, "fifaCode": "NOR" },
+      { "name": "巴拿马", "flag": "🇵🇦", "confederation": "中北美", "rank": 45, "fifaCode": "PAN" }
+    ]},
+    { "name": "J", "teams": [
+      { "name": "阿根廷", "flag": "🇦🇷", "confederation": "南美", "rank": 1,  "fifaCode": "ARG" },
+      { "name": "阿尔及利亚","flag": "🇩🇿", "confederation": "非洲", "rank": 37, "fifaCode": "ALG" },
+      { "name": "约旦",   "flag": "🇯🇴", "confederation": "亚洲", "rank": 64, "fifaCode": "JOR" },
+      { "name": "奥地利", "flag": "🇦🇹", "confederation": "欧洲", "rank": 22, "fifaCode": "AUT" }
+    ]},
+    { "name": "K", "teams": [
+      { "name": "葡萄牙", "flag": "🇵🇹", "confederation": "欧洲", "rank": 6,  "fifaCode": "POR" },
+      { "name": "乌兹别克斯坦","flag": "🇺🇿", "confederation": "亚洲", "rank": 50, "fifaCode": "UZB" },
+      { "name": "哥伦比亚","flag": "🇨🇴", "confederation": "南美", "rank": 13, "fifaCode": "COL" },
+      { "name": "加纳",   "flag": "🇬🇭", "confederation": "非洲", "rank": 72, "fifaCode": "GHA" }
+    ]},
+    { "name": "L", "teams": [
+      { "name": "英格兰", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "confederation": "欧洲", "rank": 4,  "fifaCode": "ENG" },
+      { "name": "克罗地亚","flag": "🇭🇷", "confederation": "欧洲", "rank": 10, "fifaCode": "CRO" },
+      { "name": "加蓬",   "flag": "🇬🇦", "confederation": "非洲", "rank": 79, "fifaCode": "GAB" },
+      { "name": "智利",   "flag": "🇨🇱", "confederation": "南美", "rank": 47, "fifaCode": "CHI" }
+    ]}
+  ],
+  "standings": {
+    "A": [
+      { "team": "墨西哥", "flag": "🇲🇽", "played": 1, "won": 1, "draw": 0, "lost": 0, "gf": 2, "ga": 0, "pts": 3 },
+      { "team": "韩国",   "flag": "🇰🇷", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "捷克",   "flag": "🇨🇿", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "南非",   "flag": "🇿🇦", "played": 1, "won": 0, "draw": 0, "lost": 1, "gf": 0, "ga": 2, "pts": 0 }
+    ],
+    "B": [
+      { "team": "加拿大", "flag": "🇨🇦", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "波黑",   "flag": "🇧🇦", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "卡塔尔", "flag": "🇶🇦", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "瑞士",   "flag": "🇨🇭", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 }
+    ],
+    "C": [
+      { "team": "巴西",   "flag": "🇧🇷", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "摩洛哥", "flag": "🇲🇦", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "海地",   "flag": "🇭🇹", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "苏格兰", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 }
+    ],
+    "D": [
+      { "team": "美国",     "flag": "🇺🇸", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "巴拉圭",   "flag": "🇵🇾", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "澳大利亚", "flag": "🇦🇺", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 },
+      { "team": "土耳其",   "flag": "🇹🇷", "played": 0, "won": 0, "draw": 0, "lost": 0, "gf": 0, "ga": 0, "pts": 0 }
+    ]
+  },
+  "hostCities": [
+    { "country": "美国", "city": "亚特兰大", "stadium": "梅赛德斯-奔驰体育场", "capacity": 71000, "region": "美东南", "matches": 8, "highlight": "1996 奥运会主场,东南部体育中心" },
+    { "country": "美国", "city": "波士顿", "stadium": "吉列体育场", "capacity": 65878, "region": "美东北", "matches": 7, "highlight": "NFL 爱国者主场,东海岸门户" },
+    { "country": "美国", "city": "达拉斯", "stadium": "AT&T 体育场", "capacity": 80000, "region": "美南", "matches": 9, "highlight": "NFL 牛仔主场,可伸缩屋顶,容量全美前五" },
+    { "country": "美国", "city": "休斯顿", "stadium": "NRG 体育场", "capacity": 72220, "region": "美南", "matches": 7, "highlight": "太空城,德州第二大赛区" },
+    { "country": "美国", "city": "堪萨斯城", "stadium": "箭头头体育场", "capacity": 76416, "region": "美中", "matches": 6, "highlight": "NFL 酋长主场,本地球迷氛围最狂热之一" },
+    { "country": "美国", "city": "洛杉矶", "stadium": "SoFi 体育场", "capacity": 70240, "region": "美西", "matches": 8, "highlight": "2022 超级碗决赛地,好莱坞光环" },
+    { "country": "美国", "city": "迈阿密", "stadium": "硬石体育场", "capacity": 65326, "region": "美东南", "matches": 7, "highlight": "迈阿密公开赛举办地,拉丁文化中心" },
+    { "country": "美国", "city": "纽约/新泽西", "stadium": "大都会人寿体育场", "capacity": 82500, "region": "美东北", "matches": 8, "highlight": "**决赛场地**,NFL 喷气机/巨人主场,容量全美前二" },
+    { "country": "美国", "city": "费城", "stadium": "林肯金融球场", "capacity": 69596, "region": "美东北", "matches": 6, "highlight": "美国独立宣言诞生地,历史氛围浓厚" },
+    { "country": "美国", "city": "西雅图", "stadium": "卢门球场", "capacity": 69000, "region": "美西", "matches": 6, "highlight": "微软、亚马逊总部所在地,科技迷圣地" },
+    { "country": "美国", "city": "圣克拉拉", "stadium": "李维斯体育场", "capacity": 68500, "region": "美西", "matches": 6, "highlight": "硅谷心脏,NFL 49 人主场" },
+    { "country": "墨西哥", "city": "墨西哥城", "stadium": "阿兹特克体育场", "capacity": 87523, "region": "墨西哥中部", "matches": 5, "highlight": "**揭幕战场地**,1970/1986 决赛地,史上唯一两次举办世界杯决赛的球场" },
+    { "country": "墨西哥", "city": "瓜达拉哈拉", "stadium": "阿克龙体育场", "capacity": 49850, "region": "墨西哥西部", "matches": 4, "highlight": "墨西哥第二大城市,龙舌兰酒故乡" },
+    { "country": "墨西哥", "city": "蒙特雷", "stadium": "BBVA 体育场", "capacity": 53500, "region": "墨西哥北部", "matches": 4, "highlight": "工业重镇,毗邻美国边境" },
+    { "country": "加拿大", "city": "多伦多", "stadium": "罗杰斯中心", "capacity": 49282, "region": "加拿大东", "matches": 6, "highlight": "可开合穹顶(应对冬季),加拿大最大城市" },
+    { "country": "加拿大", "city": "温哥华", "stadium": "BC 球场", "capacity": 54500, "region": "加拿大西", "matches": 7, "highlight": "2010 冬奥会主办地,自然风光绝美" }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "date": "2026-06-11",
+      "time": "15:00",
+      "beijingTime": "2026-06-12 03:00",
+      "stage": "小组赛 A 组第 1 轮",
+      "group": "A",
+      "home": "墨西哥",
+      "homeFlag": "🇲🇽",
+      "away": "南非",
+      "awayFlag": "🇿🇦",
+      "score": "2-0",
+      "status": "已结束",
+      "venue": "阿兹特克体育场",
+      "city": "墨西哥城",
+      "scorers": [
+        { "team": "home", "player": "基尼奥内斯", "minute": 9 },
+        { "team": "home", "player": "希门尼斯", "minute": 51 }
+      ],
+      "redCards": 3,
+      "highlights": "揭幕战,东道主墨西哥 2-0 取胜,开场 9 分钟基尼奥内斯闪击破门,3 张红牌创揭幕战纪录。"
+    },
+    {
+      "id": 2,
+      "date": "2026-06-12",
+      "time": "19:00",
+      "beijingTime": "2026-06-13 07:00",
+      "stage": "小组赛 A 组第 1 轮",
+      "group": "A",
+      "home": "韩国",
+      "homeFlag": "🇰🇷",
+      "away": "捷克",
+      "awayFlag": "🇨🇿",
+      "score": null,
+      "status": "即将开始",
+      "venue": "罗杰斯中心",
+      "city": "多伦多",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "亚洲球队首秀,韩国队冲击开门红,孙兴慜领衔锋线。"
+    },
+    {
+      "id": 3,
+      "date": "2026-06-12",
+      "time": "20:00",
+      "beijingTime": "2026-06-13 08:00",
+      "stage": "小组赛 D 组第 1 轮",
+      "group": "D",
+      "home": "美国",
+      "homeFlag": "🇺🇸",
+      "away": "巴拉圭",
+      "awayFlag": "🇵🇾",
+      "score": null,
+      "status": "即将开始",
+      "venue": "SoFi 体育场",
+      "city": "洛杉矶",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "东道主美国队首次登场,普利西奇领衔,主场氛围拉满。"
+    },
+    {
+      "id": 4,
+      "date": "2026-06-13",
+      "time": "18:00",
+      "beijingTime": "2026-06-14 06:00",
+      "stage": "小组赛 B 组第 1 轮",
+      "group": "B",
+      "home": "加拿大",
+      "homeFlag": "🇨🇦",
+      "away": "波黑",
+      "awayFlag": "🇧🇦",
+      "score": null,
+      "status": "待开赛",
+      "venue": "BC 球场",
+      "city": "温哥华",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "东道主加拿大亮相,波黑通过附加赛晋级,首次参赛。"
+    },
+    {
+      "id": 5,
+      "date": "2026-06-13",
+      "time": "20:00",
+      "beijingTime": "2026-06-14 08:00",
+      "stage": "小组赛 C 组第 1 轮",
+      "group": "C",
+      "home": "巴西",
+      "homeFlag": "🇧🇷",
+      "away": "摩洛哥",
+      "awayFlag": "🇲🇦",
+      "score": null,
+      "status": "待开赛",
+      "venue": "大都会人寿体育场",
+      "city": "纽约/新泽西",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "五星巴西首战,摩洛哥是上届世界杯大黑马。"
+    },
+    {
+      "id": 6,
+      "date": "2026-07-19",
+      "time": "15:00",
+      "beijingTime": "2026-07-20 03:00",
+      "stage": "决赛",
+      "home": "待定",
+      "homeFlag": "🏆",
+      "away": "待定",
+      "awayFlag": "🏆",
+      "score": null,
+      "status": "待开赛",
+      "venue": "大都会人寿体育场",
+      "city": "纽约/新泽西",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "决赛之夜,世界冠军加冕。"
+    }
+  ],
+  "teamsByConfederation": {
+    "欧洲(16 队)": [
+      { "name": "法国", "flag": "🇫🇷", "rank": 2, "favorite": true },
+      { "name": "英格兰", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "rank": 4, "favorite": true },
+      { "name": "西班牙", "flag": "🇪🇸", "rank": 3, "favorite": true },
+      { "name": "葡萄牙", "flag": "🇵🇹", "rank": 6, "favorite": true },
+      { "name": "德国", "flag": "🇩🇪", "rank": 9, "favorite": true },
+      { "name": "荷兰", "flag": "🇳🇱", "rank": 7 },
+      { "name": "比利时", "flag": "🇧🇪", "rank": 8 },
+      { "name": "克罗地亚", "flag": "🇭🇷", "rank": 10 },
+      { "name": "瑞士", "flag": "🇨🇭", "rank": 19 },
+      { "name": "意大利", "flag": "🇮🇹", "rank": 12 },
+      { "name": "丹麦", "flag": "🇩🇰", "rank": 21 },
+      { "name": "波兰", "flag": "🇵🇱", "rank": 32 },
+      { "name": "奥地利", "flag": "🇦🇹", "rank": 22 },
+      { "name": "塞尔维亚", "flag": "🇷🇸", "rank": 33 },
+      { "name": "捷克", "flag": "🇨🇿", "rank": 36 },
+      { "name": "波黑", "flag": "🇧🇦", "rank": 74 }
+    ],
+    "南美(6 队)": [
+      { "name": "阿根廷", "flag": "🇦🇷", "rank": 1, "favorite": true },
+      { "name": "巴西", "flag": "🇧🇷", "rank": 5, "favorite": true },
+      { "name": "哥伦比亚", "flag": "🇨🇴", "rank": 13 },
+      { "name": "乌拉圭", "flag": "🇺🇾", "rank": 14 },
+      { "name": "厄瓜多尔", "flag": "🇪🇨", "rank": 30 },
+      { "name": "巴拉圭", "flag": "🇵🇾", "rank": 42 }
+    ],
+    "亚洲(8 队)": [
+      { "name": "日本", "flag": "🇯🇵", "rank": 18 },
+      { "name": "伊朗", "flag": "🇮🇷", "rank": 20 },
+      { "name": "韩国", "flag": "🇰🇷", "rank": 23 },
+      { "name": "澳大利亚", "flag": "🇦🇺", "rank": 24 },
+      { "name": "卡塔尔", "flag": "🇶🇦", "rank": 34 },
+      { "name": "沙特", "flag": "🇸🇦", "rank": 56 },
+      { "name": "约旦", "flag": "🇯🇴", "rank": 64, "highlight": "首次参赛" },
+      { "name": "乌兹别克斯坦", "flag": "🇺🇿", "rank": 50, "highlight": "首次参赛" }
+    ],
+    "非洲(9 队)": [
+      { "name": "摩洛哥", "flag": "🇲🇦", "rank": 11 },
+      { "name": "塞内加尔", "flag": "🇸🇳", "rank": 17 },
+      { "name": "突尼斯", "flag": "🇹🇳", "rank": 41 },
+      { "name": "喀麦隆", "flag": "🇨🇲", "rank": 49 },
+      { "name": "埃及", "flag": "🇪🇬", "rank": 35 },
+      { "name": "加纳", "flag": "🇬🇭", "rank": 72 },
+      { "name": "阿尔及利亚", "flag": "🇩🇿", "rank": 37 },
+      { "name": "佛得角", "flag": "🇨🇻", "rank": 65 },
+      { "name": "南非", "flag": "🇿🇦", "rank": 60 }
+    ],
+    "中北美(6 队)": [
+      { "name": "墨西哥", "flag": "🇲🇽", "rank": 15, "favorite": true },
+      { "name": "美国", "flag": "🇺🇸", "rank": 16 },
+      { "name": "加拿大", "flag": "🇨🇦", "rank": 27 },
+      { "name": "巴拿马", "flag": "🇵🇦", "rank": 45 },
+      { "name": "海地", "flag": "🇭🇹", "rank": 84 },
+      { "name": "哥斯达黎加", "flag": "🇨🇷", "rank": 52 }
+    ],
+    "大洋洲(1 队)": [
+      { "name": "新西兰", "flag": "🇳🇿", "rank": 86 }
+    ]
+  },
+  "favorites": [
+    { "name": "法国", "flag": "🇫🇷", "rank": 2, "stars": ["姆巴佩", "格列兹曼"], "odds": "5/1", "note": "卫冕冠军,核心阵容稳定" },
+    { "name": "巴西", "flag": "🇧🇷", "rank": 5, "stars": ["维尼修斯", "罗德里戈"], "odds": "11/2", "note": "5 星巴西,锋线豪华" },
+    { "name": "英格兰", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "rank": 4, "stars": ["贝林厄姆", "凯恩"], "odds": "6/1", "note": "上届 8 强,青年才俊井喷" },
+    { "name": "阿根廷", "flag": "🇦🇷", "rank": 1, "stars": ["梅西(最后一届)"], "odds": "7/1", "note": "卫冕冠军,梅西谢幕演出" },
+    { "name": "西班牙", "flag": "🇪🇸", "rank": 3, "stars": ["佩德里", "亚马尔"], "odds": "8/1", "note": "欧洲杯冠军班底" },
+    { "name": "德国", "flag": "🇩🇪", "rank": 9, "stars": ["穆西亚拉", "维尔茨"], "odds": "10/1", "note": "东道主之一,底蕴深" }
+  ],
+  "chinaTeam": {
+    "qualified": false,
+    "lastAppearance": "2002 韩日世界杯",
+    "consecutiveMissed": 6,
+    "qualifyingGroup": "亚洲 18 强赛 C 组",
+    "finalStanding": "第 5/6 名(与印尼、巴林同分)",
+    "summary": "国足在 18 强赛 C 组位列倒数,提前 2 轮出局。这是国足连续 6 届无缘世界杯,自 2002 年韩日世界杯后已等待 24 年。",
+    "keyMatches": [
+      { "date": "2024-09-10", "opponent": "沙特", "result": "1-2(主负)", "note": "客场 0-0 守到补时,被绝杀" },
+      { "date": "2024-10-10", "opponent": "澳大利亚", "result": "1-3(主负)", "note": "主场遭逆转" },
+      { "date": "2025-03-20", "opponent": "沙特(客场)", "result": "0-1(客负)", "note": "积分跌至垫底" }
+    ]
+  },
+  "history": {
+    "firstEver": 1930,
+    "tournamentsHeld": 22,
+    "trophies": [
+      { "year": 2022, "host": "卡塔尔", "champion": "阿根廷", "runnerUp": "法国" },
+      { "year": 2018, "host": "俄罗斯", "champion": "法国", "runnerUp": "克罗地亚" },
+      { "year": 2014, "host": "巴西", "champion": "德国", "runnerUp": "阿根廷" },
+      { "year": 2010, "host": "南非", "champion": "西班牙", "runnerUp": "荷兰" },
+      { "year": 2006, "host": "德国", "champion": "意大利", "runnerUp": "法国" },
+      { "year": 2002, "host": "韩日", "champion": "巴西", "runnerUp": "德国" }
+    ],
+    "mostTitles": [
+      { "team": "巴西", "count": 5 },
+      { "team": "德国", "count": 4 },
+      { "team": "意大利", "count": 4 },
+      { "team": "阿根廷", "count": 3 },
+      { "team": "法国", "count": 2 }
+    ],
+    "records": [
+      { "title": "首次三国联办", "detail": "美/加/墨,史上首次" },
+      { "title": "首次 48 队扩军", "detail": "由 32 队扩至 48 队" },
+      { "title": "最多比赛场次", "detail": "104 场(原 64 场)" },
+      { "title": "跨度最长", "detail": "3 国 16 城 4 个时区" },
+      { "title": "最贵揭幕战票价", "detail": "阿兹特克平均票价 580 美元" }
+    ]
+  },
+  "ticketing": {
+    "presalePhases": [
+      { "phase": "第一轮抽签", "date": "2025-09-10 ~ 2025-09-19", "status": "已结束" },
+      { "phase": "第二轮抽签", "date": "2025-10-27 ~ 2025-10-31", "status": "已结束" },
+      { "phase": "第三轮抽签", "date": "2026-01-12 ~ 2026-01-27", "status": "已结束" },
+      { "phase": "公开销售(Resale)", "date": "2026-03 起", "status": "进行中" }
+    ],
+    "priceRange": "$60 (小组赛最低) ~ $6,000+(决赛最高)",
+    "platform": "FIFA.com/tickets",
+    "broadcast": {
+      "中国": "CCTV-5、央视体育、咪咕视频",
+      "美国": "FOX、Telemundo",
+      "英国": "BBC、ITV",
+      "全球流媒体": "FIFA+"
+    }
+  },
+  "travel": {
+    "visa": {
+      "美国": "B1/B2 签证(需面签)",
+      "加拿大": "eTA 或签证",
+      "墨西哥": "持美国/加拿大/英国/日本/申根签证免签,或单独申请墨签"
+    },
+    "currency": {
+      "美国": "美元 USD",
+      "加拿大": "加元 CAD",
+      "墨西哥": "墨西哥比索 MXN"
+    },
+    "timezones": "覆盖 UTC-5 至 UTC-8(美加),UTC-6(墨),三国共 4-5 个时区",
+    "language": {
+      "美国": "英语(西班牙语广泛使用)",
+      "加拿大": "英语 / 法语",
+      "墨西哥": "西班牙语"
+    },
+    "tips": [
+      "三国往来需注意签证政策,提前办理",
+      "比赛日交通拥堵,提前 3 小时到场",
+      "墨西哥城海拔 2240 米,首战注意高原反应",
+      "场馆内禁止携带大件包/水壶,需存包",
+      "美国信用卡普遍受理,小费 15-20%",
+      "多伦多/温哥华可用 eTA 入境,机票更便宜"
+    ]
+  },
+  "sources": [
+    "FIFA 官网 fifa.com",
+    "ESPN 2026 World Cup coverage",
+    "新华社 揭幕战快讯(2026-06-12)",
+    "央视体育 美加墨世界杯专题",
+    "中国日报 chinadaily.com.cn",
+    "Sports Illustrated",
+    "The Athletic"
+  ]
+}

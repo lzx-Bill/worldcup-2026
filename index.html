@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 美加墨世界杯 · 实时专题</title>
+  <meta name="description" content="2026 FIFA 男足世界杯专题页:48 队赛制、12 组分组、积分榜、16 座主办城市、实时赛程、参赛球队与夺冠热门、中国队情况、赛事历史、票务转播。" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link rel="stylesheet" href="./styles/custom.css" />
+</head>
+<body class="bg-mesh">
+
+  <!-- ============ 侧边导航栏(常驻) ============ -->
+  <nav class="side-nav" id="sideNav" aria-label="页面导航">
+    <div class="nav-label">导航</div>
+    <a href="#top" data-target="top"><span class="nav-icon">🏠</span><span class="nav-text">顶部</span></a>
+    <a href="#stats" data-target="stats"><span class="nav-icon">📊</span><span class="nav-text">数据</span></a>
+    <a href="#format" data-target="format"><span class="nav-icon">📐</span><span class="nav-text">赛制</span></a>
+    <a href="#groups" data-target="groups"><span class="nav-icon">🅰️</span><span class="nav-text">分组</span></a>
+    <a href="#standings" data-target="standings"><span class="nav-icon">🏆</span><span class="nav-text">积分榜</span></a>
+    <a href="#favorites" data-target="favorites"><span class="nav-icon">⭐</span><span class="nav-text">热门</span></a>
+    <a href="#matches" data-target="matches"><span class="nav-icon">⚽</span><span class="nav-text">赛程</span></a>
+    <a href="#cities" data-target="cities"><span class="nav-icon">🌆</span><span class="nav-text">城市</span></a>
+    <a href="#teams" data-target="teams"><span class="nav-icon">👕</span><span class="nav-text">球队</span></a>
+    <a href="#team-detail" data-target="team-detail"><span class="nav-icon">📋</span><span class="nav-text">球队详情</span></a>
+    <a href="#china" data-target="china"><span class="nav-icon">🇨🇳</span><span class="nav-text">国足</span></a>
+    <a href="#history" data-target="history"><span class="nav-icon">📜</span><span class="nav-text">历史</span></a>
+    <a href="#tickets" data-target="tickets"><span class="nav-icon">🎫</span><span class="nav-text">票务</span></a>
+    <a href="#travel" data-target="travel"><span class="nav-icon">✈️</span><span class="nav-text">旅行</span></a>
+  </nav>
+
+  <a id="top"></a>
+
+  <!-- ============ Hero 区 ============ -->
+  <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="flag-orbit" style="top: 15%; left: 8%; animation-delay: 0s;">🇺🇸</div>
+    <div class="flag-orbit" style="top: 20%; right: 12%; animation-delay: 1.5s;">🇨🇦</div>
+    <div class="flag-orbit" style="bottom: 22%; left: 15%; animation-delay: 3s;">🇲🇽</div>
+    <div class="flag-orbit" style="bottom: 18%; right: 8%; animation-delay: 4.5s;">🏆</div>
+    <div class="flag-orbit" style="top: 45%; right: 30%; animation-delay: 6s; font-size: 2.5rem;">⚽</div>
+
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <div class="status-badge mb-6" id="stageBadge">
+        <span class="pulse"></span>
+        <span id="stageBadgeText">加载中…</span>
+      </div>
+      <h1 class="hero-title text-6xl md:text-8xl mb-6" id="heroTitle">
+        2026<br />美加墨世界杯
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-300 mb-3">
+        FIFA World Cup · 第 23 届 · 首次三国联办 · 首次 48 队
+      </p>
+      <p class="text-gray-400 text-lg mb-10" id="heroDates">加载中…</p>
+
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="#matches" class="px-8 py-3 bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 font-bold rounded-full hover:scale-105 transition shadow-lg">查看实时赛程</a>
+        <a href="#favorites" class="px-8 py-3 border border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition">查看夺冠热门</a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-gray-500 text-sm animate-bounce">
+      ↓ 向下滚动
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ============ 关键数据卡片 ============ -->
+    <section id="stats" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        赛事 <span class="text-yellow-400">数字</span>
+      </h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+          <div class="stat-number" id="statMatches">104</div>
+          <div class="stat-label">场 比赛</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-number" id="statTeams">48</div>
+          <div class="stat-label">支 参赛队</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-number" id="statCities">16</div>
+          <div class="stat-label">座 主办城市</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-number" id="statDays">39</div>
+          <div class="stat-label">天 赛事时长</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 赛制说明(扩充) ============ -->
+    <section id="format" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        赛制 <span class="text-yellow-400">如何运转</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        48 队分 12 组 → 32 强 → 16 强 → 8 强 → 半决赛 → 决赛,层层淘汰 39 天
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-3 mb-10" id="formatStages">
+        <!-- 由 JS 渲染 -->
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="0">
+          <h4>📋 小组赛规则</h4>
+          <ul>
+            <li>12 组 × 4 队,单循环</li>
+            <li>胜 3 分 / 平 1 分 / 负 0 分</li>
+            <li>同分先比净胜球 → 进球数 → 相互战绩</li>
+            <li>共 72 场,持续 12 天</li>
+          </ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🚪 出线规则</h4>
+          <ul>
+            <li>每组前 2 名直接晋级(24 队)</li>
+            <li>8 个成绩最好的小组第 3 名晋级</li>
+            <li>合计 32 队进入淘汰赛</li>
+            <li>本规则比 32 队时代多 16 个名额</li>
+          </ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="200">
+          <h4>⚔ 淘汰赛</h4>
+          <ul>
+            <li>32 强 → 16 强(单场,90 分钟)</li>
+            <li>平局加时 30 分钟,再平点球</li>
+            <li>从 16 强到决赛共 5 轮</li>
+            <li>冠军需打 8 场(原 7 场)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12 组分组 ============ -->
+    <section id="groups" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        12 组 <span class="text-yellow-400">分组对阵</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        A 组 ~ L 组,48 队各归其位
+      </p>
+      <div id="groupsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- 由 JS 渲染 -->
+      </div>
+    </section>
+
+    <!-- ============ 积分榜 ============ -->
+    <section id="standings" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        小组赛 <span class="text-yellow-400">积分榜</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        已开赛小组 · 按积分排序 · 实时同步
+      </p>
+      <div id="standingsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 由 JS 渲染 -->
+      </div>
+    </section>
+
+    <!-- ============ 夺冠热门 ============ -->
+    <section id="favorites" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        夺冠 <span class="text-yellow-400">热门</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        博彩公司赔率前 6 + 关键球星
+      </p>
+      <div id="favoritesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- 由 JS 渲染 -->
+      </div>
+    </section>
+
+    <!-- ============ 实时赛程 ============ -->
+    <section id="matches" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+        <h2 class="text-3xl md:text-4xl font-bold" data-aos="fade-right">
+          实时 <span class="text-yellow-400">赛程</span>
+        </h2>
+        <div class="text-sm text-gray-500" data-aos="fade-left">
+          <span id="lastUpdate">加载中…</span>
+          <span class="ml-3">· 30 秒自动刷新</span>
+        </div>
+      </div>
+      <p class="text-gray-400 mb-10" data-aos="fade-up">
+        比赛数据来自 <code class="text-yellow-400 bg-gray-800 px-2 py-0.5 rounded text-sm">data/matches.json</code>,编辑该文件即可手动更新。
+      </p>
+
+      <h3 class="text-xl font-bold mb-4 text-red-400 flex items-center gap-2" data-aos="fade-up">
+        <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>进行中
+      </h3>
+      <div id="liveMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+        <p class="text-gray-500 text-sm">暂无进行中的比赛</p>
+      </div>
+
+      <h3 class="text-xl font-bold mb-4 text-blue-400" data-aos="fade-up">即将开始</h3>
+      <div id="upcomingMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+        <p class="text-gray-500 text-sm">加载中…</p>
+      </div>
+
+      <h3 class="text-xl font-bold mb-4 text-gray-400" data-aos="fade-up">已结束</h3>
+      <div id="finishedMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <p class="text-gray-500 text-sm">加载中…</p>
+      </div>
+    </section>
+
+    <!-- ============ 16 座主办城市 ============ -->
+    <section id="cities" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        16 座 <span class="text-yellow-400">主办城市</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        美国 11 座 + 墨西哥 3 座 + 加拿大 2 座 · 跨 4 个时区 · 104 场盛宴
+      </p>
+      <div id="citiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ============ 48 队速览(扩充) ============ -->
+    <section id="teams" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        48 队 <span class="text-yellow-400">速览</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        按大洲足联分布 · ⭐ 为夺冠热门 · 数字为 FIFA 排名
+      </p>
+      <div id="confederations"></div>
+    </section>
+
+    <!-- ============ 球队详情(独立详情页入口) ============ -->
+    <section id="team-detail" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        48 队 <span class="text-yellow-400">详细资料</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-4" data-aos="fade-up" data-aos-delay="100">
+        点击任意球队卡片 → 进入详情页(含 26 人完整名单、教练、晋级之路)
+      </p>
+
+      <!-- 顶部红色免责条 -->
+      <div class="disclaimer-bar" data-aos="fade-up" data-aos-delay="200">
+        <span class="disclaimer-icon">⚠️</span>
+        <div>
+          <strong>信息以 FIFA 官方为准</strong> · 本页球员信息基于 2026 年 5-6 月各国官方公布的 26 人名单
+          (2026 新规),已核实 18 支热门球队完整名单,其余球队仅含基础信息(分组/教练/晋级之路),名单字段待官方公布后补充
+        </div>
+      </div>
+
+      <div class="text-center my-6 text-sm text-gray-400" data-aos="fade-up">
+        📌 热门球队置顶 · ⭐ 为夺冠热门 · 点击进入 <code class="text-yellow-400 bg-gray-800 px-2 py-0.5 rounded">team.html?code=BRA</code> 详情页
+      </div>
+
+      <div id="teamsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- 由 JS 渲染 -->
+      </div>
+    </section>
+
+    <!-- ============ 中国队专题 ============ -->
+    <section id="china" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        中国队 · <span class="text-gray-400">未晋级</span>
+      </h2>
+      <div class="china-card" data-aos="fade-up">
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <div class="china-stat" id="chinaConsecutive">6</div>
+            <div class="china-stat-label">届连续无缘世界杯</div>
+          </div>
+          <div>
+            <div class="china-stat">24</div>
+            <div class="china-stat-label">年等待(自 2002 韩日)</div>
+          </div>
+          <div>
+            <div class="china-stat" id="chinaGroup">18 强 C 组</div>
+            <div class="china-stat-label" id="chinaStanding">第 5/6 名 · 提前出局</div>
+          </div>
+        </div>
+        <p class="relative z-10 mt-6 text-white/90 leading-relaxed max-w-3xl" id="chinaSummary">加载中…</p>
+
+        <div class="relative z-10 mt-6">
+          <h4 class="font-bold text-yellow-300 mb-3">关键战役回顾</h4>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3" id="chinaKeyMatches"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 世界杯历史与纪录 ============ -->
+    <section id="history" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        世界杯 <span class="text-yellow-400">历史与纪录</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        自 1930 年首届至今 22 届 · 巴西 5 星加冕最多
+      </p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+        <div class="tip-card" data-aos="fade-up">
+          <h4>🏆 历届冠军(近 6 届)</h4>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm mt-2">
+              <thead><tr class="text-gray-400 text-left">
+                <th class="py-1">年份</th><th>东道主</th><th>冠军</th><th>亚军</th>
+              </tr></thead>
+              <tbody id="historyTrophies"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🥇 夺冠次数排行</h4>
+          <div class="space-y-2 mt-2" id="historyMostTitles"></div>
+        </div>
+      </div>
+
+      <div class="tip-card" data-aos="fade-up">
+        <h4>🌟 2026 创造的纪录</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-2" id="historyRecords"></div>
+      </div>
+    </section>
+
+    <!-- ============ 票务与转播 ============ -->
+    <section id="tickets" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        票务 <span class="text-yellow-400">与转播</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        购票渠道 · 票价区间 · 全球转播平台
+      </p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="tip-card" data-aos="fade-up">
+          <h4>🎫 售票阶段</h4>
+          <div class="space-y-2 mt-2" id="ticketPhases"></div>
+          <p class="text-xs text-gray-500 mt-3" id="ticketPriceRange"></p>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>📺 全球转播</h4>
+          <div class="space-y-2 mt-2" id="ticketBroadcast"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 旅行/文化贴士 ============ -->
+    <section id="travel" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        观赛 <span class="text-yellow-400">旅行贴士</span>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="0">
+          <h4>🛂 签证政策</h4>
+          <ul id="visaList"><li>加载中…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>💵 货币</h4>
+          <ul id="currencyList"><li>加载中…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="200">
+          <h4>🕐 时区</h4>
+          <ul><li id="tzText">加载中…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="300">
+          <h4>🗣 语言</h4>
+          <ul id="langList"><li>加载中…</li></ul>
+        </div>
+        <div class="tip-card md:col-span-2" data-aos="fade-up" data-aos-delay="400">
+          <h4>⚠ 注意事项</h4>
+          <ul id="tipsList"><li>加载中…</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <div>数据来源 <span id="sourceList">FIFA、ESPN、新华社、央视、中国日报</span></div>
+        <div class="mt-1">本站为非商业球迷专题 · 仅供学习交流</div>
+      </div>
+      <div class="data-refresh">
+        <span class="dot"></span>
+        <span>30 秒自动刷新 · 赛程实时同步</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+</html>

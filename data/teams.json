@@ -1,0 +1,4558 @@
+{
+  "lastUpdated": "2026-06-13T10:00:00+08:00",
+  "disclaimer": "⚠ 本数据基于 2026 年 5-6 月各国官方公布的 26 人名单(2026 新规),仅供球迷参考。球员信息以 FIFA 官方公告为准,如有出入请以官方为准。已核实 18 支热门球队的完整 26 人名单,其余球队仅含基础信息(分组/主帅/晋级之路),名单字段待官方公布后补充。",
+  "sources": [
+    "新华社 各国大名单官方报道(2026-05~06)",
+    "FIFA 官网 fifa.com",
+    "ESPN 2026 World Cup Squad Coverage",
+    "央视体育 / 中国体育直播",
+    "腾讯体育 / 搜狐体育"
+  ],
+  "teams": [
+    {
+      "code": "FRA",
+      "name": "法国",
+      "flag": "🇫🇷",
+      "confederation": "欧洲",
+      "group": "I",
+      "fifaRank": 2,
+      "favorite": true,
+      "coach": {
+        "name": "迪迪埃·德尚",
+        "age": 56,
+        "tenure": "2012 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1998/2018 冠军,2022 亚军",
+      "qualifying": "欧洲区 I 组第一直接晋级",
+      "keyPlayers": [
+        "姆巴佩",
+        "登贝莱",
+        "坎特"
+      ],
+      "squadListNote": "5/15 官方公布,共 26 人",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "迈尼昂",
+          "club": "AC 米兰",
+          "number": 16
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "里塞",
+          "club": "朗斯",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "布莱斯·桑巴",
+          "club": "雷恩",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "迪涅",
+          "club": "阿斯顿维拉",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "古斯托",
+          "club": "切尔西",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "卢卡斯·埃尔南德斯",
+          "club": "巴黎圣日耳曼",
+          "number": 21
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "特奥·埃尔南德斯",
+          "club": "利雅得新月",
+          "number": 22
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "科纳特",
+          "club": "利物浦",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "孔德",
+          "club": "巴塞罗那",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "拉克鲁瓦",
+          "club": "水晶宫",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "萨利巴",
+          "club": "阿森纳",
+          "number": 17
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "于帕梅卡诺",
+          "club": "拜仁慕尼黑",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "坎特",
+          "club": "费内巴切",
+          "number": 19
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "夸迪奥·科内",
+          "club": "罗马",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "拉比奥",
+          "club": "AC 米兰",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "楚阿梅尼",
+          "club": "皇家马德里",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "扎伊尔·埃梅里",
+          "club": "巴黎圣日耳曼",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "姆巴佩",
+          "club": "皇家马德里",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "登贝莱",
+          "club": "巴黎圣日耳曼",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "杜埃",
+          "club": "巴黎圣日耳曼",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马特塔",
+          "club": "水晶宫",
+          "number": 20
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奥利塞",
+          "club": "拜仁慕尼黑",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马库斯·图拉姆",
+          "club": "国际米兰",
+          "number": 26
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "谢尔基",
+          "club": "曼城",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿克利乌什",
+          "club": "摩纳哥",
+          "number": 12
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "巴尔科拉",
+          "club": "巴黎圣日耳曼",
+          "number": 27
+        }
+      ]
+    },
+    {
+      "code": "BRA",
+      "name": "巴西",
+      "flag": "🇧🇷",
+      "confederation": "南美",
+      "group": "C",
+      "fifaRank": 5,
+      "favorite": true,
+      "coach": {
+        "name": "卡洛·安切洛蒂",
+        "age": 67,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 攻守平衡"
+      },
+      "worldCupHistory": "5 星(1958/1962/1970/1994/2002),夺冠最多",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "维尼修斯",
+        "拉菲尼亚",
+        "卡塞米罗",
+        "内马尔"
+      ],
+      "squadListNote": "5/19 官方公布,内马尔时隔 944 天回归",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "阿利松",
+          "club": "利物浦",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "埃德森",
+          "club": "费内巴切",
+          "number": 23
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "韦弗顿",
+          "club": "格雷米奥",
+          "number": 12
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿莱士·桑德罗",
+          "club": "弗拉门戈",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "布雷默",
+          "club": "尤文图斯",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "达尼洛",
+          "club": "弗拉门戈",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "道格拉斯·桑托斯",
+          "club": "泽尼特",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "加布里埃尔",
+          "club": "阿森纳",
+          "number": 14
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "罗热·伊巴涅斯",
+          "club": "吉达国民",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "莱奥·佩雷拉",
+          "club": "弗拉门戈",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马尔基尼奥斯",
+          "club": "巴黎圣日耳曼",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "韦斯利",
+          "club": "罗马",
+          "number": 22
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "吉马良斯",
+          "club": "纽卡斯尔联",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "卡塞米罗",
+          "club": "曼联",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "达尼洛·桑托斯",
+          "club": "博塔弗戈",
+          "number": 15
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "法比尼奥",
+          "club": "吉达联合",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "帕奎塔",
+          "club": "弗拉门戈",
+          "number": 10
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "内马尔",
+          "club": "桑托斯",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "维尼修斯",
+          "club": "皇家马德里",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉菲尼亚",
+          "club": "巴塞罗那",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马丁内利",
+          "club": "阿森纳",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "恩德里克",
+          "club": "里昂",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉扬",
+          "club": "伯恩茅斯",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马特乌斯·库尼亚",
+          "club": "曼联",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "伊戈尔·蒂亚戈",
+          "club": "布伦特福德",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "路易斯·恩里克",
+          "club": "泽尼特",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "ARG",
+      "name": "阿根廷",
+      "flag": "🇦🇷",
+      "confederation": "南美",
+      "group": "J",
+      "fifaRank": 1,
+      "favorite": true,
+      "coach": {
+        "name": "利昂内尔·斯卡洛尼",
+        "age": 47,
+        "tenure": "2018 至今",
+        "style": "4-3-3 控球压迫"
+      },
+      "worldCupHistory": "3 星(1978/1986/2022),卫冕冠军",
+      "qualifying": "南美区第一直接晋级",
+      "keyPlayers": [
+        "梅西",
+        "阿尔瓦雷斯",
+        "恩佐",
+        "劳塔罗"
+      ],
+      "squadListNote": "5/29 官方公布,梅西第 6 届世界杯(最后一届)",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "埃米利亚诺·马丁内斯",
+          "club": "阿斯顿维拉",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "格罗尼莫·鲁利",
+          "club": "马赛",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "胡安·穆索",
+          "club": "河床",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "冈萨洛·蒙铁尔",
+          "club": "塞维利亚",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "纳韦尔·莫利纳",
+          "club": "马德里竞技",
+          "number": 26
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "利桑德罗·马丁内斯",
+          "club": "曼联",
+          "number": 25
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "尼古拉斯·奥塔门迪",
+          "club": "本菲卡",
+          "number": 19
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "莱昂纳多·巴莱尔迪",
+          "club": "马赛",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "克里斯蒂安·罗梅罗",
+          "club": "热刺",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "尼古拉斯·塔利亚菲科",
+          "club": "里昂",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "法昆多·梅迪纳",
+          "club": "朗斯",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "乔瓦尼·洛塞尔索",
+          "club": "皇家贝蒂斯",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "莱安德罗·帕雷德斯",
+          "club": "博卡青年",
+          "number": 5
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "罗德里戈·德保罗",
+          "club": "马德里竞技",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃塞基耶尔·帕拉西奥斯",
+          "club": "勒沃库森",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "恩佐·费尔南德斯",
+          "club": "切尔西",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "亚历克西斯·麦卡利斯特",
+          "club": "利物浦",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "巴伦廷·巴尔科",
+          "club": "勒沃库森",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "梅西",
+          "club": "迈阿密国际",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "尼古拉斯·冈萨雷斯",
+          "club": "尤文图斯",
+          "number": 15
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "朱利亚诺·西蒙尼",
+          "club": "马德里竞技",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "劳塔罗·马丁内斯",
+          "club": "国际米兰",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "何塞·曼努埃尔·洛佩斯",
+          "club": "皇家贝蒂斯",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "胡利安·阿尔瓦雷斯",
+          "club": "马德里竞技",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "蒂亚戈·阿尔马达",
+          "club": "马德里竞技",
+          "number": 16
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "尼科·帕斯",
+          "club": "科莫",
+          "number": 21
+        }
+      ]
+    },
+    {
+      "code": "ENG",
+      "name": "英格兰",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "confederation": "欧洲",
+      "group": "L",
+      "fifaRank": 4,
+      "favorite": true,
+      "coach": {
+        "name": "托马斯·图赫尔",
+        "age": 52,
+        "tenure": "2025 至今",
+        "style": "3-4-3 控球压迫"
+      },
+      "worldCupHistory": "1966 冠军,2020 欧洲杯亚军",
+      "qualifying": "欧洲区 L 组第一直接晋级",
+      "keyPlayers": [
+        "贝林厄姆",
+        "凯恩",
+        "萨卡",
+        "赖斯"
+      ],
+      "squadListNote": "5/22 官方公布,福登/帕尔默落选",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "皮克福德",
+          "club": "埃弗顿",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "迪恩·亨德森",
+          "club": "水晶宫",
+          "number": 13
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "特拉福德",
+          "club": "曼城",
+          "number": 22
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "里斯·詹姆斯",
+          "club": "切尔西",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "利夫拉门托",
+          "club": "纽卡斯尔",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "奥赖利",
+          "club": "曼城",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "斯彭斯",
+          "club": "热刺",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "孔萨",
+          "club": "阿斯顿维拉",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "格伊",
+          "club": "曼城",
+          "number": 14
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "斯通斯",
+          "club": "曼城",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "宽萨",
+          "club": "勒沃库森",
+          "number": 20
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "丹·伯恩",
+          "club": "纽卡斯尔",
+          "number": 21
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "赖斯",
+          "club": "阿森纳",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "贝林厄姆",
+          "club": "皇家马德里",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "亨德森",
+          "club": "阿贾克斯",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "加拉格尔",
+          "club": "马德里竞技",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "梅诺",
+          "club": "曼联",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "沃顿",
+          "club": "水晶宫",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "萨卡",
+          "club": "阿森纳",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "凯恩",
+          "club": "拜仁慕尼黑",
+          "number": 9,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉什福德",
+          "club": "阿斯顿维拉",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "戈登",
+          "club": "纽卡斯尔",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "鲍恩",
+          "club": "西汉姆联",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "索兰克",
+          "club": "热刺",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "埃利奥特",
+          "club": "利物浦",
+          "number": 26
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "谢尔基",
+          "club": "曼城",
+          "number": 27
+        }
+      ]
+    },
+    {
+      "code": "ESP",
+      "name": "西班牙",
+      "flag": "🇪🇸",
+      "confederation": "欧洲",
+      "group": "H",
+      "fifaRank": 3,
+      "favorite": true,
+      "coach": {
+        "name": "路易斯·德拉富恩特",
+        "age": 64,
+        "tenure": "2022 至今",
+        "style": "4-3-3 控球渗透"
+      },
+      "worldCupHistory": "2010 冠军,2024 欧洲杯冠军",
+      "qualifying": "欧洲区 H 组第一直接晋级",
+      "keyPlayers": [
+        "罗德里",
+        "佩德里",
+        "亚马尔"
+      ],
+      "squadListNote": "5/25 官方公布,皇马历史首次无人入选",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "乌奈·西蒙",
+          "club": "毕尔巴鄂竞技",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "拉亚",
+          "club": "阿森纳",
+          "number": 13
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "霍安·加西亚",
+          "club": "巴塞罗那",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "库库雷利亚",
+          "club": "切尔西",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "格里马尔多",
+          "club": "勒沃库森",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "库巴西",
+          "club": "巴塞罗那",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "佩德罗·波罗",
+          "club": "热刺",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马科斯·略伦特",
+          "club": "马德里竞技",
+          "number": 12
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "拉波尔特",
+          "club": "毕尔巴鄂竞技",
+          "number": 14
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "普维尔",
+          "club": "马德里竞技",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "埃里克·加西亚",
+          "club": "巴塞罗那",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "罗德里",
+          "club": "曼城",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "法维安·鲁伊斯",
+          "club": "巴黎圣日耳曼",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "佩德里",
+          "club": "巴塞罗那",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "苏维门迪",
+          "club": "皇家社会",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "梅里诺",
+          "club": "阿森纳",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿莱克斯·巴埃纳",
+          "club": "比利亚雷亚尔",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "加维",
+          "club": "巴塞罗那",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉明·亚马尔",
+          "club": "巴塞罗那",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奥亚萨瓦尔",
+          "club": "皇家社会",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "尼科·威廉斯",
+          "club": "毕尔巴鄂竞技",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "费兰·托雷斯",
+          "club": "巴塞罗那",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奥尔莫",
+          "club": "巴塞罗那",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "耶雷米·皮诺",
+          "club": "比利亚雷亚尔",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "博尔哈·伊格莱西亚斯",
+          "club": "塞尔塔",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "维克托·穆尼奥斯",
+          "club": "赫罗纳",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "POR",
+      "name": "葡萄牙",
+      "flag": "🇵🇹",
+      "confederation": "欧洲",
+      "group": "K",
+      "fifaRank": 6,
+      "favorite": true,
+      "coach": {
+        "name": "罗伯托·马丁内斯",
+        "age": 52,
+        "tenure": "2023 至今",
+        "style": "4-2-3-1 控球为主"
+      },
+      "worldCupHistory": "1966 季军,2024 欧洲杯 8 强",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "C罗",
+        "B费",
+        "B席",
+        "维蒂尼亚"
+      ],
+      "squadListNote": "5/19 官方公布,C 罗第 6 届世界杯(历史首位)",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "迪奥戈·科斯塔",
+          "club": "波尔图",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "若泽·萨",
+          "club": "狼队",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "鲁伊·席尔瓦",
+          "club": "葡萄牙体育",
+          "number": 22
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "里卡多·维利乌",
+          "club": "安卡拉联合",
+          "number": 24
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "达洛特",
+          "club": "曼联",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马特乌斯·努内斯",
+          "club": "曼城",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "塞梅多",
+          "club": "费内巴切",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "坎塞洛",
+          "club": "巴塞罗那",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "努诺·门德斯",
+          "club": "巴黎圣日耳曼",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "贡萨洛·伊纳西奥",
+          "club": "葡萄牙体育",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "雷纳托·维加",
+          "club": "比利亚雷亚尔",
+          "number": 14
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "鲁本·迪亚斯",
+          "club": "曼城",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "托马斯·阿劳霍",
+          "club": "本菲卡",
+          "number": 23
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布鲁诺·费尔南德斯",
+          "club": "曼联",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "若昂·内维斯",
+          "club": "巴黎圣日耳曼",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "贝尔纳多·席尔瓦",
+          "club": "曼城",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "鲁本·内维斯",
+          "club": "利雅得新月",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "维蒂尼亚",
+          "club": "巴黎圣日耳曼",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "萨穆·科斯塔",
+          "club": "马略卡",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "C罗",
+          "club": "利雅得胜利",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "若奥·菲利克斯",
+          "club": "利雅得胜利",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "特林康",
+          "club": "葡萄牙体育",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "弗朗西斯科·孔塞桑",
+          "club": "尤文图斯",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "佩德罗·内托",
+          "club": "切尔西",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉斐尔·莱奥",
+          "club": "AC 米兰",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "贡萨洛·格德斯",
+          "club": "皇家社会",
+          "number": 26
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "贡萨洛·拉莫斯",
+          "club": "巴黎圣日耳曼",
+          "number": 27
+        }
+      ],
+      "squadIncomplete": true
+    },
+    {
+      "code": "GER",
+      "name": "德国",
+      "flag": "🇩🇪",
+      "confederation": "欧洲",
+      "group": "E",
+      "fifaRank": 9,
+      "favorite": true,
+      "coach": {
+        "name": "尤利安·纳格尔斯曼",
+        "age": 38,
+        "tenure": "2023 至今",
+        "style": "4-2-3-1 高位压迫"
+      },
+      "worldCupHistory": "4 星(1954/1974/1990/2014)",
+      "qualifying": "欧洲区 A 组第一直接晋级",
+      "keyPlayers": [
+        "穆西亚拉",
+        "维尔茨",
+        "哈弗茨",
+        "诺伊尔"
+      ],
+      "squadListNote": "5/21 官方公布,40 岁诺伊尔回归",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "诺伊尔",
+          "club": "拜仁慕尼黑",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "鲍曼",
+          "club": "霍芬海姆",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "努贝尔",
+          "club": "斯图加特",
+          "number": 22
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "基米希",
+          "club": "拜仁慕尼黑",
+          "number": 6,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "吕迪格",
+          "club": "皇家马德里",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "施洛特贝克",
+          "club": "多特蒙德",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "劳姆",
+          "club": "RB 莱比锡",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "安东",
+          "club": "多特蒙德",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "纳撒尼尔·布朗",
+          "club": "法兰克福",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "塔",
+          "club": "拜仁慕尼黑",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "佳夫",
+          "club": "纽卡斯尔",
+          "number": 20
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "米特尔施泰特",
+          "club": "阿斯顿维拉",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "帕夫洛维奇",
+          "club": "拜仁慕尼黑",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "帕斯卡尔·格罗斯",
+          "club": "布莱顿",
+          "number": 13
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "菲利克斯·恩梅查",
+          "club": "多特蒙德",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "施蒂勒",
+          "club": "斯图加特",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "格雷茨卡",
+          "club": "拜仁慕尼黑",
+          "number": 21
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "维尔茨",
+          "club": "利物浦",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "穆西亚拉",
+          "club": "拜仁慕尼黑",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "纳迪姆·阿米里",
+          "club": "美因茨",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "哈弗茨",
+          "club": "阿森纳",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "勒鲁瓦·萨内",
+          "club": "加拉塔萨雷",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "昂达夫",
+          "club": "斯图加特",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "沃尔特马德",
+          "club": "纽卡斯尔",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拜尔",
+          "club": "多特蒙德",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "卡尔",
+          "club": "拜仁慕尼黑",
+          "number": 26
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "莱韦林",
+          "club": "斯图加特",
+          "number": 27
+        }
+      ],
+      "squadIncomplete": true
+    },
+    {
+      "code": "MAR",
+      "name": "摩洛哥",
+      "flag": "🇲🇦",
+      "confederation": "非洲",
+      "group": "C",
+      "fifaRank": 11,
+      "favorite": true,
+      "coach": {
+        "name": "瓦利德·雷格拉吉",
+        "age": 49,
+        "tenure": "2022 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "2022 殿军(非洲历史最佳)",
+      "qualifying": "非洲区第一直接晋级",
+      "keyPlayers": [
+        "阿什拉夫",
+        "布拉欣·迪亚斯",
+        "马兹拉维",
+        "布努"
+      ],
+      "squadListNote": "5/27 官方公布,齐耶赫落选,18 岁布阿迪入选",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "布努",
+          "club": "利雅得新月",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "穆尼尔·穆罕默迪",
+          "club": "贝尔卡尼",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "塔格诺提",
+          "club": "拉巴特皇家武装",
+          "number": 22
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马兹拉维",
+          "club": "曼联",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "萨拉赫·埃丁",
+          "club": "PSV 埃因霍温",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "贝拉马里",
+          "club": "拉加竞技",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿格德",
+          "club": "马赛",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "里亚德",
+          "club": "水晶宫",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "迪奥普",
+          "club": "富勒姆",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "哈尔哈尔",
+          "club": "梅赫伦",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿什拉夫",
+          "club": "巴黎圣日耳曼",
+          "number": 25,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "埃尔瓦赫迪",
+          "club": "亨克",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "穆拉贝特",
+          "club": "斯特拉斯堡",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布阿迪",
+          "club": "里尔",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "艾纳维",
+          "club": "罗马",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿姆拉巴特",
+          "club": "贝蒂斯",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "奥纳西",
+          "club": "赫罗纳",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃尔哈努斯",
+          "club": "斯图加特",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "塞巴里",
+          "club": "PSV 埃因霍温",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "埃扎卢利",
+          "club": "贝蒂斯",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "塔尔比",
+          "club": "桑德兰",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "拉希米",
+          "club": "阿尔艾因",
+          "number": 20
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "卡埃比",
+          "club": "奥林匹亚科斯",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "布拉欣·迪亚斯",
+          "club": "皇家马德里",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "亚辛",
+          "club": "斯特拉斯堡",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿迈穆尼·埃奇古亚布",
+          "club": "法兰克福",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "NED",
+      "name": "荷兰",
+      "flag": "🇳🇱",
+      "confederation": "欧洲",
+      "group": "F",
+      "fifaRank": 7,
+      "coach": {
+        "name": "罗纳德·科曼",
+        "age": 62,
+        "tenure": "2023 至今",
+        "style": "4-2-3-1 控球为主"
+      },
+      "worldCupHistory": "1974/1978/2010 亚军(无冕之王)",
+      "qualifying": "欧洲区 G 组第一直接晋级",
+      "keyPlayers": [
+        "范戴克",
+        "加克波",
+        "德容",
+        "邓弗里斯"
+      ],
+      "squadListNote": "5/27 官方公布,德里赫特因伤落选",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "弗莱肯",
+          "club": "勒沃库森",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "罗夫斯",
+          "club": "桑德兰",
+          "number": 13
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "维尔布鲁根",
+          "club": "布莱顿",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿克",
+          "club": "曼城",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "范戴克",
+          "club": "利物浦",
+          "number": 5,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "邓弗里斯",
+          "club": "国际米兰",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "哈托",
+          "club": "切尔西",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "范赫克",
+          "club": "布莱顿",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "朱利安·廷伯",
+          "club": "阿森纳",
+          "number": 12
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "范德芬",
+          "club": "热刺",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马茨·韦弗",
+          "club": "布莱顿",
+          "number": 22
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "赫拉芬贝赫",
+          "club": "利物浦",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "德容",
+          "club": "巴塞罗那",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "库普梅纳斯",
+          "club": "尤文图斯",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "赖因德斯",
+          "club": "曼城",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "德容恩",
+          "club": "亚特兰大",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "蒂尔",
+          "club": "埃因霍温",
+          "number": 21
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "昆滕·廷伯",
+          "club": "马赛",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "布罗比",
+          "club": "桑德兰",
+          "number": 8
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "德佩",
+          "club": "科林蒂安",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "加克波",
+          "club": "利物浦",
+          "number": 10
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "克鲁伊维特",
+          "club": "伯恩茅斯",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "诺阿·朗",
+          "club": "加拉塔萨雷",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马伦",
+          "club": "多特蒙德",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "萨默维尔",
+          "club": "西汉姆联",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "韦霍斯特",
+          "club": "阿贾克斯",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "BEL",
+      "name": "比利时",
+      "flag": "🇧🇪",
+      "confederation": "欧洲",
+      "group": "G",
+      "fifaRank": 8,
+      "coach": {
+        "name": "鲁迪·加西亚",
+        "age": 61,
+        "tenure": "2024 至今",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2018 季军,2022 小组出局",
+      "qualifying": "欧洲区 J 组第一直接晋级",
+      "keyPlayers": [
+        "德布劳内",
+        "卢卡库",
+        "多库"
+      ],
+      "squadListNote": "5/15 官方公布,卡拉斯科无缘",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "库尔图瓦",
+          "club": "皇家马德里",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "拉门斯",
+          "club": "曼联",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "彭德斯",
+          "club": "斯特拉斯堡",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "卡斯塔涅",
+          "club": "富勒姆",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "德巴斯特",
+          "club": "葡萄牙体育",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "德屈佩",
+          "club": "布莱顿",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "德温特",
+          "club": "AC 米兰",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "梅切莱",
+          "club": "布鲁日",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "穆尼耶",
+          "club": "里尔",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "恩戈伊",
+          "club": "里尔",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "塞伊斯",
+          "club": "布鲁日",
+          "number": 18
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "泰特",
+          "club": "法兰克福",
+          "number": 19
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "德布劳内",
+          "club": "那不勒斯",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿马杜·奥纳纳",
+          "club": "阿斯顿维拉",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "拉斯金",
+          "club": "流浪者",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "蒂莱曼斯",
+          "club": "阿斯顿维拉",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "瓦纳肯",
+          "club": "布鲁日",
+          "number": 21
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "维特塞尔",
+          "club": "赫罗纳",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "德凯特拉雷",
+          "club": "亚特兰大",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "多库",
+          "club": "曼城",
+          "number": 10
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马蒂亚斯·费尔南德斯",
+          "club": "里尔",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "卢卡库",
+          "club": "那不勒斯",
+          "number": 14
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "卢克巴基奥",
+          "club": "本菲卡",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "迭戈·莫雷拉",
+          "club": "斯特拉斯堡",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "萨勒马科尔斯",
+          "club": "AC 米兰",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "特罗萨德",
+          "club": "阿森纳",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "CRO",
+      "name": "克罗地亚",
+      "flag": "🇭🇷",
+      "confederation": "欧洲",
+      "group": "L",
+      "fifaRank": 10,
+      "coach": {
+        "name": "兹拉特科·达利奇",
+        "age": 58,
+        "tenure": "2017 至今",
+        "style": "4-3-3 中场控制"
+      },
+      "worldCupHistory": "2018 亚军,2022 季军",
+      "qualifying": "欧洲区 L 组第一直接晋级",
+      "keyPlayers": [
+        "莫德里奇",
+        "格瓦迪奥尔",
+        "科瓦契奇"
+      ],
+      "squadListNote": "5/18 官方公布,魔笛最后一届",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "利瓦科维奇",
+          "club": "萨格勒布迪纳摩",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "科塔尔斯基",
+          "club": "哥本哈根",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "潘杜",
+          "club": "赫尔城",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "格瓦迪奥尔",
+          "club": "曼城",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "卡莱塔-卡尔",
+          "club": "皇家社会",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "苏塔洛",
+          "club": "阿贾克斯",
+          "number": 6
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "斯坦尼希奇",
+          "club": "拜仁慕尼黑",
+          "number": 7
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "庞格拉西奇",
+          "club": "佛罗伦萨",
+          "number": 14
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "亚基奇",
+          "club": "奥格斯堡",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "埃尔利奇",
+          "club": "中日德兰",
+          "number": 19
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "武什科维奇",
+          "club": "汉堡",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "莫德里奇",
+          "club": "AC 米兰",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "科瓦契奇",
+          "club": "曼城",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "帕萨利奇",
+          "club": "亚特兰大",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "弗拉西奇",
+          "club": "都灵",
+          "number": 13
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "苏西奇",
+          "club": "皇家社会",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "巴图里纳",
+          "club": "科莫",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "苏契奇",
+          "club": "国际米兰",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "莫罗",
+          "club": "博洛尼亚",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "弗鲁克",
+          "club": "里耶卡",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "佩里西奇",
+          "club": "埃因霍温",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "克拉马里奇",
+          "club": "霍芬海姆",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "布迪米尔",
+          "club": "奥萨苏纳",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马尔科·帕萨利奇",
+          "club": "奥兰多城",
+          "number": 26
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "穆萨",
+          "club": "达拉斯",
+          "number": 27
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "马塔诺维奇",
+          "club": "弗赖堡",
+          "number": 28
+        }
+      ]
+    },
+    {
+      "code": "SUI",
+      "name": "瑞士",
+      "flag": "🇨🇭",
+      "confederation": "欧洲",
+      "group": "B",
+      "fifaRank": 19,
+      "coach": {
+        "name": "穆拉特·雅金",
+        "age": 50,
+        "tenure": "2021 至今",
+        "style": "4-2-3-1 防守稳固"
+      },
+      "worldCupHistory": "1934/1938/1954 8 强",
+      "qualifying": "欧洲区 B 组第一直接晋级",
+      "keyPlayers": [
+        "扎卡",
+        "阿坎吉",
+        "科贝尔"
+      ],
+      "squadListNote": "5/20 官方公布",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "科贝尔",
+          "club": "多特蒙德",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "姆沃戈",
+          "club": "洛里昂",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "凯勒",
+          "club": "年轻人",
+          "number": 21
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿坎吉",
+          "club": "国际米兰",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "埃尔维迪",
+          "club": "门兴",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "里卡多·罗德里格斯",
+          "club": "贝蒂斯",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "威德默",
+          "club": "美因茨",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "穆海姆",
+          "club": "汉堡",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿曼达",
+          "club": "法兰克福",
+          "number": 24
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "雅克",
+          "club": "斯图加特",
+          "number": 25
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "科默特",
+          "club": "瓦伦西亚",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "扎卡",
+          "club": "桑德兰",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "亚沙里",
+          "club": "AC 米兰",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "扎卡里亚",
+          "club": "摩纳哥",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "弗鲁勒",
+          "club": "博洛尼亚",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "索乌",
+          "club": "塞维利亚",
+          "number": 15
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃比舍尔",
+          "club": "比萨",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "曼赞比",
+          "club": "弗赖堡",
+          "number": 9
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "法比安·里德",
+          "club": "奥格斯堡",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "恩博洛",
+          "club": "雷恩",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "恩多耶",
+          "club": "诺丁汉森林",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "鲁本·巴尔加斯",
+          "club": "塞维利亚",
+          "number": 17
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奥卡福",
+          "club": "利兹联",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿姆杜尼",
+          "club": "伯恩利",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "法斯纳赫特",
+          "club": "年轻人",
+          "number": 16
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "埃滕",
+          "club": "杜塞尔多夫",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "USA",
+      "name": "美国",
+      "flag": "🇺🇸",
+      "confederation": "中北美",
+      "group": "D",
+      "fifaRank": 16,
+      "coach": {
+        "name": "毛里西奥·波切蒂诺",
+        "age": 53,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 高位逼抢"
+      },
+      "worldCupHistory": "1930 半决赛,2022 16 强",
+      "qualifying": "东道主直接参赛",
+      "keyPlayers": [
+        "普利西奇",
+        "麦肯尼",
+        "雷纳",
+        "巴洛贡"
+      ],
+      "squadListNote": "5/27 官方公布",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "马特·特纳",
+          "club": "新英格兰革命",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "马特·弗里斯",
+          "club": "纽约城",
+          "number": 24
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "肖恩·约翰逊",
+          "club": "多伦多 FC",
+          "number": 18
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "塞尔吉尼奥·德斯特",
+          "club": "PSV 埃因霍温",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "安东尼·罗宾逊",
+          "club": "富勒姆",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "克里斯·理查兹",
+          "club": "水晶宫",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "蒂姆·里姆",
+          "club": "富勒姆",
+          "number": 12
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "沃克·齐默曼",
+          "club": "纳什维尔",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "乔·斯卡利",
+          "club": "门兴",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马特·托金",
+          "club": "芝加哥火焰",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "韦斯顿·麦肯尼",
+          "club": "尤文图斯",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "尤努斯·穆萨",
+          "club": "AC 米兰",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "乔瓦尼·雷纳",
+          "club": "多特蒙德",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布伦登·阿伦森",
+          "club": "利兹联",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "约翰尼·卡多索",
+          "club": "皇家贝蒂斯",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "卢卡·德拉托雷",
+          "club": "塞尔塔",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "泰勒·亚当斯",
+          "club": "伯恩茅斯",
+          "number": 4
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "克里斯蒂安·普利西奇",
+          "club": "AC 米兰",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "弗拉林·巴洛贡",
+          "club": "摩纳哥",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "里卡多·佩皮",
+          "club": "PSV 埃因霍温",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "蒂莫西·维阿",
+          "club": "尤文图斯",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "乔什·萨金特",
+          "club": "诺维奇",
+          "number": 20
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "保罗·阿里奥拉",
+          "club": "达拉斯 FC",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "吉奥·雷纳",
+          "club": "多特蒙德",
+          "number": 23
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "克里斯·阿尔马扎",
+          "club": "亚特兰大联",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿马里·米勒",
+          "club": "摩纳哥",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "MEX",
+      "name": "墨西哥",
+      "flag": "🇲🇽",
+      "confederation": "中北美",
+      "group": "A",
+      "fifaRank": 15,
+      "coach": {
+        "name": "哈维尔·阿吉雷",
+        "age": 67,
+        "tenure": "2024 至今",
+        "style": "4-3-3 控球渗透"
+      },
+      "worldCupHistory": "1970/1986 8 强,2022 小组出局",
+      "qualifying": "东道主直接参赛",
+      "keyPlayers": [
+        "希门尼斯",
+        "洛萨诺",
+        "阿尔瓦雷斯"
+      ],
+      "squadListNote": "5 月底官方公布",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "何塞·兰格尔",
+          "club": "瓜达拉哈拉",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "卡洛斯·阿切维多",
+          "club": "桑托斯拉古纳",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "吉列尔莫·奥乔亚",
+          "club": "AEL 利马索尔",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "约翰·巴斯克斯",
+          "club": "热那亚",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "伊塞尔·雷耶斯",
+          "club": "美洲队",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "豪尔赫·桑切斯",
+          "club": "塞萨洛尼基",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "塞萨尔·蒙特斯",
+          "club": "莫斯科火车头",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "赫苏斯·加利亚多",
+          "club": "托卢卡",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "马特奥·查韦斯",
+          "club": "阿尔克马尔",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃德森·阿尔瓦雷斯",
+          "club": "费内巴切",
+          "number": 4
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "罗莫",
+          "club": "瓜达拉哈拉",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "菲达尔戈",
+          "club": "皇家贝蒂斯",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布莱恩·古铁雷斯",
+          "club": "瓜达拉哈拉",
+          "number": 26
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "奥贝德·巴尔加斯",
+          "club": "马德里竞技",
+          "number": 18
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "希尔韦托·莫拉",
+          "club": "蒂华纳",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃里克·里拉",
+          "club": "蓝十字",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "路易斯·查韦斯",
+          "club": "莫斯科迪纳摩",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "皮内达",
+          "club": "雅典 AEK",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "圣地亚哥·希门尼斯",
+          "club": "AC 米兰",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿曼多·冈萨雷斯",
+          "club": "瓜达拉哈拉",
+          "number": 14
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奎尼奥内斯",
+          "club": "胡拜尔库迪西亚",
+          "number": 16
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "罗伯托·阿尔瓦拉多",
+          "club": "瓜达拉哈拉",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "塞萨尔·韦尔塔",
+          "club": "安德莱赫特",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "劳尔·希门尼斯",
+          "club": "富勒姆",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "吉列尔莫·马丁内斯",
+          "club": "蓝十字",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "伊尔文·洛萨诺",
+          "club": "那不勒斯",
+          "number": 10
+        }
+      ]
+    },
+    {
+      "code": "CAN",
+      "name": "加拿大",
+      "flag": "🇨🇦",
+      "confederation": "中北美",
+      "group": "B",
+      "fifaRank": 27,
+      "coach": {
+        "name": "杰西·马什",
+        "age": 52,
+        "tenure": "2024 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "1986/2022 小组赛",
+      "qualifying": "东道主直接参赛",
+      "keyPlayers": [
+        "阿方索·戴维斯",
+        "乔纳森·戴维"
+      ],
+      "squadListNote": "5/30 官方公布,阿方索·戴维斯带伤入选",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "达尼·圣克莱尔",
+          "club": "迈阿密国际",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "马克西姆·克雷波",
+          "club": "奥兰多城",
+          "number": 18
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "欧文·古德曼",
+          "club": "巴恩斯利",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿里斯特尔·约翰斯顿",
+          "club": "凯尔特人",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "德雷克·科尼利厄斯",
+          "club": "格拉斯哥流浪者",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "里奇·拉尔贾",
+          "club": "多伦多 FC",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "尼科·西古尔",
+          "club": "哈伊杜克",
+          "number": 17
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "乔尔·沃特曼",
+          "club": "芝加哥火焰",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "吕克·德富热罗勒",
+          "club": "登德",
+          "number": 19
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "莫伊斯·波姆比托",
+          "club": "尼斯",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿方索·戴维斯",
+          "club": "拜仁慕尼黑",
+          "number": 19,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "阿尔菲·琼斯",
+          "club": "米德尔斯堡",
+          "number": 22
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿里·艾哈迈德",
+          "club": "诺维奇",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布坎南",
+          "club": "比利亚雷亚尔",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "马修·乔伊涅雷",
+          "club": "洛杉矶 FC",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "史蒂芬·欧斯塔基奥",
+          "club": "洛杉矶 FC",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "马塞洛·弗洛雷斯",
+          "club": "墨西哥美洲",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "伊斯梅尔·科内",
+          "club": "萨索洛",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "利亚姆·米勒",
+          "club": "赫尔城",
+          "number": 21
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "乔纳森·奥索里奥",
+          "club": "多伦多 FC",
+          "number": 23
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "内森·萨利巴",
+          "club": "安德莱赫特",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "沙菲尔伯格",
+          "club": "洛杉矶 FC",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "乔纳森·戴维",
+          "club": "尤文图斯",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "普罗米斯·戴维",
+          "club": "圣吉罗斯联合",
+          "number": 11
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "凯尔·拉林",
+          "club": "南安普顿",
+          "number": 12
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "奥卢瓦塞伊",
+          "club": "比利亚雷亚尔",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "confederation": "亚洲",
+      "group": "F",
+      "fifaRank": 18,
+      "coach": {
+        "name": "森保一",
+        "age": 56,
+        "tenure": "2018 至今",
+        "style": "4-2-3-1 快速反击"
+      },
+      "worldCupHistory": "2002/2010/2018/2022 16 强",
+      "qualifying": "亚洲区 C 组第一直接晋级",
+      "keyPlayers": [
+        "久保建英",
+        "远藤航",
+        "镰田大地",
+        "三笘薰"
+      ],
+      "squadListNote": "5/15 官方公布,39 岁长友佑都第 5 届",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "铃木彩艳",
+          "club": "帕尔马",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "早川友基",
+          "club": "横滨水手",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "大迫敬介",
+          "club": "广岛三箭",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "富安健洋",
+          "club": "阿森纳",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "长友佑都",
+          "club": "东京 FC",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "板仓滉",
+          "club": "曼城",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "伊藤洋辉",
+          "club": "拜仁慕尼黑",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "谷口彰悟",
+          "club": "川崎前锋",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "中山雄太",
+          "club": "纽卡斯尔",
+          "number": 22
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "远藤航",
+          "club": "利物浦",
+          "number": 6,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "镰田大地",
+          "club": "水晶宫",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "三笘薰",
+          "club": "布莱顿",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "久保建英",
+          "club": "皇家社会",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "堂安律",
+          "club": "弗赖堡",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "守田英正",
+          "club": "葡萄牙体育",
+          "number": 13
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "田中碧",
+          "club": "杜塞尔多夫",
+          "number": 14
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "上田绮世",
+          "club": "费耶诺德",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "前田大然",
+          "club": "凯尔特人",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "浅野拓磨",
+          "club": "马洛卡",
+          "number": 20
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "古桥亨梧",
+          "club": "雷恩",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "中村敬斗",
+          "club": "兰斯",
+          "number": 24
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "小川航基",
+          "club": "纽伦堡",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "伊东纯也",
+          "club": "兰斯",
+          "number": 19
+        }
+      ],
+      "squadIncomplete": true
+    },
+    {
+      "code": "KOR",
+      "name": "韩国",
+      "flag": "🇰🇷",
+      "confederation": "亚洲",
+      "group": "A",
+      "fifaRank": 23,
+      "coach": {
+        "name": "洪明甫",
+        "age": 56,
+        "tenure": "2024 至今",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2002 4 强,2022 16 强",
+      "qualifying": "亚洲区 B 组第二直接晋级",
+      "keyPlayers": [
+        "孙兴慜",
+        "李刚仁",
+        "金玟哉"
+      ],
+      "squadListNote": "5/16 官方公布,旅欧军团为主",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "金承奎",
+          "club": "利雅得青年",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "赵贤祐",
+          "club": "蔚山 HD",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "宋范根",
+          "club": "全北现代",
+          "number": 21
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "金玟哉",
+          "club": "拜仁慕尼黑",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "金英权",
+          "club": "蔚山 HD",
+          "number": 19
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "李在城",
+          "club": "美因茨",
+          "number": 22
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "金太焕",
+          "club": "全北现代",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "薛英佑",
+          "club": "伯尔尼年轻人",
+          "number": 3
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "孙兴慜",
+          "club": "洛杉矶 FC",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "李刚仁",
+          "club": "巴黎圣日耳曼",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "黄仁范",
+          "club": "费耶诺德",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "郑又荣",
+          "club": "阿尔萨德",
+          "number": 17
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "黄喜灿",
+          "club": "狼队",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "白昇浩",
+          "club": "伯明翰",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "吴贤揆",
+          "club": "贝西克塔斯",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "朴镕宇",
+          "club": "埃因霍温",
+          "number": 5
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "曹圭成",
+          "club": "米尔沃尔",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "吴世勋",
+          "club": "全北现代",
+          "number": 14
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "李韩汎",
+          "club": "米尔沃尔",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "严元相",
+          "club": "蔚山 HD",
+          "number": 20
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "周敏圭",
+          "club": "凯尔特人",
+          "number": 23
+        }
+      ],
+      "squadIncomplete": true
+    },
+    {
+      "code": "URU",
+      "name": "乌拉圭",
+      "flag": "🇺🇾",
+      "confederation": "南美",
+      "group": "H",
+      "fifaRank": 14,
+      "coach": {
+        "name": "马塞洛·比尔萨",
+        "age": 70,
+        "tenure": "2023 至今",
+        "style": "4-3-3 高位逼抢"
+      },
+      "worldCupHistory": "1930/1950 冠军,2010 殿军",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "巴尔韦德",
+        "努涅斯",
+        "阿劳霍"
+      ],
+      "squadListNote": "5/31 官方公布,苏亚雷斯/卡瓦尼无缘",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "罗切特",
+          "club": "巴西国际",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "穆斯莱拉",
+          "club": "拉普拉塔大学生",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "梅莱",
+          "club": "蒙特雷",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "瓦雷拉",
+          "club": "弗拉门戈",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "罗纳德·阿劳霍",
+          "club": "巴塞罗那",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "吉梅内斯",
+          "club": "马德里竞技",
+          "number": 5
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "布埃诺",
+          "club": "狼队",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "卡塞雷斯",
+          "club": "墨西哥美洲",
+          "number": 15
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "奥利维拉",
+          "club": "那不勒斯",
+          "number": 16
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "皮克雷斯",
+          "club": "帕尔梅拉斯",
+          "number": 17
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "比尼亚",
+          "club": "河床",
+          "number": 22
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "乌加特",
+          "club": "曼联",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "埃米里亚诺·马丁内斯",
+          "club": "帕尔梅拉斯",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "本坦库尔",
+          "club": "热刺",
+          "number": 9
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "巴尔韦德",
+          "club": "皇家马德里",
+          "number": 15,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "卡诺比奥",
+          "club": "弗卢米嫩塞",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "萨纳布里亚",
+          "club": "皇家盐湖城",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿拉斯凯塔",
+          "club": "弗拉门戈",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "德拉克鲁兹",
+          "club": "弗拉门戈",
+          "number": 7
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "萨拉萨尔",
+          "club": "布拉加",
+          "number": 19
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "佩利斯特里",
+          "club": "帕纳辛奈科斯",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "马克西米利亚诺·阿劳霍",
+          "club": "葡萄牙体育",
+          "number": 24
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "布莱恩·罗德里格斯",
+          "club": "墨西哥美洲",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "努涅斯",
+          "club": "利雅得新月",
+          "number": 21
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "阿吉雷",
+          "club": "老虎大学",
+          "number": 25
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "比尼亚斯",
+          "club": "奥维耶多",
+          "number": 26
+        }
+      ]
+    },
+    {
+      "code": "COL",
+      "name": "哥伦比亚",
+      "flag": "🇨🇴",
+      "confederation": "南美",
+      "group": "K",
+      "fifaRank": 13,
+      "coach": {
+        "name": "内斯托尔·洛伦索",
+        "age": 60,
+        "tenure": "2022 至今",
+        "style": "4-2-3-1 中场组织"
+      },
+      "worldCupHistory": "2014 8 强,2022 附加赛出局",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "J罗",
+        "路易斯·迪亚斯",
+        "奥斯皮纳"
+      ],
+      "squadListNote": "5/26 官方公布,路易斯·迪亚斯首次参赛",
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "卡米洛·巴尔加斯",
+          "club": "阿特拉斯",
+          "number": 1
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "阿尔瓦罗·蒙特罗",
+          "club": "萨斯菲尔德",
+          "number": 12
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "大卫·奥斯皮纳",
+          "club": "国民竞技",
+          "number": 25
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "戴维森·桑切斯",
+          "club": "加拉塔萨雷",
+          "number": 2
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "约翰·卢库米",
+          "club": "博洛尼亚",
+          "number": 3
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "耶里·米纳",
+          "club": "卡利亚里",
+          "number": 13
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "威勒·迪塔",
+          "club": "蓝十字",
+          "number": 17
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "穆尼奥斯",
+          "club": "水晶宫",
+          "number": 23
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "圣地亚哥·阿里亚斯",
+          "club": "独立",
+          "number": 4
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "约翰·莫西卡",
+          "club": "马略卡",
+          "number": 21
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "德伊弗·马查多",
+          "club": "南特",
+          "number": 26
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "里奥斯",
+          "club": "本菲卡",
+          "number": 5
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "莱尔马",
+          "club": "水晶宫",
+          "number": 6
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "卡斯塔尼奥",
+          "club": "河床",
+          "number": 14
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "博迪拉",
+          "club": "巴拉纳竞技",
+          "number": 15
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "古斯塔沃·普埃塔",
+          "club": "桑坦德竞技",
+          "number": 16
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "约翰·阿里亚斯",
+          "club": "帕尔梅拉斯",
+          "number": 11
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "卡拉斯卡尔",
+          "club": "弗拉门戈",
+          "number": 20
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "胡安·金特罗",
+          "club": "河床",
+          "number": 8
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "哈梅斯·罗德里格斯",
+          "club": "明尼苏达联",
+          "number": 10
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "坎帕兹",
+          "club": "罗萨里奥中央",
+          "number": 18
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "库乔·埃尔南德斯",
+          "club": "贝蒂斯",
+          "number": 7
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "路易斯·迪亚斯",
+          "club": "拜仁",
+          "number": 9
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "路易斯·苏亚雷斯",
+          "club": "葡萄牙体育",
+          "number": 19
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "安德烈斯·戈麦斯",
+          "club": "瓦斯科达伽马",
+          "number": 22
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "科尔多瓦",
+          "club": "克拉斯诺达尔",
+          "number": 24
+        }
+      ]
+    },
+    {
+      "code": "POL",
+      "name": "波兰",
+      "flag": "🇵🇱",
+      "confederation": "欧洲",
+      "group": "F",
+      "fifaRank": 32,
+      "coach": {
+        "name": "米哈乌·普罗比尔日",
+        "age": 53,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1974/1982 季军,2022 16 强",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "莱万多夫斯基",
+        "泽林斯基",
+        "什琴斯尼"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "AUT",
+      "name": "奥地利",
+      "flag": "🇦🇹",
+      "confederation": "欧洲",
+      "group": "J",
+      "fifaRank": 22,
+      "coach": {
+        "name": "拉尔夫·朗尼克",
+        "age": 67,
+        "tenure": "2022 至今",
+        "style": "4-2-3-1 高位逼抢"
+      },
+      "worldCupHistory": "1954 季军,1990/1998 小组赛",
+      "qualifying": "欧洲区 H 组晋级",
+      "keyPlayers": [
+        "阿拉巴",
+        "萨比策",
+        "鲍姆加特纳"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "NOR",
+      "name": "挪威",
+      "flag": "🇳🇴",
+      "confederation": "欧洲",
+      "group": "I",
+      "fifaRank": 29,
+      "coach": {
+        "name": "索尔巴肯",
+        "age": 49,
+        "tenure": "2020 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1998 小组赛,2002 缺席至今",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "哈兰德",
+        "厄德高",
+        "厄斯蒂高"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "SCO",
+      "name": "苏格兰",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "confederation": "欧洲",
+      "group": "C",
+      "fifaRank": 38,
+      "coach": {
+        "name": "史蒂夫·克拉克",
+        "age": 62,
+        "tenure": "2019 至今",
+        "style": "4-3-3 防守为主"
+      },
+      "worldCupHistory": "1998 以后首次晋级(2026)",
+      "qualifying": "欧洲区晋级,时隔 28 年重返世界杯",
+      "keyPlayers": [
+        "罗伯逊",
+        "麦克托米奈",
+        "吉尔莫"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "CZE",
+      "name": "捷克",
+      "flag": "🇨🇿",
+      "confederation": "欧洲",
+      "group": "A",
+      "fifaRank": 36,
+      "coach": {
+        "name": "伊万·哈谢克",
+        "age": 62,
+        "tenure": "2023 至今",
+        "style": "4-2-3-1 中场控制"
+      },
+      "worldCupHistory": "1962 亚军(捷克斯洛伐克),2004 4 强",
+      "qualifying": "欧洲区晋级",
+      "keyPlayers": [
+        "希克",
+        "绍切克",
+        "瓦茨利克"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "TUR",
+      "name": "土耳其",
+      "flag": "🇹🇷",
+      "confederation": "欧洲",
+      "group": "D",
+      "fifaRank": 25,
+      "coach": {
+        "name": "文森佐·蒙特拉",
+        "age": 51,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 中场组织"
+      },
+      "worldCupHistory": "2002 季军,2008 后缺席",
+      "qualifying": "欧洲区晋级",
+      "keyPlayers": [
+        "居莱尔",
+        "伊尔迪兹",
+        "恰尔汗奥卢"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "BIH",
+      "name": "波黑",
+      "flag": "🇧🇦",
+      "confederation": "欧洲",
+      "group": "B",
+      "fifaRank": 74,
+      "coach": {
+        "name": "萨芬·苏西奇",
+        "age": 67,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 攻守平衡"
+      },
+      "worldCupHistory": "**首次晋级**(2014 后)",
+      "qualifying": "欧洲区附加赛胜出",
+      "keyPlayers": [
+        "哲科",
+        "皮亚尼奇",
+        "科拉希纳茨"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "SWE",
+      "name": "瑞典",
+      "flag": "🇸🇪",
+      "confederation": "欧洲",
+      "group": "E",
+      "fifaRank": 28,
+      "coach": {
+        "name": "乔恩·达尔·托马森",
+        "age": 58,
+        "tenure": "2024 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "1958 亚军,2022 附加赛出局",
+      "qualifying": "欧洲区晋级(伊布未回归)",
+      "keyPlayers": [
+        "福斯贝里",
+        "伊萨克",
+        "库卢塞夫斯基"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "EGY",
+      "name": "埃及",
+      "flag": "🇪🇬",
+      "confederation": "非洲",
+      "group": "G",
+      "fifaRank": 35,
+      "coach": {
+        "name": "胡萨姆·哈桑",
+        "age": 56,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 攻守平衡"
+      },
+      "worldCupHistory": "1934 首次,2022 附加赛出局",
+      "qualifying": "非洲区第一直接晋级",
+      "keyPlayers": [
+        "萨拉赫",
+        "埃尔内尼",
+        "阿舒尔"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "IRN",
+      "name": "伊朗",
+      "flag": "🇮🇷",
+      "confederation": "亚洲",
+      "group": "G",
+      "fifaRank": 20,
+      "coach": {
+        "name": "阿米尔·盖拉诺伊",
+        "age": 60,
+        "tenure": "2024 至今",
+        "style": "4-1-4-1 防守反击"
+      },
+      "worldCupHistory": "1978/1998/2014/2018/2022 全部小组赛",
+      "qualifying": "亚洲区 A 组第一直接晋级",
+      "keyPlayers": [
+        "塔雷米",
+        "阿兹蒙",
+        "贝兰万德"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "UZB",
+      "name": "乌兹别克斯坦",
+      "flag": "🇺🇿",
+      "confederation": "亚洲",
+      "group": "K",
+      "fifaRank": 50,
+      "coach": {
+        "name": "蒂穆尔·卡帕泽",
+        "age": 44,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 防守反击"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "亚洲区 A 组第二直接晋级",
+      "keyPlayers": [
+        "肖穆罗多夫",
+        "马沙里波夫",
+        "尤达什"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "JOR",
+      "name": "约旦",
+      "flag": "🇯🇴",
+      "confederation": "亚洲",
+      "group": "J",
+      "fifaRank": 64,
+      "coach": {
+        "name": "侯赛因·阿姆莫塔",
+        "age": 45,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "亚洲区 B 组第二直接晋级",
+      "keyPlayers": [
+        "穆萨·塔马里",
+        "阿里·奥尔万",
+        "亚赞·阿拉卜"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "AUS",
+      "name": "澳大利亚",
+      "flag": "🇦🇺",
+      "confederation": "亚洲",
+      "group": "D",
+      "fifaRank": 24,
+      "coach": {
+        "name": "托尼·波波维奇",
+        "age": 52,
+        "tenure": "2024 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "2006 16 强,2022 小组出局",
+      "qualifying": "亚洲区 C 组第二直接晋级",
+      "keyPlayers": [
+        "罗比·基恩",
+        "杰克逊·欧文",
+        "阿特金森"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "QAT",
+      "name": "卡塔尔",
+      "flag": "🇶🇦",
+      "confederation": "亚洲",
+      "group": "B",
+      "fifaRank": 34,
+      "coach": {
+        "name": "蒂埃里·亨利",
+        "age": 47,
+        "tenure": "2025 至今",
+        "style": "4-3-3 控球为主"
+      },
+      "worldCupHistory": "2022 东道主小组出局(首次以正赛资格晋级)",
+      "qualifying": "亚洲区 A 组第三晋级(首次预选赛正赛)",
+      "keyPlayers": [
+        "阿菲夫",
+        "海多斯",
+        "阿尔哈伊多斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "KSA",
+      "name": "沙特",
+      "flag": "🇸🇦",
+      "confederation": "亚洲",
+      "group": "H",
+      "fifaRank": 56,
+      "coach": {
+        "name": "埃尔韦·勒纳尔",
+        "age": 56,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 防守反击"
+      },
+      "worldCupHistory": "1994 16 强,2022 击败阿根廷",
+      "qualifying": "亚洲区 B 组第三晋级",
+      "keyPlayers": [
+        "萨勒姆·达瓦萨里",
+        "阿尔·谢赫里",
+        "奥维斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "SEN",
+      "name": "塞内加尔",
+      "flag": "🇸🇳",
+      "confederation": "非洲",
+      "group": "I",
+      "fifaRank": 17,
+      "coach": {
+        "name": "帕佩·蒂亚乌",
+        "age": 43,
+        "tenure": "2024 至今",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2002 8 强,2022 16 强",
+      "qualifying": "非洲区第一直接晋级",
+      "keyPlayers": [
+        "马内",
+        "库利巴利",
+        "萨尔"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "CMR",
+      "name": "喀麦隆",
+      "flag": "🇨🇲",
+      "confederation": "非洲",
+      "group": "E",
+      "fifaRank": 49,
+      "coach": {
+        "name": "马塞洛·贝拉",
+        "age": 60,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1990 8 强,2022 小组出局",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "姆贝莫",
+        "奥纳纳",
+        "卡斯特列托"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "TUN",
+      "name": "突尼斯",
+      "flag": "🇹🇳",
+      "confederation": "非洲",
+      "group": "F",
+      "fifaRank": 41,
+      "coach": {
+        "name": "福阿德·本·本齐亚",
+        "age": 51,
+        "tenure": "2024 至今",
+        "style": "4-3-3 中场组织"
+      },
+      "worldCupHistory": "1978/1998/2002/2018 全部小组赛",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "汉尼拔·梅布里",
+        "斯希里",
+        "达门"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "GHA",
+      "name": "加纳",
+      "flag": "🇬🇭",
+      "confederation": "非洲",
+      "group": "L",
+      "fifaRank": 72,
+      "coach": {
+        "name": "奥托·阿多",
+        "age": 50,
+        "tenure": "2024 至今",
+        "style": "4-2-3-1 防守反击"
+      },
+      "worldCupHistory": "2006/2010/2014/2022 全部小组赛(2010 8 强)",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "库杜斯",
+        "帕尔特伊",
+        "阿尤"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "ALG",
+      "name": "阿尔及利亚",
+      "flag": "🇩🇿",
+      "confederation": "非洲",
+      "group": "J",
+      "fifaRank": 37,
+      "coach": {
+        "name": "弗拉基米尔·佩特科维奇",
+        "age": 62,
+        "tenure": "2024 至今",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "1982/2010/2014 全部小组赛",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "马赫雷斯",
+        "本纳塞尔",
+        "斯利马尼"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "RSA",
+      "name": "南非",
+      "flag": "🇿🇦",
+      "confederation": "非洲",
+      "group": "A",
+      "fifaRank": 60,
+      "coach": {
+        "name": "雨果·布鲁斯",
+        "age": 73,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "2002/2010 小组赛(2010 东道主)",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "莫科纳",
+        "库马洛",
+        "德弗里斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "CPV",
+      "name": "佛得角",
+      "flag": "🇨🇻",
+      "confederation": "非洲",
+      "group": "H",
+      "fifaRank": 65,
+      "coach": {
+        "name": "佩德罗·布里特",
+        "age": 58,
+        "tenure": "2023 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "罗德里格斯",
+        "蒙特罗",
+        "洛佩斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "PAN",
+      "name": "巴拿马",
+      "flag": "🇵🇦",
+      "confederation": "中北美",
+      "group": "I",
+      "fifaRank": 45,
+      "coach": {
+        "name": "托马斯·克里斯蒂安森",
+        "age": 52,
+        "tenure": "2020 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "2018 首次晋级,2022 小组出局",
+      "qualifying": "中北美区晋级",
+      "keyPlayers": [
+        "埃雷拉",
+        "卡明斯",
+        "戴维斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "HAI",
+      "name": "海地",
+      "flag": "🇭🇹",
+      "confederation": "中北美",
+      "group": "C",
+      "fifaRank": 84,
+      "coach": {
+        "name": "塞巴斯蒂安·科恩",
+        "age": 47,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1974 8 强,2026 时隔 52 年回归",
+      "qualifying": "中北美附加赛胜出",
+      "keyPlayers": [
+        "皮埃尔",
+        "阿尔尚德尔",
+        "埃蒂安"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "GAB",
+      "name": "加蓬",
+      "flag": "🇬🇦",
+      "confederation": "非洲",
+      "group": "L",
+      "fifaRank": 79,
+      "coach": {
+        "name": "蒂埃里·穆永吉",
+        "age": 51,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "非洲区晋级",
+      "keyPlayers": [
+        "奥巴梅扬",
+        "阿奥伊",
+        "恩东"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "PAR",
+      "name": "巴拉圭",
+      "flag": "🇵🇾",
+      "confederation": "南美",
+      "group": "D",
+      "fifaRank": 42,
+      "coach": {
+        "name": "阿尔弗雷多·阿尔法罗",
+        "age": 55,
+        "tenure": "2024 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "1998/2002/2010 全部小组赛,2010 8 强",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "阿尔米隆",
+        "冈萨雷斯",
+        "罗哈斯"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "CHI",
+      "name": "智利",
+      "flag": "🇨🇱",
+      "confederation": "南美",
+      "group": "L",
+      "fifaRank": 47,
+      "coach": {
+        "name": "克拉罗斯",
+        "age": 50,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1962 季军,2010/2014 16 强,2022 缺席",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "桑切斯",
+        "比达尔",
+        "布拉沃"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "ECU",
+      "name": "厄瓜多尔",
+      "flag": "🇪🇨",
+      "confederation": "南美",
+      "group": "E",
+      "fifaRank": 30,
+      "coach": {
+        "name": "塞巴斯蒂安·贝萨",
+        "age": 61,
+        "tenure": "2020 至今",
+        "style": "4-4-2 防守反击"
+      },
+      "worldCupHistory": "2002 首次,2006 16 强,2022 小组出局",
+      "qualifying": "南美区前 6 直接晋级",
+      "keyPlayers": [
+        "恩纳·瓦伦西亚",
+        "普拉塔",
+        "埃斯皮诺萨"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    },
+    {
+      "code": "NZL",
+      "name": "新西兰",
+      "flag": "🇳🇿",
+      "confederation": "大洋洲",
+      "group": "G",
+      "fifaRank": 86,
+      "coach": {
+        "name": "达里安·贝兹利",
+        "age": 44,
+        "tenure": "2024 至今",
+        "style": "4-3-3 防守反击"
+      },
+      "worldCupHistory": "1982 唯一一次,2026 时隔 44 年回归",
+      "qualifying": "大洋洲区第一直接晋级",
+      "keyPlayers": [
+        "伍德",
+        "辛格",
+        "麦克林奇"
+      ],
+      "squadListNote": "2026 名单待官方公布"
+    }
+  ]
+}

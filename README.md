@@ -1,167 +1,243 @@
-# 2026 美加墨世界杯 · 实时专题页
+# 2026 美加墨世界杯 · 中文专题
 
-一个关于 2026 FIFA 男足世界杯的中文展示网页(48 队首次扩军 + 三国联办)。
+[中文](#chinese) · [English](#english)
 
-## 在线运行
+---
 
-### 方式 1:直接双击 `index.html`
-最简单。**注意**:`fetch('./data/matches.json')` 在 `file://` 协议下大部分浏览器会拒绝,数据加载会失败。
+<a id="chinese"></a>
 
-### 方式 2(推荐):启动本地 HTTP 服务器
-任选其一:
+# 🇨🇳 中文 / Chinese
+
+一个 **零依赖** 的 2026 国际足联世界杯(美加墨联办)中文展示站点。**单页 + 详情页** 纯静态站点,无 npm / 无构建 / 无后端,所有数据驱动来自两个本地 JSON 文件。
+
+> ⚠ 本项目为非商业球迷专题,所有球员 / 赛事信息以 **FIFA 官方公告** 为准。
+
+## 截图预览
+
+### 主页 · 顶部 + 48 队网格
+
+| 顶部(国家旗帜 + 状态徽章) | 48 队详细资料网格 |
+| --- | --- |
+| ![首页 hero](assets/screenshots/01-home-hero.png) | ![48 队网格](assets/screenshots/02-home-teams-grid.png) |
+
+### 球队详情页(以法国为例)
+
+| 详情页 banner + 主帅 | 26 人完整名单(按位置分组) |
+| --- | --- |
+| ![法国详情](assets/screenshots/03-team-france.png) | ![26 人名单](assets/screenshots/04-team-squad.png) |
+
+### 12 组分组对阵
+
+![12 组分组](assets/screenshots/05-home-groups.png)
+
+## 主要功能
+
+- 🏠 **主页 13 个区块**:数字、赛制、12 组分组、积分榜、夺冠热门、实时赛程、16 城、48 队速览、**48 队详细资料**、国足、历届冠军、票务转播、旅行贴士
+- 📋 **独立球队详情页**:`team.html?code=FRA` 单文件路由,展示 26 人完整名单 / 主帅 / 晋级之路 / 关键球星
+- 🔄 **30 秒自动刷新**,拉取最新赛程
+- ↩️ **智能返回**:从球队详情返回主页时,自动恢复滚动到原浏览位置
+- 📱 **响应式 + 大量动画**:AOS 滚动入场 + GSAP Hero 时间线
+
+## 包含的球队数据(48 队全部)
+
+- ✅ **15 队完整 26 人名单**:法/巴/阿/英/西/葡/德/摩/荷/比/克/瑞/美/墨/加
+- 🟡 **4 队不完整名单**(源数据不全):日/韩/葡/德(含 `squadIncomplete` 标记,详情页会显示提示)
+- ⚪ **29 队仅含基础信息**(教练/分组/晋级之路),名单字段为空待补
+
+> 揭幕战 = 🇲🇽 墨西哥 2-0 🇿🇦 南非(2026/06/11 阿兹特克体育场,基尼奥内斯 9' / 希门尼斯 51' 进球,全场 3 红牌创揭幕战纪录)。
+
+## 如何运行
 
 ```bash
-# Python 3
+# 任意 HTTP 服务器即可(必须用 HTTP,不能双击 file://)
 python -m http.server 8000
-
-# Node.js (需安装 http-server)
-npx http-server -p 8000
-
-# PHP
-php -S localhost:8000
+# 浏览器打开 http://localhost:8000
 ```
 
-然后浏览器打开 <http://localhost:8000>。
+也可用 `npx http-server` 或 `php -S localhost:8000`。
 
-## 如何更新比赛数据 ⭐
+## 如何更新数据
 
-页面所有比赛/赛程/比分都来自 `data/matches.json`,**无需改任何 HTML/JS,只要编辑这个 JSON 文件即可**。
-
-### 单场比赛的字段说明
+### 比赛/赛程(`data/matches.json`)
 
 ```json
 {
-  "id": 1,
-  "date": "2026-06-11",
-  "time": "15:00",
-  "beijingTime": "2026-06-12 03:00",
+  "id": 1, "date": "2026-06-11", "time": "15:00",
   "stage": "小组赛 A 组第 1 轮",
-  "home": "墨西哥",
-  "homeFlag": "🇲🇽",
-  "away": "南非",
-  "awayFlag": "🇿🇦",
-  "score": "2-0",            // 比赛结束后填入,未开始填 null
-  "status": "已结束",          // 三个值: "进行中" / "已结束" / "即将开始" / "待开赛"
-  "venue": "阿兹特克体育场",
-  "city": "墨西哥城",
-  "scorers": [
-    { "team": "home", "player": "基尼奥内斯", "minute": 9 }
-  ],
-  "redCards": 3,
-  "highlights": "揭幕战,东道主墨西哥 2-0 取胜,全场 3 张红牌创揭幕战纪录。"
+  "home": "墨西哥", "homeFlag": "🇲🇽",
+  "away": "南非", "awayFlag": "🇿🇦",
+  "score": "2-0", "status": "已结束",
+  "venue": "阿兹特克体育场", "city": "墨西哥城"
 }
 ```
 
-### 状态值含义
-- `"进行中"` → 卡片显示红色 LIVE 边框 + 脉冲动画
-- `"已结束"` → 显示比分,灰色徽章
-- `"即将开始"` → 蓝色徽章,显示"VS"
-- `"待开赛"` → 同"即将开始",但排在下方
+修改后 30 秒内页面自动刷新(或手动刷新浏览器立即生效)。
 
-### 添加新比赛
-直接复制上面这个 JSON 块,改 `id` 和其他字段,粘贴到 `data.matches` 数组里。
+### 球队信息(`data/teams.json`)
 
-### 更新比分
-- 把 `"score": null` 改成 `"score": "3-1"`
-- 把 `"status": "即将开始"` 改成 `"status": "已结束"`
-- 补全 `scorers` 数组
+```json
+{
+  "code": "FRA", "name": "法国", "flag": "🇫🇷",
+  "group": "I", "fifaRank": 2,
+  "coach": { "name": "迪迪埃·德尚", "age": 56, "tenure": "2012 至今", "style": "4-3-3 防守反击" },
+  "keyPlayers": ["姆巴佩", "登贝莱", "坎特"],
+  "squad": [
+    { "position": "FW", "name": "姆巴佩", "club": "皇家马德里", "number": 10, "isCaptain": true }
+  ]
+}
+```
 
-保存后 **30 秒内**页面会自动刷新(无需手动刷新浏览器)。
+## 技术栈
 
-### 立即生效?
-修改 JSON 后想立即看效果,刷新浏览器即可(无需等 30 秒)。
+- HTML5 + Tailwind CSS (CDN)
+- AOS 滚动入场动画(CDN)
+- GSAP Hero 时间线动画(CDN)
+- Vanilla JavaScript(无框架、无构建)
+- 零后端 / 零 npm / 零构建步骤
 
-## 手动维护清单(赛事期间)
+## 数据来源
 
-| 阶段 | 维护动作 |
-|------|---------|
-| 比赛开始前 | 把 `status` 改为 `"进行中"` |
-| 比赛中 | 持续更新 `score`(半场、终场) |
-| 比赛结束后 | `status: "已结束"`、填入最终 `score` 和 `scorers` |
-| 比赛日结束后 | 修改顶层 `lastUpdated` 字段为当前北京时间 |
+FIFA 官网、ESPN、新华社、央视体育、中国日报、腾讯体育、搜狐体育 — 见 `data/teams.json` 末尾 `sources` 字段。
 
 ## 文件结构
 
 ```
 2026-football/
-├── index.html              # 主页面(13 个区块)
-├── team.html               # 球队详情页(?code=FRA 单文件)
+├── index.html              # 主页(13 个区块)
+├── team.html               # 球队详情页
 ├── data/
 │   ├── matches.json        # 赛程/比分/分组/积分/历史/票务
-│   └── teams.json          # ⭐ 48 队完整信息(含 18 队 26 人名单)
-├── styles/
-│   └── custom.css          # 品牌色、动画、所有区块样式
+│   └── teams.json          # 48 队信息
+├── styles/custom.css       # 品牌色、动画
 ├── scripts/
-│   ├── app.js              # 主页渲染 + 30 秒刷新
-│   └── team.js             # 详情页逻辑(解析 ?code=)
-└── README.md / CLAUDE.md
+│   ├── app.js              # 主页渲染
+│   └── team.js             # 详情页
+├── assets/
+│   └── screenshots/        # README 截图
+└── README.md / CLAUDE.md / .gitignore
 ```
 
-## 技术栈
+## 隐私
 
-- **HTML + Tailwind CSS** (CDN,无构建)
-- **AOS** 滚动入场动画
-- **GSAP** Hero 时间线动画
-- **Vanilla JS** 数据加载与渲染
-- 30 秒定时刷新(模拟"实时")
+仓库中**不含**任何个人身份信息、API 密钥、cookie、token。球员与赛事数据均为公开报道(数据源声明见上)。`lastUpdated` 时间戳仅为维护时间记录。
 
-## 已知限制
+---
 
-- 真实比分**不会自动**从 API 拉取(避免跨域/付费 API),需要用户手动更新 JSON
-- 球队分组的完整 12 组对阵表尚未确定,初次发布仅展示揭幕战与若干示例比赛,后续按需补全
+<a id="english"></a>
 
-## 数据来源
+# 🇬🇧 English
 
-FIFA 官网、ESPN、新华社、央视体育、中国日报 — 见 `matches.json` 末尾 `sources` 字段。
+A **zero-dependency**, pure-static 2026 FIFA World Cup (USA · Canada · Mexico) Chinese-language showcase site. Single-page + detail page, **no npm / no build step / no backend**. All content is driven by two local JSON files.
 
-## 球队详情页 `team.html`
+> ⚠ This is a non-commercial fan project. All player / match information is subject to **official FIFA announcements**.
 
-主页 `#team-detail` 区块列出 48 队卡片,点击任意卡片进入 `team.html?code=XXX` 详情页。
+## Preview
 
-### URL 参数
-- `?code=` 3 字母 FIFA 代码,大小写不敏感
-- 例:`team.html?code=FRA`(法国)/ `team.html?code=BRA`(巴西)/ `team.html?code=ARG`(阿根廷)
-- 错误代码(未知球队)显示"未找到"状态
+### Home page · Hero & 48-Team Grid
 
-### `data/teams.json` 球队数据字段
+| Hero (floating flags + status badge) | 48-Team Detail Grid |
+| --- | --- |
+| ![Home hero](assets/screenshots/01-home-hero.png) | ![Teams grid](assets/screenshots/02-home-teams-grid.png) |
+
+### Team Detail Page (France as example)
+
+| Detail banner + coach | 26-player squad grouped by position |
+| --- | --- |
+| ![France detail](assets/screenshots/03-team-france.png) | ![26-player squad](assets/screenshots/04-team-squad.png) |
+
+### 12-Group Draw
+
+![12 groups](assets/screenshots/05-home-groups.png)
+
+## Features
+
+- 🏠 **13 home-page sections**: stats, format, 12 groups, standings, favorites, live matches, 16 host cities, 48-team quick view, **48-team detail cards**, China national team, history, ticketing, travel
+- 📋 **Standalone team detail page** (`team.html?code=FRA`): 26-player squad, coach, qualifying path, key players
+- 🔄 **30-second auto-refresh** for match data
+- ↩️ **Smart back-navigation**: returning from team detail restores your scroll position
+- 📱 **Responsive + heavy animation**: AOS scroll-in + GSAP hero timeline
+
+## Data Coverage (48 teams total)
+
+- ✅ **15 teams with full 26-man squads**: France / Brazil / Argentina / England / Spain / Portugal / Germany / Morocco / Netherlands / Belgium / Croatia / Switzerland / USA / Mexico / Canada
+- 🟡 **4 teams with partial squads** (flagged `squadIncomplete`): Japan / Korea / Portugal / Germany
+- ⚪ **29 teams** with basic info (coach / group / qualifying path) — squad array is empty pending official release
+
+> Opening match = 🇲🇽 Mexico 2-0 🇿🇦 South Africa (2026-06-11, Estadio Azteca, Quinones 9' / Jimenez 51', 3 red cards — a record).
+
+## Run Locally
+
+```bash
+# Any static HTTP server (must use HTTP, not file://)
+python -m http.server 8000
+# Open http://localhost:8000
+```
+
+## Update Data
+
+### Matches (`data/matches.json`)
 
 ```json
 {
-  "code": "FRA",                      // 3 字母 FIFA 代码(URL 用)
-  "name": "法国", "flag": "🇫🇷",
-  "confederation": "欧洲",
-  "group": "I",                       // 所在组
-  "fifaRank": 2, "favorite": true,
-  "coach": { "name": "...", "age": 56, "tenure": "2012 至今", "style": "4-3-3 防守反击" },
-  "worldCupHistory": "1998/2018 冠军,2022 亚军",
-  "qualifying": "欧洲区 I 组第一直接晋级",
-  "keyPlayers": ["姆巴佩", "登贝莱", "坎特"],
-  "squadListNote": "5/15 官方公布,共 26 人",
+  "id": 1, "date": "2026-06-11", "time": "15:00",
+  "stage": "Group A R1",
+  "home": "Mexico", "homeFlag": "🇲🇽",
+  "away": "South Africa", "awayFlag": "🇿🇦",
+  "score": "2-0", "status": "Finished",
+  "venue": "Estadio Azteca", "city": "Mexico City"
+}
+```
+
+Changes auto-refresh within 30 seconds (or reload the browser to see immediately).
+
+### Teams (`data/teams.json`)
+
+```json
+{
+  "code": "FRA", "name": "France", "flag": "🇫🇷",
+  "group": "I", "fifaRank": 2,
+  "coach": { "name": "Didier Deschamps", "age": 56, "tenure": "2012-present", "style": "4-3-3 counter" },
+  "keyPlayers": ["Mbappe", "Dembele", "Kante"],
   "squad": [
-    { "position": "FW", "positionCn": "前锋", "name": "姆巴佩", "club": "皇家马德里", "number": 10, "isCaptain": true }
-    // ... 25 more
+    { "position": "FW", "name": "Mbappe", "club": "Real Madrid", "number": 10, "isCaptain": true }
   ]
 }
 ```
 
-### 当前收录情况
-- **18 支热门** 法/巴/阿/英/西/葡/德/摩洛哥/荷/比/克/瑞士/美国/墨西哥/加拿大/日本/韩国/乌拉圭/哥伦比亚 — 完整 26 人名单
-- **30 支其他** — 含教练、FIFA 排名、分组、晋级之路、关键球星(待官方公布后补充 `squad` 数组)
+## Tech Stack
 
-### 补充 26 人名单
+- HTML5 + Tailwind CSS (via CDN)
+- AOS scroll-in animations (via CDN)
+- GSAP hero timeline (via CDN)
+- Vanilla JavaScript
+- Zero backend / zero npm / zero build
 
-在 `data/teams.json` 中找到对应球队(按 `code` 字段定位),在 `squad` 数组里追加球员对象即可:
+## Data Sources
 
-```json
-{
-  "position": "FW",      // GK / DF / MF / FW
-  "positionCn": "前锋",   // 中文位置(可选)
-  "name": "球员姓名",
-  "club": "所属俱乐部",
-  "number": 9,
-  "isCaptain": false      // 队长标记
-}
+FIFA.com, ESPN, Xinhua, CCTV Sports, China Daily, Tencent Sports, Sohu Sports — see `data/teams.json` `sources` field.
+
+## File Layout
+
+```
+2026-football/
+├── index.html              # Home (13 sections)
+├── team.html               # Team detail
+├── data/
+│   ├── matches.json        # Schedule / scores / groups / standings / history / tickets
+│   └── teams.json          # 48 teams
+├── styles/custom.css
+├── scripts/
+│   ├── app.js              # Home renderer
+│   └── team.js             # Detail page
+├── assets/
+│   └── screenshots/        # README screenshots
+└── README.md / CLAUDE.md / .gitignore
 ```
 
-### 免责声明
-所有 26 人名单基于 2026 年 5-6 月各国官方公布。详情页顶部有红色免责条,默认显示"以 FIFA 官方为准"。如发现错误直接编辑 `teams.json` 即可。
+## Privacy
+
+This repository contains **no PII, API keys, cookies, or tokens**. Player and match data are sourced from public reporting (sources listed above). The `lastUpdated` timestamp is purely a maintenance marker.
+
+## License
+
+Non-commercial fan project. Team names, player names, club names, and competition marks are property of their respective owners. Use at your own risk for educational/personal purposes only.

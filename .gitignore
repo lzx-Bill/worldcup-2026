@@ -45,3 +45,6 @@ coverage/
 # ===== 项目特有 =====
 # preview 工具配置(本地工具配置,不入库)
 .claude/launch.json
+
+# 截图脚本(本地工具,不入库)
+_screenshot.py

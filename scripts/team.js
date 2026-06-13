@@ -12,6 +12,10 @@ const POSITION_CN = {
   MF: '中场',
   FW: '前锋'
 };
+const POSITION_EN = {
+  GK: 'Goalkeeper', DF: 'Defense', MF: 'Midfield', FW: 'Forward'
+};
+const POSITION_LABEL = window.LANG === 'en' ? POSITION_EN : POSITION_CN;
 
 const POSITION_ORDER = ['GK', 'DF', 'MF', 'FW'];
 
@@ -108,13 +112,13 @@ function renderCoach(coach) {
 
 function renderSquad(squad) {
   if (!Array.isArray(squad) || squad.length === 0) {
+    const en = window.LANG === 'en';
     return `
       <div class="squad-empty">
         <div class="empty-icon">📋</div>
-        <h3>该球队 26 人名单暂未收录</h3>
-        <p>本项目目前只完整收录了 18 支热门球队的 26 人名单。<br>
-        其余球队的名单字段待 FIFA 官方 / 各国足协正式公布后补充。</p>
-        <p class="text-xs text-gray-500 mt-3">如需提前补充,可编辑 <code>data/teams.json</code> 中该队的 <code>squad</code> 字段。</p>
+        <h3>${en ? "This team's 26-man squad is not yet indexed" : '该球队 26 人名单暂未收录'}</h3>
+        <p>${en ? 'This project currently has full 26-man squads for 18 top teams only.<br>The remaining teams\' squad fields will be added once FIFA publishes them.' : '本项目目前只完整收录了 18 支热门球队的 26 人名单。<br>其余球队的名单字段待 FIFA 官方 / 各国足协正式公布后补充。'}</p>
+        <p class="text-xs text-gray-500 mt-3">${en ? 'To add it earlier, edit the <code>data/teams.json</code> file for this team.' : '如需提前补充,可编辑 <code>data/teams.json</code> 中该队的 <code>squad</code> 字段。'}</p>
       </div>
     `;
   }
@@ -138,7 +142,7 @@ function renderSquad(squad) {
         <div class="squad-section">
           <div class="squad-section-head">
             <span class="pos-badge pos-${pos}">${pos}</span>
-            <span class="pos-cn">${POSITION_CN[pos] || pos}</span>
+            <span class="pos-cn">${POSITION_LABEL[pos] || pos}</span>
             <span class="pos-count">${players.length} 人</span>
           </div>
           <div class="squad-grid">
@@ -173,13 +177,16 @@ async function loadTeam() {
   }
 
   try {
-    const r = await fetch(`./data/teams.json?t=${Date.now()}`);
+    const r = await fetch(`${window.DATA_BASE || './data'}/teams.json?t=${Date.now()}&v=en1`);
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const data = await r.json();
     const team = data.teams.find(t => (t.code || '').toUpperCase() === code);
 
     if (!team) {
-      showError(`未找到 code = "${code}" 的球队。请检查 URL。`);
+      showError(`<p style="margin:0.5rem 0;">Team not found: code = "${escapeHtml(code)}"</p><p style="color:#9ca3af; font-size:0.9rem;">Please verify the team code in the URL.</p>`);
+      // 显示"前往首页"降级链接
+      const alt = document.getElementById('backHomeAlt');
+      if (alt) alt.style.display = 'inline-block';
       return;
     }
 

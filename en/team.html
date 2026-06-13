@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Profile · 2026 World Cup</title>
+  <meta name="description" content="2026 World Cup team profile: 26-man squad, coach, qualifying path, tournament history." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link rel="stylesheet" href="../styles/custom.css" />
+</head>
+<body class="bg-mesh">
+
+  <!-- Top fixed disclaimer banner -->
+  <div class="disclaimer-bar disclaimer-bar-fixed" id="disclaimerBar">
+    <span class="disclaimer-icon">⚠️</span>
+    <div>
+      <strong>Information subject to official FIFA announcements</strong> · Player data is based on official 26-man rosters published May–June 2026 (the 2026 rule). If you spot an error, see <a href="../data/teams.json" target="_blank" class="underline">the JSON source</a> or <a href="index.html" class="underline">return to home</a>.
+    </div>
+    <button class="disclaimer-close" onclick="document.getElementById('disclaimerBar').remove()" aria-label="Close">✕</button>
+  </div>
+
+  <!-- Language switcher (top-right) -->
+  <a href="index.html" class="lang-switch" aria-label="Switch to Chinese">
+    <span class="lang-flag">🇨🇳</span><span class="lang-text">中文</span>
+  </a>
+
+  <!-- Slim side nav -->
+  <nav class="side-nav" id="sideNav" aria-label="Page navigation">
+    <a href="#" data-target="back" id="backNavLink"><span class="nav-icon">🔙</span><span class="nav-text">Back</span></a>
+    <a href="#banner" data-target="banner"><span class="nav-icon">🏁</span><span class="nav-text">Name</span></a>
+    <a href="#coach" data-target="coach"><span class="nav-icon">👔</span><span class="nav-text">Coach</span></a>
+    <a href="#squad" data-target="squad"><span class="nav-icon">👥</span><span class="nav-text">Squad</span></a>
+  </nav>
+
+  <!-- Loading / Error states -->
+  <div id="loading" class="state-message">
+    <div class="spinner"></div>
+    <p>Loading team data…</p>
+  </div>
+
+  <div id="errorState" class="state-message" style="display:none;">
+    <div class="error-icon">❌</div>
+    <h2>Team Not Found</h2>
+    <p id="errorDetail">Please check the team code in the URL.</p>
+    <a href="#" class="back-link" id="backErrorLink">← Back</a>
+    <a href="#" class="back-link" id="backHomeAlt" style="display:none; margin-left:0.75rem;">Go to Home</a>
+  </div>
+
+  <main id="mainContent" style="display:none;">
+    <!-- Hero banner -->
+    <section id="banner" class="team-banner">
+      <div class="banner-bg"></div>
+      <div class="banner-inner">
+      <a href="#" class="back-btn" id="backBtn">← Back</a>
+        <div class="banner-content">
+          <div class="banner-flag" id="teamFlag">🏳️</div>
+          <div class="banner-info">
+            <div class="banner-meta">
+              <span class="banner-conf" id="teamConf">—</span>
+              <span class="banner-fav" id="teamFav" style="display:none;">⭐ Title Favorite</span>
+            </div>
+            <h1 class="banner-name" id="teamName">Loading…</h1>
+            <div class="banner-tags">
+              <span class="banner-tag">FIFA Rank <strong id="teamRank">—</strong></span>
+              <span class="banner-tag" id="teamGroupTag">Group <strong id="teamGroup">—</strong></span>
+              <span class="banner-tag" id="teamSquadCountTag">Squad <strong id="teamSquadCount">—</strong></span>
+            </div>
+            <p class="banner-history" id="teamHistory">—</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-6 py-12">
+
+      <!-- Coach + Qualifying path -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+        <div id="coach" class="tip-card" data-aos="fade-up">
+          <h4>👔 Head Coach</h4>
+          <div class="coach-block" id="coachBlock">Loading…</div>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🛫 Qualifying Path</h4>
+          <p id="teamQualifying" class="team-qualifying">—</p>
+          <h4 class="mt-6">⭐ Key Players</h4>
+          <div id="teamKeyPlayers" class="flex flex-wrap gap-2 mt-2"></div>
+        </div>
+      </div>
+
+      <!-- 26-man squad -->
+      <div id="squad" data-aos="fade-up">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+          <h2 class="text-2xl md:text-3xl font-bold">
+            📋 26-Man Squad
+          </h2>
+          <div class="text-sm text-gray-500" id="squadNote">—</div>
+        </div>
+
+        <div id="squadContent"></div>
+      </div>
+
+      <!-- Sources -->
+      <div class="mt-12 text-xs text-gray-500" id="sourcesBlock">
+        <strong>Sources:</strong> <span id="teamSources">—</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-500 text-sm">
+      2026 FIFA World Cup · <a href="#" id="footerBackLink">Back</a> · Subject to official FIFA announcements
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>window.LANG = 'en'; window.DATA_BASE = './data';</script>
+  <script src="../scripts/team.js?v=en1"></script>
+</body>
+</html>

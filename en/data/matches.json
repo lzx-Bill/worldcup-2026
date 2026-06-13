@@ -1,0 +1,1416 @@
+{
+  "lastUpdated": "2026-06-13T10:00:00+08:00",
+  "currentStage": "Group Stage R1",
+  "tournament": {
+    "name": "2026 FIFA World Cup",
+    "edition": "23rd Edition",
+    "hostCountries": [
+      "United States",
+      "Canada",
+      "Mexico"
+    ],
+    "dates": "2026-06-11 to 2026-07-19",
+    "durationDays": 39,
+    "teams": 48,
+    "matches": 104,
+    "venues": 16,
+    "groups": 12,
+    "groupSize": 4,
+    "qualifiedFromGroup": "Top 2 per group + 8 best 3rd-placed teams = 32 advance",
+    "format": "12 groups × 4 teams → R32 → R16 → QF → SF → Final"
+  },
+  "groups": [
+    {
+      "name": "A",
+      "teams": [
+        {
+          "name": "Mexico",
+          "flag": "🇲🇽",
+          "confederation": "CONCACAF",
+          "rank": 15,
+          "fifaCode": "MEX"
+        },
+        {
+          "name": "South Africa",
+          "flag": "🇿🇦",
+          "confederation": "CAF",
+          "rank": 60,
+          "fifaCode": "RSA"
+        },
+        {
+          "name": "South Korea",
+          "flag": "🇰🇷",
+          "confederation": "AFC",
+          "rank": 23,
+          "fifaCode": "KOR"
+        },
+        {
+          "name": "Czechia",
+          "flag": "🇨🇿",
+          "confederation": "UEFA",
+          "rank": 36,
+          "fifaCode": "CZE"
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "teams": [
+        {
+          "name": "Canada",
+          "flag": "🇨🇦",
+          "confederation": "CONCACAF",
+          "rank": 27,
+          "fifaCode": "CAN"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "flag": "🇧🇦",
+          "confederation": "UEFA",
+          "rank": 74,
+          "fifaCode": "BIH"
+        },
+        {
+          "name": "Qatar",
+          "flag": "🇶🇦",
+          "confederation": "AFC",
+          "rank": 34,
+          "fifaCode": "QAT"
+        },
+        {
+          "name": "Switzerland",
+          "flag": "🇨🇭",
+          "confederation": "UEFA",
+          "rank": 19,
+          "fifaCode": "SUI"
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "teams": [
+        {
+          "name": "Brazil",
+          "flag": "🇧🇷",
+          "confederation": "CONMEBOL",
+          "rank": 5,
+          "fifaCode": "BRA"
+        },
+        {
+          "name": "Morocco",
+          "flag": "🇲🇦",
+          "confederation": "CAF",
+          "rank": 11,
+          "fifaCode": "MAR"
+        },
+        {
+          "name": "Haiti",
+          "flag": "🇭🇹",
+          "confederation": "CONCACAF",
+          "rank": 84,
+          "fifaCode": "HAI"
+        },
+        {
+          "name": "Scotland",
+          "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+          "confederation": "UEFA",
+          "rank": 38,
+          "fifaCode": "SCO"
+        }
+      ]
+    },
+    {
+      "name": "D",
+      "teams": [
+        {
+          "name": "United States",
+          "flag": "🇺🇸",
+          "confederation": "CONCACAF",
+          "rank": 16,
+          "fifaCode": "USA"
+        },
+        {
+          "name": "Paraguay",
+          "flag": "🇵🇾",
+          "confederation": "CONMEBOL",
+          "rank": 42,
+          "fifaCode": "PAR"
+        },
+        {
+          "name": "Australia",
+          "flag": "🇦🇺",
+          "confederation": "AFC",
+          "rank": 24,
+          "fifaCode": "AUS"
+        },
+        {
+          "name": "Türkiye",
+          "flag": "🇹🇷",
+          "confederation": "UEFA",
+          "rank": 25,
+          "fifaCode": "TUR"
+        }
+      ]
+    },
+    {
+      "name": "E",
+      "teams": [
+        {
+          "name": "Germany",
+          "flag": "🇩🇪",
+          "confederation": "UEFA",
+          "rank": 9,
+          "fifaCode": "GER"
+        },
+        {
+          "name": "Sweden",
+          "flag": "🇸🇪",
+          "confederation": "UEFA",
+          "rank": 28,
+          "fifaCode": "SWE"
+        },
+        {
+          "name": "Cameroon",
+          "flag": "🇨🇲",
+          "confederation": "CAF",
+          "rank": 49,
+          "fifaCode": "CMR"
+        },
+        {
+          "name": "Ecuador",
+          "flag": "🇪🇨",
+          "confederation": "CONMEBOL",
+          "rank": 30,
+          "fifaCode": "ECU"
+        }
+      ]
+    },
+    {
+      "name": "F",
+      "teams": [
+        {
+          "name": "Netherlands",
+          "flag": "🇳🇱",
+          "confederation": "UEFA",
+          "rank": 7,
+          "fifaCode": "NED"
+        },
+        {
+          "name": "Japan",
+          "flag": "🇯🇵",
+          "confederation": "AFC",
+          "rank": 18,
+          "fifaCode": "JPN"
+        },
+        {
+          "name": "Tunisia",
+          "flag": "🇹🇳",
+          "confederation": "CAF",
+          "rank": 41,
+          "fifaCode": "TUN"
+        },
+        {
+          "name": "Poland",
+          "flag": "🇵🇱",
+          "confederation": "UEFA",
+          "rank": 32,
+          "fifaCode": "POL"
+        }
+      ]
+    },
+    {
+      "name": "G",
+      "teams": [
+        {
+          "name": "Belgium",
+          "flag": "🇧🇪",
+          "confederation": "UEFA",
+          "rank": 8,
+          "fifaCode": "BEL"
+        },
+        {
+          "name": "Iran",
+          "flag": "🇮🇷",
+          "confederation": "AFC",
+          "rank": 20,
+          "fifaCode": "IRN"
+        },
+        {
+          "name": "Egypt",
+          "flag": "🇪🇬",
+          "confederation": "CAF",
+          "rank": 35,
+          "fifaCode": "EGY"
+        },
+        {
+          "name": "New Zealand",
+          "flag": "🇳🇿",
+          "confederation": "OFC",
+          "rank": 86,
+          "fifaCode": "NZL"
+        }
+      ]
+    },
+    {
+      "name": "H",
+      "teams": [
+        {
+          "name": "Spain",
+          "flag": "🇪🇸",
+          "confederation": "UEFA",
+          "rank": 3,
+          "fifaCode": "ESP"
+        },
+        {
+          "name": "Uruguay",
+          "flag": "🇺🇾",
+          "confederation": "CONMEBOL",
+          "rank": 14,
+          "fifaCode": "URU"
+        },
+        {
+          "name": "Saudi Arabia",
+          "flag": "🇸🇦",
+          "confederation": "AFC",
+          "rank": 56,
+          "fifaCode": "KSA"
+        },
+        {
+          "name": "Cape Verde",
+          "flag": "🇨🇻",
+          "confederation": "CAF",
+          "rank": 65,
+          "fifaCode": "CPV"
+        }
+      ]
+    },
+    {
+      "name": "I",
+      "teams": [
+        {
+          "name": "France",
+          "flag": "🇫🇷",
+          "confederation": "UEFA",
+          "rank": 2,
+          "fifaCode": "FRA"
+        },
+        {
+          "name": "Senegal",
+          "flag": "🇸🇳",
+          "confederation": "CAF",
+          "rank": 17,
+          "fifaCode": "SEN"
+        },
+        {
+          "name": "Norway",
+          "flag": "🇳🇴",
+          "confederation": "UEFA",
+          "rank": 29,
+          "fifaCode": "NOR"
+        },
+        {
+          "name": "Panama",
+          "flag": "🇵🇦",
+          "confederation": "CONCACAF",
+          "rank": 45,
+          "fifaCode": "PAN"
+        }
+      ]
+    },
+    {
+      "name": "J",
+      "teams": [
+        {
+          "name": "Argentina",
+          "flag": "🇦🇷",
+          "confederation": "CONMEBOL",
+          "rank": 1,
+          "fifaCode": "ARG"
+        },
+        {
+          "name": "Algeria",
+          "flag": "🇩🇿",
+          "confederation": "CAF",
+          "rank": 37,
+          "fifaCode": "ALG"
+        },
+        {
+          "name": "Jordan",
+          "flag": "🇯🇴",
+          "confederation": "AFC",
+          "rank": 64,
+          "fifaCode": "JOR"
+        },
+        {
+          "name": "Austria",
+          "flag": "🇦🇹",
+          "confederation": "UEFA",
+          "rank": 22,
+          "fifaCode": "AUT"
+        }
+      ]
+    },
+    {
+      "name": "K",
+      "teams": [
+        {
+          "name": "Portugal",
+          "flag": "🇵🇹",
+          "confederation": "UEFA",
+          "rank": 6,
+          "fifaCode": "POR"
+        },
+        {
+          "name": "Uzbekistan",
+          "flag": "🇺🇿",
+          "confederation": "AFC",
+          "rank": 50,
+          "fifaCode": "UZB"
+        },
+        {
+          "name": "Colombia",
+          "flag": "🇨🇴",
+          "confederation": "CONMEBOL",
+          "rank": 13,
+          "fifaCode": "COL"
+        },
+        {
+          "name": "Ghana",
+          "flag": "🇬🇭",
+          "confederation": "CAF",
+          "rank": 72,
+          "fifaCode": "GHA"
+        }
+      ]
+    },
+    {
+      "name": "L",
+      "teams": [
+        {
+          "name": "England",
+          "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "confederation": "UEFA",
+          "rank": 4,
+          "fifaCode": "ENG"
+        },
+        {
+          "name": "Croatia",
+          "flag": "🇭🇷",
+          "confederation": "UEFA",
+          "rank": 10,
+          "fifaCode": "CRO"
+        },
+        {
+          "name": "Gabon",
+          "flag": "🇬🇦",
+          "confederation": "CAF",
+          "rank": 79,
+          "fifaCode": "GAB"
+        },
+        {
+          "name": "Chile",
+          "flag": "🇨🇱",
+          "confederation": "CONMEBOL",
+          "rank": 47,
+          "fifaCode": "CHI"
+        }
+      ]
+    }
+  ],
+  "standings": {
+    "A": [
+      {
+        "team": "Mexico",
+        "flag": "🇲🇽",
+        "played": 1,
+        "won": 1,
+        "draw": 0,
+        "lost": 0,
+        "gf": 2,
+        "ga": 0,
+        "pts": 3
+      },
+      {
+        "team": "South Korea",
+        "flag": "🇰🇷",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Czechia",
+        "flag": "🇨🇿",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "South Africa",
+        "flag": "🇿🇦",
+        "played": 1,
+        "won": 0,
+        "draw": 0,
+        "lost": 1,
+        "gf": 0,
+        "ga": 2,
+        "pts": 0
+      }
+    ],
+    "B": [
+      {
+        "team": "Canada",
+        "flag": "🇨🇦",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Bosnia and Herzegovina",
+        "flag": "🇧🇦",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Qatar",
+        "flag": "🇶🇦",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Switzerland",
+        "flag": "🇨🇭",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "flag": "🇧🇷",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Morocco",
+        "flag": "🇲🇦",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Haiti",
+        "flag": "🇭🇹",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Scotland",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      }
+    ],
+    "D": [
+      {
+        "team": "United States",
+        "flag": "🇺🇸",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Paraguay",
+        "flag": "🇵🇾",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Australia",
+        "flag": "🇦🇺",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      },
+      {
+        "team": "Türkiye",
+        "flag": "🇹🇷",
+        "played": 0,
+        "won": 0,
+        "draw": 0,
+        "lost": 0,
+        "gf": 0,
+        "ga": 0,
+        "pts": 0
+      }
+    ]
+  },
+  "hostCities": [
+    {
+      "country": "USA",
+      "city": "Atlanta",
+      "stadium": "Mercedes-Benz Stadium",
+      "capacity": 71000,
+      "region": "US Southeast",
+      "matches": 8,
+      "highlight": "1996 Olympic host, southeast sports hub"
+    },
+    {
+      "country": "USA",
+      "city": "Boston",
+      "stadium": "Gillette Stadium",
+      "capacity": 65878,
+      "region": "US Northeast",
+      "matches": 7,
+      "highlight": "NFL Patriots home, east coast gateway"
+    },
+    {
+      "country": "USA",
+      "city": "Dallas",
+      "stadium": "AT&T Stadium",
+      "capacity": 80000,
+      "region": "US South",
+      "matches": 9,
+      "highlight": "NFL Cowboys home, retractable roof, top-5 US capacity"
+    },
+    {
+      "country": "USA",
+      "city": "Houston",
+      "stadium": "NRG Stadium",
+      "capacity": 72220,
+      "region": "US South",
+      "matches": 7,
+      "highlight": "Space City, second-largest Texas sports market"
+    },
+    {
+      "country": "USA",
+      "city": "Kansas City",
+      "stadium": "箭头头体育场",
+      "capacity": 76416,
+      "region": "US Midwest",
+      "matches": 6,
+      "highlight": "NFL Chiefs home, one of the most passionate fan atmospheres"
+    },
+    {
+      "country": "USA",
+      "city": "Los Angeles",
+      "stadium": "SoFi Stadium",
+      "capacity": 70240,
+      "region": "US West",
+      "matches": 8,
+      "highlight": "2022 Super Bowl venue, Hollywood glamour"
+    },
+    {
+      "country": "USA",
+      "city": "Miami",
+      "stadium": "Hard Rock Stadium",
+      "capacity": 65326,
+      "region": "US Southeast",
+      "matches": 7,
+      "highlight": "Miami Open host, Latin cultural center"
+    },
+    {
+      "country": "USA",
+      "city": "New York/New Jersey",
+      "stadium": "MetLife Stadium",
+      "capacity": 82500,
+      "region": "US Northeast",
+      "matches": 8,
+      "highlight": "**决赛场地**,NFL 喷气机/巨人主场,容量全美前二"
+    },
+    {
+      "country": "USA",
+      "city": "Philadelphia",
+      "stadium": "Lincoln Financial Field",
+      "capacity": 69596,
+      "region": "US Northeast",
+      "matches": 6,
+      "highlight": "Birthplace of the Declaration of Independence, rich history"
+    },
+    {
+      "country": "USA",
+      "city": "Seattle",
+      "stadium": "Lumen Field",
+      "capacity": 69000,
+      "region": "US West",
+      "matches": 6,
+      "highlight": "Home of Microsoft and Amazon HQs, tech mecca"
+    },
+    {
+      "country": "USA",
+      "city": "Santa Clara",
+      "stadium": "Levi's Stadium",
+      "capacity": 68500,
+      "region": "US West",
+      "matches": 6,
+      "highlight": "Heart of Silicon Valley, NFL 49ers home"
+    },
+    {
+      "country": "Mexico",
+      "city": "Mexico City",
+      "stadium": "Estadio Azteca",
+      "capacity": 87523,
+      "region": "Central Mexico",
+      "matches": 5,
+      "highlight": "**揭幕战场地**,1970/1986 决赛地,史上唯一两次举办世界杯决赛的球场"
+    },
+    {
+      "country": "Mexico",
+      "city": "Guadalajara",
+      "stadium": "Estadio Akron",
+      "capacity": 49850,
+      "region": "Western Mexico",
+      "matches": 4,
+      "highlight": "Mexico's second-largest city, birthplace of tequila"
+    },
+    {
+      "country": "Mexico",
+      "city": "Monterrey",
+      "stadium": "Estadio BBVA",
+      "capacity": 53500,
+      "region": "Northern Mexico",
+      "matches": 4,
+      "highlight": "Industrial hub, on the US border"
+    },
+    {
+      "country": "Canada",
+      "city": "Toronto",
+      "stadium": "Rogers Centre",
+      "capacity": 49282,
+      "region": "East Canada",
+      "matches": 6,
+      "highlight": "Retractable roof (for winter), Canada's largest city"
+    },
+    {
+      "country": "Canada",
+      "city": "Vancouver",
+      "stadium": "BC Place",
+      "capacity": 54500,
+      "region": "West Canada",
+      "matches": 7,
+      "highlight": "2010 Winter Olympics host, stunning nature"
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "date": "2026-06-11",
+      "time": "15:00",
+      "beijingTime": "2026-06-12 03:00",
+      "stage": "Group A R1",
+      "group": "A",
+      "home": "Mexico",
+      "homeFlag": "🇲🇽",
+      "away": "South Africa",
+      "awayFlag": "🇿🇦",
+      "score": "2-0",
+      "status": "Finished",
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "scorers": [
+        {
+          "team": "home",
+          "player": "Roberto Alvarado",
+          "minute": 9
+        },
+        {
+          "team": "home",
+          "player": "Santiago Giménez",
+          "minute": 51
+        }
+      ],
+      "redCards": 3,
+      "highlights": "揭幕战,东道主墨西哥 2-0 取胜,开场 9 分钟基尼奥内斯闪击破门,3 张红牌创揭幕战纪录。"
+    },
+    {
+      "id": 2,
+      "date": "2026-06-12",
+      "time": "19:00",
+      "beijingTime": "2026-06-13 07:00",
+      "stage": "Group A R1",
+      "group": "A",
+      "home": "South Korea",
+      "homeFlag": "🇰🇷",
+      "away": "Czechia",
+      "awayFlag": "🇨🇿",
+      "score": null,
+      "status": "Upcoming",
+      "venue": "Rogers Centre",
+      "city": "Toronto",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "Asian debut — South Korea chase a winning start, Son Heung-min leads the line."
+    },
+    {
+      "id": 3,
+      "date": "2026-06-12",
+      "time": "20:00",
+      "beijingTime": "2026-06-13 08:00",
+      "stage": "Group D R1",
+      "group": "D",
+      "home": "United States",
+      "homeFlag": "🇺🇸",
+      "away": "Paraguay",
+      "awayFlag": "🇵🇾",
+      "score": null,
+      "status": "Upcoming",
+      "venue": "SoFi Stadium",
+      "city": "Los Angeles",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "Hosts USA make their debut — Pulisic leads, home atmosphere electric."
+    },
+    {
+      "id": 4,
+      "date": "2026-06-13",
+      "time": "18:00",
+      "beijingTime": "2026-06-14 06:00",
+      "stage": "Group B R1",
+      "group": "B",
+      "home": "Canada",
+      "homeFlag": "🇨🇦",
+      "away": "Bosnia and Herzegovina",
+      "awayFlag": "🇧🇦",
+      "score": null,
+      "status": "Scheduled",
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "Hosts Canada take the field; Bosnia earned their first-ever berth via play-offs."
+    },
+    {
+      "id": 5,
+      "date": "2026-06-13",
+      "time": "20:00",
+      "beijingTime": "2026-06-14 08:00",
+      "stage": "Group C R1",
+      "group": "C",
+      "home": "Brazil",
+      "homeFlag": "🇧🇷",
+      "away": "Morocco",
+      "awayFlag": "🇲🇦",
+      "score": null,
+      "status": "Scheduled",
+      "venue": "MetLife Stadium",
+      "city": "New York/New Jersey",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "Five-time champion Brazil's opener against 2022 dark horse Morocco."
+    },
+    {
+      "id": 6,
+      "date": "2026-07-19",
+      "time": "15:00",
+      "beijingTime": "2026-07-20 03:00",
+      "stage": "Final",
+      "home": "待定",
+      "homeFlag": "🏆",
+      "away": "待定",
+      "awayFlag": "🏆",
+      "score": null,
+      "status": "Scheduled",
+      "venue": "MetLife Stadium",
+      "city": "New York/New Jersey",
+      "scorers": [],
+      "redCards": 0,
+      "highlights": "Final night — the world champion is crowned."
+    }
+  ],
+  "teamsByConfederation": {
+    "Europe (16 teams)": [
+      {
+        "name": "France",
+        "flag": "🇫🇷",
+        "rank": 2,
+        "favorite": true
+      },
+      {
+        "name": "England",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "rank": 4,
+        "favorite": true
+      },
+      {
+        "name": "Spain",
+        "flag": "🇪🇸",
+        "rank": 3,
+        "favorite": true
+      },
+      {
+        "name": "Portugal",
+        "flag": "🇵🇹",
+        "rank": 6,
+        "favorite": true
+      },
+      {
+        "name": "Germany",
+        "flag": "🇩🇪",
+        "rank": 9,
+        "favorite": true
+      },
+      {
+        "name": "Netherlands",
+        "flag": "🇳🇱",
+        "rank": 7,
+        "favorite": false
+      },
+      {
+        "name": "Belgium",
+        "flag": "🇧🇪",
+        "rank": 8,
+        "favorite": false
+      },
+      {
+        "name": "Croatia",
+        "flag": "🇭🇷",
+        "rank": 10,
+        "favorite": false
+      },
+      {
+        "name": "Switzerland",
+        "flag": "🇨🇭",
+        "rank": 19,
+        "favorite": false
+      },
+      {
+        "name": "意大利",
+        "flag": "🇮🇹",
+        "rank": 12,
+        "favorite": false
+      },
+      {
+        "name": "丹麦",
+        "flag": "🇩🇰",
+        "rank": 21,
+        "favorite": false
+      },
+      {
+        "name": "Poland",
+        "flag": "🇵🇱",
+        "rank": 32,
+        "favorite": false
+      },
+      {
+        "name": "Austria",
+        "flag": "🇦🇹",
+        "rank": 22,
+        "favorite": false
+      },
+      {
+        "name": "塞尔维亚",
+        "flag": "🇷🇸",
+        "rank": 33,
+        "favorite": false
+      },
+      {
+        "name": "Czechia",
+        "flag": "🇨🇿",
+        "rank": 36,
+        "favorite": false
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "flag": "🇧🇦",
+        "rank": 74,
+        "favorite": false
+      }
+    ],
+    "South America (6 teams)": [
+      {
+        "name": "Argentina",
+        "flag": "🇦🇷",
+        "rank": 1,
+        "favorite": true
+      },
+      {
+        "name": "Brazil",
+        "flag": "🇧🇷",
+        "rank": 5,
+        "favorite": true
+      },
+      {
+        "name": "Colombia",
+        "flag": "🇨🇴",
+        "rank": 13,
+        "favorite": false
+      },
+      {
+        "name": "Uruguay",
+        "flag": "🇺🇾",
+        "rank": 14,
+        "favorite": false
+      },
+      {
+        "name": "Ecuador",
+        "flag": "🇪🇨",
+        "rank": 30,
+        "favorite": false
+      },
+      {
+        "name": "Paraguay",
+        "flag": "🇵🇾",
+        "rank": 42,
+        "favorite": false
+      }
+    ],
+    "Asia (8 teams)": [
+      {
+        "name": "Japan",
+        "flag": "🇯🇵",
+        "rank": 18,
+        "favorite": false
+      },
+      {
+        "name": "Iran",
+        "flag": "🇮🇷",
+        "rank": 20,
+        "favorite": false
+      },
+      {
+        "name": "South Korea",
+        "flag": "🇰🇷",
+        "rank": 23,
+        "favorite": false
+      },
+      {
+        "name": "Australia",
+        "flag": "🇦🇺",
+        "rank": 24,
+        "favorite": false
+      },
+      {
+        "name": "Qatar",
+        "flag": "🇶🇦",
+        "rank": 34,
+        "favorite": false
+      },
+      {
+        "name": "Saudi Arabia",
+        "flag": "🇸🇦",
+        "rank": 56,
+        "favorite": false
+      },
+      {
+        "name": "Jordan",
+        "flag": "🇯🇴",
+        "rank": 64,
+        "favorite": false
+      },
+      {
+        "name": "Uzbekistan",
+        "flag": "🇺🇿",
+        "rank": 50,
+        "favorite": false
+      }
+    ],
+    "Africa (9 teams)": [
+      {
+        "name": "Morocco",
+        "flag": "🇲🇦",
+        "rank": 11,
+        "favorite": false
+      },
+      {
+        "name": "Senegal",
+        "flag": "🇸🇳",
+        "rank": 17,
+        "favorite": false
+      },
+      {
+        "name": "Tunisia",
+        "flag": "🇹🇳",
+        "rank": 41,
+        "favorite": false
+      },
+      {
+        "name": "Cameroon",
+        "flag": "🇨🇲",
+        "rank": 49,
+        "favorite": false
+      },
+      {
+        "name": "Egypt",
+        "flag": "🇪🇬",
+        "rank": 35,
+        "favorite": false
+      },
+      {
+        "name": "Ghana",
+        "flag": "🇬🇭",
+        "rank": 72,
+        "favorite": false
+      },
+      {
+        "name": "Algeria",
+        "flag": "🇩🇿",
+        "rank": 37,
+        "favorite": false
+      },
+      {
+        "name": "Cape Verde",
+        "flag": "🇨🇻",
+        "rank": 65,
+        "favorite": false
+      },
+      {
+        "name": "South Africa",
+        "flag": "🇿🇦",
+        "rank": 60,
+        "favorite": false
+      }
+    ],
+    "CONCACAF (6 teams)": [
+      {
+        "name": "Mexico",
+        "flag": "🇲🇽",
+        "rank": 15,
+        "favorite": true
+      },
+      {
+        "name": "United States",
+        "flag": "🇺🇸",
+        "rank": 16,
+        "favorite": false
+      },
+      {
+        "name": "Canada",
+        "flag": "🇨🇦",
+        "rank": 27,
+        "favorite": false
+      },
+      {
+        "name": "Panama",
+        "flag": "🇵🇦",
+        "rank": 45,
+        "favorite": false
+      },
+      {
+        "name": "Haiti",
+        "flag": "🇭🇹",
+        "rank": 84,
+        "favorite": false
+      },
+      {
+        "name": "哥斯达黎加",
+        "flag": "🇨🇷",
+        "rank": 52,
+        "favorite": false
+      }
+    ],
+    "Oceania (1 team)": [
+      {
+        "name": "New Zealand",
+        "flag": "🇳🇿",
+        "rank": 86,
+        "favorite": false
+      }
+    ]
+  },
+  "favorites": [
+    {
+      "name": "France",
+      "flag": "🇫🇷",
+      "rank": 2,
+      "stars": [
+        "Kylian Mbappé",
+        "格列兹曼"
+      ],
+      "odds": "5/1",
+      "note": "卫冕冠军,核心阵容稳定"
+    },
+    {
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "rank": 5,
+      "stars": [
+        "Vinícius Jr.",
+        "罗德里戈"
+      ],
+      "odds": "11/2",
+      "note": "5-star Brazil, fearsome attack"
+    },
+    {
+      "name": "England",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "rank": 4,
+      "stars": [
+        "Jude Bellingham",
+        "Harry Kane"
+      ],
+      "odds": "6/1",
+      "note": "2022 R8 side, youth explosion"
+    },
+    {
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "rank": 1,
+      "stars": [
+        "梅西(最后一届)"
+      ],
+      "odds": "7/1",
+      "note": "Defending champions, Messi's farewell"
+    },
+    {
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "rank": 3,
+      "stars": [
+        "Pedri",
+        "Lamine Yamal"
+      ],
+      "odds": "8/1",
+      "note": "Euro champion backbone"
+    },
+    {
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "rank": 9,
+      "stars": [
+        "Jamal Musiala",
+        "Florian Wirtz"
+      ],
+      "odds": "10/1",
+      "note": "One of three hosts, deep heritage"
+    }
+  ],
+  "chinaTeam": {
+    "qualified": false,
+    "lastAppearance": "2002 Korea/Japan世界杯",
+    "consecutiveMissed": 6,
+    "qualifyingGroup": "AFC 18-team Group C",
+    "finalStanding": "5th/6th · Eliminated early",
+    "summary": "China finished 5th/6th in AFC's 18-team Group C and was eliminated two rounds early. This is China's 6th consecutive missed World Cup, 24 years since the 2002 Korea/Japan edition.",
+    "keyMatches": [
+      {
+        "date": "2024-09-10",
+        "opponent": "Saudi Arabia",
+        "result": "1-2 (Home loss)",
+        "note": "Held 0-0 away until stoppage time, then conceded"
+      },
+      {
+        "date": "2024-10-10",
+        "opponent": "Australia",
+        "result": "1-3 (Home loss)",
+        "note": "Threw away a lead at home"
+      },
+      {
+        "date": "2025-03-20",
+        "opponent": "沙特(客场)",
+        "result": "0-1 (Away loss)",
+        "note": "Dropped to the bottom of the standings"
+      }
+    ]
+  },
+  "history": {
+    "firstEver": 1930,
+    "tournamentsHeld": 22,
+    "trophies": [
+      {
+        "year": 2022,
+        "host": "Qatar",
+        "champion": "Argentina",
+        "runnerUp": "France"
+      },
+      {
+        "year": 2018,
+        "host": "俄罗斯",
+        "champion": "France",
+        "runnerUp": "Croatia"
+      },
+      {
+        "year": 2014,
+        "host": "Brazil",
+        "champion": "Germany",
+        "runnerUp": "Argentina"
+      },
+      {
+        "year": 2010,
+        "host": "South Africa",
+        "champion": "Spain",
+        "runnerUp": "Netherlands"
+      },
+      {
+        "year": 2006,
+        "host": "Germany",
+        "champion": "意大利",
+        "runnerUp": "France"
+      },
+      {
+        "year": 2002,
+        "host": "韩日",
+        "champion": "Brazil",
+        "runnerUp": "Germany"
+      }
+    ],
+    "mostTitles": [
+      {
+        "team": "Brazil",
+        "count": 5
+      },
+      {
+        "team": "Germany",
+        "count": 4
+      },
+      {
+        "team": "意大利",
+        "count": 4
+      },
+      {
+        "team": "Argentina",
+        "count": 3
+      },
+      {
+        "team": "France",
+        "count": 2
+      }
+    ],
+    "records": [
+      {
+        "title": "首次三国联办",
+        "detail": "USA / Canada / Mexico, first ever"
+      },
+      {
+        "title": "首次 48 队扩军",
+        "detail": "from 32 to 48 teams"
+      },
+      {
+        "title": "最多比赛场次",
+        "detail": "104 场(原 64 场)"
+      },
+      {
+        "title": "跨度最长",
+        "detail": "3 countries, 16 cities, 4 time zones"
+      },
+      {
+        "title": "最贵揭幕战票价",
+        "detail": "Estadio Azteca average ticket $580"
+      }
+    ]
+  },
+  "ticketing": {
+    "presalePhases": [
+      {
+        "phase": "第一轮抽签",
+        "date": "2025-09-10 ~ 2025-09-19",
+        "status": "Closed"
+      },
+      {
+        "phase": "第二轮抽签",
+        "date": "2025-10-27 ~ 2025-10-31",
+        "status": "Closed"
+      },
+      {
+        "phase": "第三轮抽签",
+        "date": "2026-01-12 ~ 2026-01-27",
+        "status": "Closed"
+      },
+      {
+        "phase": "公开销售(Resale)",
+        "date": "2026-03 起",
+        "status": "Active now"
+      }
+    ],
+    "priceRange": "$60 (group-stage floor) ~ $6,000+ (final ceiling)",
+    "platform": "FIFA.com/tickets",
+    "broadcast": {
+      "中国": "CCTV-5、央视体育、咪咕视频",
+      "美国": "FOX、Telemundo",
+      "英国": "BBC、ITV",
+      "全球流媒体": "FIFA+"
+    }
+  },
+  "travel": {
+    "visa": {
+      "United States": "B1/B2 visa (interview required)",
+      "Canada": "eTA or visa",
+      "Mexico": "Visa-free with US/Canada/UK/Japan/Schengen visa, or apply separately"
+    },
+    "currency": {
+      "United States": "USD",
+      "Canada": "CAD",
+      "Mexico": "MXN"
+    },
+    "timezones": "Spans UTC-5 to UTC-8 (USA & Canada), UTC-6 (Mexico) — 4-5 time zones",
+    "language": {
+      "United States": "English (Spanish widely spoken)",
+      "Canada": "English / French",
+      "Mexico": "Spanish"
+    },
+    "tips": [
+      "Check visa rules for each country well in advance",
+      "Heavy traffic on match days — arrive 3 hours early",
+      "Mexico City is at 2,240 m altitude — watch for altitude sickness",
+      "No large bags or water bottles in stadiums — locker fees apply",
+      "Tipping 15-20% in the US for service",
+      "Toronto/Vancouver accept eTA — cheaper airfare options"
+    ]
+  },
+  "sources": [
+    "FIFA.com",
+    "ESPN",
+    "Xinhua",
+    "CCTV Sports",
+    "China Daily",
+    "Tencent Sports",
+    "Sohu Sports"
+  ]
+}

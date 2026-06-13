@@ -4,13 +4,23 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 项目概览
 
-2026 美加墨世界杯中文展示专题页。**单页 + 详情页**纯静态站点,无构建步骤。
+2026 美加墨世界杯中文/英文双语展示专题页。**单页 + 详情页**纯静态站点,无构建步骤。
 - **主页** `index.html` 含 13 个区块(顶部/数据/赛制/分组/积分榜/热门/赛程/城市/球队速览/球队详情/国足/历史/票务/旅行)
+- **英文主页** `en/index.html` — 完整英文版,顶部"CN 中文"按钮切换
 - **详情页** `team.html?code=FRA` 动态加载 48 队中任一队详情
+- **英文详情页** `en/team.html?code=FRA`
 
 数据更新方式:
 - `data/matches.json` 比赛/赛程/比分/分组/积分/历史/票务,30 秒自动刷新
-- `data/teams.json` 48 队信息(含 18 支热门完整 26 人名单),用户手动维护
+- `en/data/matches.json` 英文版数据(手动同步)
+- `data/teams.json` 48 队信息(含 18 支热门完整 26 人名单)
+- `en/data/teams.json` 英文版球队数据
+
+### 语言切换机制
+- 根目录 `index.html` 在 `head` 前用 inline script 设 `window.DATA_BASE = './data'`
+- `en/index.html` 在 inline script 设 `window.DATA_BASE = './data'`(从 en 子目录出发,需用 `./`)
+- 顶部右上角有"CN 中文"/"EN"圆形按钮互跳
+- JS 内部用 `getDataBase()` 函数运行时读取 `window.DATA_BASE`,确保子目录路径正确
 
 ## 常用命令
 

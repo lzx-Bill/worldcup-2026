@@ -469,6 +469,40 @@ footer .data-refresh .dot {
 }
 
 /* ============ 侧边导航栏(右侧文字条,常驻) ============ */
+
+/* 顶部语言切换按钮 */
+.lang-switch {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+  z-index: 60;
+}
+
+.lang-switch:hover {
+  background: rgba(245, 197, 24, 0.15);
+  border-color: var(--fifa-gold);
+  color: var(--fifa-gold);
+  transform: translateY(-1px);
+}
+
+.lang-switch .lang-flag { font-size: 1.1rem; }
+
 .side-nav {
   position: fixed;
   right: 1.25rem;

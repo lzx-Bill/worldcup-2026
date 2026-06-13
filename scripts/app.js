@@ -3,8 +3,12 @@
  * 职责:加载 JSON,渲染赛程/城市/球队,定时刷新,AOS/GSAP 初始化
  * =========================================================== */
 
-const DATA_URL = './data/matches.json';
-const REFRESH_INTERVAL_MS = 30 * 1000; // 30 秒
+const REFRESH_INTERVAL_MS = 30 * 1000; // 30 seconds
+function getDataBase() {
+  return (typeof window !== 'undefined' && window.DATA_BASE) || './data';
+}
+function matchesUrl()  { return `${getDataBase()}/matches.json`; }
+function teamsUrl()    { return `${getDataBase()}/teams.json`; }
 
 let dataCache = null;
 let refreshTimerId = null;
@@ -49,7 +53,7 @@ function statusText(status) {
 async function loadData() {
   try {
     // 加时间戳避免浏览器缓存
-    const res = await fetch(`${DATA_URL}?t=${Date.now()}`);
+    const res = await fetch(`${matchesUrl()}?t=${Date.now()}&v=en1`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     dataCache = data;
@@ -117,15 +121,15 @@ function renderMatches(matches) {
 
   document.getElementById('liveMatches').innerHTML = live.length
     ? live.map(renderMatchCard).join('')
-    : '<p class="text-gray-500 text-sm col-span-full">暂无进行中的比赛</p>';
+    : `<p class="text-gray-500 text-sm col-span-full">${window.LANG === 'en' ? 'No live matches currently' : '暂无进行中的比赛'}</p>`;
 
   document.getElementById('upcomingMatches').innerHTML = upcoming.length
     ? upcoming.slice(0, 6).map(renderMatchCard).join('')
-    : '<p class="text-gray-500 text-sm col-span-full">暂无即将开始的比赛</p>';
+    : `<p class="text-gray-500 text-sm col-span-full">${window.LANG === 'en' ? 'No upcoming matches' : '暂无即将开始的比赛'}</p>`;
 
   document.getElementById('finishedMatches').innerHTML = finished.length
     ? finished.slice(0, 6).map(renderMatchCard).join('')
-    : '<p class="text-gray-500 text-sm col-span-full">暂无已结束的比赛</p>';
+    : `<p class="text-gray-500 text-sm col-span-full">${window.LANG === 'en' ? 'No finished matches yet' : '暂无已结束的比赛'}</p>`;
 
   // 重新触发 AOS(动态渲染后)
   if (window.AOS) AOS.refresh();
@@ -322,12 +326,12 @@ function renderHistory(history) {
 // ========== 球队详情卡片网格(主页入口) ==========
 async function renderTeamsGrid() {
   try {
-    const r = await fetch(`./data/teams.json?t=${Date.now()}`);
+    const r = await fetch(`${teamsUrl()}?t=${Date.now()}&v=en1`);
     if (!r.ok) return;
     const data = await r.json();
     const html = data.teams.map((t, i) => {
       const fav = t.favorite ? '<span class="team-fav">⭐</span>' : '';
-      const groupTxt = t.group && t.group !== '—' ? `${t.group} 组` : '未晋级';
+      const groupTxt = t.group && t.group !== '—' ? `${t.group} ${window.LANG === 'en' ? '' : '组'}` : (window.LANG === 'en' ? 'Did Not Qualify' : '未晋级');
       const hasSquad = Array.isArray(t.squad) && t.squad.length > 0;
       const squadBadge = hasSquad
         ? `<span class="team-badge team-badge-ok">26人完整</span>`
@@ -446,7 +450,7 @@ function renderTravel(travel) {
 // ========== Hero 初始化 ==========
 function renderHero(data) {
   document.getElementById('heroDates').textContent =
-    `${data.tournament.dates} · ${data.tournament.durationDays} 天 · ${data.tournament.venues} 座城市`;
+    `${data.tournament.dates} · ${data.tournament.durationDays} ${window.LANG === 'en' ? 'days' : '天'} · ${data.tournament.venues} ${window.LANG === 'en' ? 'cities' : '座城市'}`;
   document.getElementById('stageBadgeText').textContent =
     `${data.currentStage} · ${data.tournament.name}`;
   document.getElementById('lastUpdate').textContent =

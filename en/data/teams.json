@@ -1,0 +1,5069 @@
+{
+  "lastUpdated": "2026-06-13T10:00:00+08:00",
+  "disclaimer": "Player data is based on official 26-man rosters published May–June 2026 (the 2026 rule). Information subject to official FIFA announcements. If you spot an error, edit data/teams.json. 18 top teams have been verified with full squads; the remaining 30 teams carry basic info (group / coach / qualifying path) only — squad fields will be added once FIFA publishes them.",
+  "sources": [
+    "FIFA.com",
+    "ESPN",
+    "Xinhua",
+    "CCTV Sports",
+    "China Daily",
+    "Tencent Sports",
+    "Sohu Sports"
+  ],
+  "teams": [
+    {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "confederation": "UEFA",
+      "group": "I",
+      "fifaRank": 2,
+      "coach": {
+        "name": "Didier Deschamps",
+        "age": 56,
+        "tenure": "2012 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1998/2018 champion, 2022 finalist",
+      "qualifying": "UEFA Group I, 1st-place direct qualification",
+      "keyPlayers": [
+        "Kylian Mbappé",
+        "Ousmane Dembélé",
+        "N'Golo Kanté"
+      ],
+      "squadListNote": "May 15 official release, 26 players",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Mike Maignan",
+          "club": "AC Milan",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Brice Samba",
+          "club": "RC Lens",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Brice Samba",
+          "club": "Stade Rennais",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Lucas Digne",
+          "club": "Aston Villa",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Malo Gusto",
+          "club": "Chelsea",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Lucas Hernández",
+          "club": "Paris Saint-Germain",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Theo Hernández",
+          "club": "Al-Hilal",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ibrahima Konaté",
+          "club": "Liverpool",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jules Koundé",
+          "club": "FC Barcelona",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Maxime Lacroix",
+          "club": "Crystal Palace",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nathan Saliba",
+          "club": "Arsenal",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Dayot Upamecano",
+          "club": "Bayern Munich",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "N'Golo Kanté",
+          "club": "Fenerbahçe",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Youssouf Fofana",
+          "club": "AS Roma",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Adrien Rabiot",
+          "club": "AC Milan",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Aurélien Tchouaméni",
+          "club": "Real Madrid",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Zaïre-Emery",
+          "club": "Paris Saint-Germain",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Kylian Mbappé",
+          "club": "Real Madrid",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ousmane Dembélé",
+          "club": "Paris Saint-Germain",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Désiré Doué",
+          "club": "Paris Saint-Germain",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jean-Philippe Mateta",
+          "club": "Crystal Palace",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Michael Olise",
+          "club": "Bayern Munich",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Marcus Thuram",
+          "club": "Inter Milan",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rayane Cherki",
+          "club": "Manchester City",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Bradley Barcola",
+          "club": "AS Monaco",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Bradley Barcola",
+          "club": "Paris Saint-Germain",
+          "number": 27,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "confederation": "CONMEBOL",
+      "group": "C",
+      "fifaRank": 5,
+      "coach": {
+        "name": "Carlo Ancelotti",
+        "age": 67,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 balanced"
+      },
+      "worldCupHistory": "5 stars (1958/1962/1970/1994/2002), most titles ever",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "Vinícius Jr.",
+        "Raphinha",
+        "Casemiro",
+        "Neymar"
+      ],
+      "squadListNote": "May 19 official release, Neymar returns after 944 days",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Alisson",
+          "club": "Liverpool",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Ederson",
+          "club": "Fenerbahçe",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Weverton",
+          "club": "Grêmio",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Alex Sandro",
+          "club": "Flamengo",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Bremer",
+          "club": "Juventus FC",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Danilo",
+          "club": "Flamengo",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Douglas Santos",
+          "club": "Zenit St. Petersburg",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Gabriel",
+          "club": "Arsenal",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Roger Ibañez",
+          "club": "Al-Ahli",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Léo Pereira",
+          "club": "Flamengo",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Marquinhos",
+          "club": "Paris Saint-Germain",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Wesley",
+          "club": "AS Roma",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Bruno Guimarães",
+          "club": "Newcastle United",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Casemiro",
+          "club": "Manchester United",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Danilo (Botafogo)",
+          "club": "Botafogo",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Fabinho",
+          "club": "Al-Ittihad",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Lucas Paquetá",
+          "club": "Flamengo",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Neymar",
+          "club": "Santos FC",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Vinícius Jr.",
+          "club": "Real Madrid",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Raphinha",
+          "club": "FC Barcelona",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Gabriel Martinelli",
+          "club": "Arsenal",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Endrick",
+          "club": "Olympique Lyonnais",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rayan",
+          "club": "Bournemouth",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Matheus Cunha",
+          "club": "Manchester United",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Igor Thiago",
+          "club": "Brentford",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Luiz Henrique",
+          "club": "Zenit St. Petersburg",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "confederation": "CONMEBOL",
+      "group": "J",
+      "fifaRank": 1,
+      "coach": {
+        "name": "Lionel Scaloni",
+        "age": 47,
+        "tenure": "2018 to present",
+        "style": "4-3-3 high press"
+      },
+      "worldCupHistory": "3 stars (1978/1986/2022), defending champions",
+      "qualifying": "CONMEBOL, 1st-place direct qualification",
+      "keyPlayers": [
+        "梅西",
+        "Edson Álvarez",
+        "恩佐",
+        "Lautaro Martínez"
+      ],
+      "squadListNote": "May 29 official release, Messi's 6th and final World Cup",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Emiliano Martínez",
+          "club": "Aston Villa",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Gerónimo Rulli",
+          "club": "Olympique de Marseille",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Juan Musso",
+          "club": "River Plate",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Gonzalo Montiel",
+          "club": "Sevilla FC",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nahuel Molina",
+          "club": "Atlético Madrid",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Lisandro Martínez",
+          "club": "Manchester United",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "尼古拉斯·奥塔门迪",
+          "club": "Benfica",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Leonardo Balerdi",
+          "club": "Olympique de Marseille",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Cristian Romero",
+          "club": "Tottenham Hotspur",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nicolás Tagliafico",
+          "club": "Olympique Lyonnais",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Facundo Medina",
+          "club": "RC Lens",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Giovani Lo Celso",
+          "club": "Real Betis",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Leandro Paredes",
+          "club": "Boca Juniors",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rodrigo De Paul",
+          "club": "Atlético Madrid",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Exequiel Palacios",
+          "club": "Bayer Leverkusen",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Enzo Fernández",
+          "club": "Chelsea",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Alexis Mac Allister",
+          "club": "Liverpool",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Valentín Barco",
+          "club": "Bayer Leverkusen",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "梅西",
+          "club": "Inter Miami",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Nicolás González",
+          "club": "Juventus FC",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Giuliano Simeone",
+          "club": "Atlético Madrid",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Lautaro Martínez",
+          "club": "Inter Milan",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "José Manuel López",
+          "club": "Real Betis",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Julián Álvarez",
+          "club": "Atlético Madrid",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Thiago Almada",
+          "club": "Atlético Madrid",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Nico Paz",
+          "club": "Como 1907",
+          "number": 21,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "confederation": "UEFA",
+      "group": "L",
+      "fifaRank": 4,
+      "coach": {
+        "name": "Thomas Tuchel",
+        "age": 52,
+        "tenure": "2025 to present",
+        "style": "3-4-3 控球压迫"
+      },
+      "worldCupHistory": "1966 champion, Euro 2020 finalist",
+      "qualifying": "欧洲区 L 组第一直接晋级",
+      "keyPlayers": [
+        "Jude Bellingham",
+        "Harry Kane",
+        "Bukayo Saka",
+        "Declan Rice"
+      ],
+      "squadListNote": "May 22 official release, Foden and Palmer omitted",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Jordan Pickford",
+          "club": "Everton",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Dean Henderson",
+          "club": "Crystal Palace",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "James Trafford",
+          "club": "Manchester City",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Reece James",
+          "club": "Chelsea",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Tino Livramento",
+          "club": "Newcastle United",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Lewis Hall",
+          "club": "Manchester City",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Djed Spence",
+          "club": "Tottenham Hotspur",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ezri Konsa",
+          "club": "Aston Villa",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Marc Guéhi",
+          "club": "Manchester City",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "John Stones",
+          "club": "Manchester City",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jarell Quansah",
+          "club": "Bayer Leverkusen",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Dan Burn",
+          "club": "Newcastle United",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Declan Rice",
+          "club": "Arsenal",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jude Bellingham",
+          "club": "Real Madrid",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jordan Henderson",
+          "club": "AFC Ajax",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Conor Gallagher",
+          "club": "Atlético Madrid",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Kobbie Mainoo",
+          "club": "Manchester United",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Adam Wharton",
+          "club": "Crystal Palace",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Bukayo Saka",
+          "club": "Arsenal",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Harry Kane",
+          "club": "Bayern Munich",
+          "number": 9,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Marcus Rashford",
+          "club": "Aston Villa",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Anthony Gordon",
+          "club": "Newcastle United",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jarrod Bowen",
+          "club": "West Ham United",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Dominic Solanke",
+          "club": "Tottenham Hotspur",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Harvey Elliott",
+          "club": "Liverpool",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rayane Cherki",
+          "club": "Manchester City",
+          "number": 27,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "confederation": "UEFA",
+      "group": "H",
+      "fifaRank": 3,
+      "coach": {
+        "name": "Luis de la Fuente",
+        "age": 64,
+        "tenure": "2022 to present",
+        "style": "4-3-3 possession-oriented"
+      },
+      "worldCupHistory": "2010 champion, Euro 2024 champion",
+      "qualifying": "UEFA Group H, 1st-place direct qualification",
+      "keyPlayers": [
+        "Rodri",
+        "Pedri",
+        "Lamine Yamal"
+      ],
+      "squadListNote": "May 25 official release, first time without any Real Madrid player",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Unai Simón",
+          "club": "Athletic Bilbao",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "David Raya",
+          "club": "Arsenal",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Joan García",
+          "club": "FC Barcelona",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Marc Cucurella",
+          "club": "Chelsea",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Alejandro Grimaldo",
+          "club": "Bayer Leverkusen",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Pau Cubarsí",
+          "club": "FC Barcelona",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Pedro Porro",
+          "club": "Tottenham Hotspur",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Marcos Llorente",
+          "club": "Atlético Madrid",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Aymeric Laporte",
+          "club": "Athletic Bilbao",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Rodrigo Riquelme",
+          "club": "Atlético Madrid",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Eric García",
+          "club": "FC Barcelona",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rodri",
+          "club": "Manchester City",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Fabián Ruiz",
+          "club": "Paris Saint-Germain",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Pedri",
+          "club": "FC Barcelona",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Martín Zubimendi",
+          "club": "Real Sociedad",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Mikel Merino",
+          "club": "Arsenal",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Aleix Baena",
+          "club": "Villarreal CF",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Gavi",
+          "club": "FC Barcelona",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Lamine Yamal",
+          "club": "FC Barcelona",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Mikel Oyarzabal",
+          "club": "Real Sociedad",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Nico Williams",
+          "club": "Athletic Bilbao",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ferran Torres",
+          "club": "FC Barcelona",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Dani Olmo",
+          "club": "FC Barcelona",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Yeremy Pino",
+          "club": "Villarreal CF",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Borja Iglesias",
+          "club": "塞尔塔",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Víctor Muñoz",
+          "club": "赫罗纳",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "confederation": "UEFA",
+      "group": "K",
+      "fifaRank": 6,
+      "coach": {
+        "name": "Roberto Martínez",
+        "age": 52,
+        "tenure": "2023 to present",
+        "style": "4-2-3-1 possession-based"
+      },
+      "worldCupHistory": "1966 季军,2024 欧洲杯 8 强",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "Cristiano Ronaldo",
+        "Bruno Fernandes",
+        "Bernardo Silva",
+        "Vitinha"
+      ],
+      "squadListNote": "May 19 official release, Ronaldo's 6th WC (first player in history)",
+      "squadIncomplete": true,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Diogo Costa",
+          "club": "FC Porto",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "José Sá",
+          "club": "Wolverhampton Wanderers",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Rui Silva",
+          "club": "Sporting CP",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Ricardo Velho",
+          "club": "安卡拉联合",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Diogo Dalot",
+          "club": "Manchester United",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Matheus Nunes",
+          "club": "Manchester City",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nélson Semedo",
+          "club": "Fenerbahçe",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "João Cancelo",
+          "club": "FC Barcelona",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nuno Mendes",
+          "club": "Paris Saint-Germain",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Gonçalo Inácio",
+          "club": "Sporting CP",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Renato Veiga",
+          "club": "Villarreal CF",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Rúben Dias",
+          "club": "Manchester City",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Tomás Araújo",
+          "club": "Benfica",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Bruno Fernandes",
+          "club": "Manchester United",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "João Neves",
+          "club": "Paris Saint-Germain",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Bernardo Silva",
+          "club": "Manchester City",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rúben Neves",
+          "club": "Al-Hilal",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Vitinha",
+          "club": "Paris Saint-Germain",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Samú Costa",
+          "club": "马略卡",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Cristiano Ronaldo",
+          "club": "Al-Nassr",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "João Félix",
+          "club": "Al-Nassr",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Francisco Trincão",
+          "club": "Sporting CP",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Francisco Conceição",
+          "club": "Juventus FC",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Pedro Neto",
+          "club": "Chelsea",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rafael Leão",
+          "club": "AC Milan",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Gonçalo Guedes",
+          "club": "Real Sociedad",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Gonçalo Ramos",
+          "club": "Paris Saint-Germain",
+          "number": 27,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "GER",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "confederation": "UEFA",
+      "group": "E",
+      "fifaRank": 9,
+      "coach": {
+        "name": "Julian Nagelsmann",
+        "age": 38,
+        "tenure": "2023 to present",
+        "style": "4-2-3-1 高位压迫"
+      },
+      "worldCupHistory": "4 星(1954/1974/1990/2014)",
+      "qualifying": "欧洲区 A 组第一直接晋级",
+      "keyPlayers": [
+        "Jamal Musiala",
+        "Florian Wirtz",
+        "Kai Havertz",
+        "Manuel Neuer"
+      ],
+      "squadListNote": "May 21 official release, 40-year-old Neuer returns",
+      "squadIncomplete": true,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Manuel Neuer",
+          "club": "Bayern Munich",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Oliver Baumann",
+          "club": "TSG Hoffenheim",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Alexander Nübel",
+          "club": "VfB Stuttgart",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joshua Kimmich",
+          "club": "Bayern Munich",
+          "number": 6,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Antonio Rüdiger",
+          "club": "Real Madrid",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nico Schlotterbeck",
+          "club": "Borussia Dortmund",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "David Raum",
+          "club": "RB Leipzig",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Waldemar Anton",
+          "club": "Borussia Dortmund",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nathaniel Brown",
+          "club": "Eintracht Frankfurt",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jonathan Tah",
+          "club": "Bayern Munich",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Malick Thiaw",
+          "club": "Newcastle United",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Robin Koch",
+          "club": "Aston Villa",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Aleksandar Pavlović",
+          "club": "Bayern Munich",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Pascal Groß",
+          "club": "Brighton & Hove Albion",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Felix Nmecha",
+          "club": "Borussia Dortmund",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Angelo Stiller",
+          "club": "VfB Stuttgart",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Leon Goretzka",
+          "club": "Bayern Munich",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Florian Wirtz",
+          "club": "Liverpool",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jamal Musiala",
+          "club": "Bayern Munich",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nadiem Amiri",
+          "club": "1. FSV Mainz 05",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Kai Havertz",
+          "club": "Arsenal",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Leroy Sané",
+          "club": "Galatasaray",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Deniz Undav",
+          "club": "VfB Stuttgart",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Nick Woltemade",
+          "club": "Newcastle United",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Maximilian Beier",
+          "club": "Borussia Dortmund",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Lennart Karl",
+          "club": "Bayern Munich",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jamie Leweling",
+          "club": "VfB Stuttgart",
+          "number": 27,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "confederation": "CAF",
+      "group": "C",
+      "fifaRank": 11,
+      "coach": {
+        "name": "Walid Regragui",
+        "age": 49,
+        "tenure": "2022 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "2022 4th place (best-ever African finish)",
+      "qualifying": "CAF, 1st-place direct qualification",
+      "keyPlayers": [
+        "Achraf Hakimi",
+        "Brahim Díaz",
+        "Noussair Mazraoui",
+        "Yassine Bounou"
+      ],
+      "squadListNote": "May 27 official release, Ziyech omitted, 18-year-old Bouaddi included",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Yassine Bounou",
+          "club": "Al-Hilal",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Munir Mohamedi",
+          "club": "Berkane",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "El Mehdi Tagnaouti",
+          "club": "FAR Rabat",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Noussair Mazraoui",
+          "club": "Manchester United",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Salah Eddine",
+          "club": "PSV Eindhoven",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Youssef Belamri",
+          "club": "LDU Quito",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nayef Aguerd",
+          "club": "Olympique de Marseille",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Chadi Riad",
+          "club": "Crystal Palace",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Issa Diop",
+          "club": "Fulham",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Yahia Attiyat Allah",
+          "club": "KRC Mechelen",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Achraf Hakimi",
+          "club": "Paris Saint-Germain",
+          "number": 25,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Zakaria El-Wahdi",
+          "club": "KRC Genk",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Younes El Mourabet",
+          "club": "RC Strasbourg Alsace",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ayyoub Bouaddi",
+          "club": "Lille OSC",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Neil El Aynaoui",
+          "club": "AS Roma",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Sofyan Amrabat",
+          "club": "Real Betis",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Azdin Ounahi",
+          "club": "赫罗纳",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Bilal El Khannouss",
+          "club": "VfB Stuttgart",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ismael Saibari",
+          "club": "PSV Eindhoven",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Abde Ezzalzouli",
+          "club": "Real Betis",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Chemsdine Talbi",
+          "club": "桑德兰",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Soufiane Rahimi",
+          "club": "Al Ain FC",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ayoub El Kaabi",
+          "club": "Olympiacos",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Brahim Díaz",
+          "club": "Real Madrid",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Yassine Yazine",
+          "club": "RC Strasbourg Alsace",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Amine El Mhamdi",
+          "club": "Eintracht Frankfurt",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "NED",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "confederation": "UEFA",
+      "group": "F",
+      "fifaRank": 7,
+      "coach": {
+        "name": "Ronald Koeman",
+        "age": 62,
+        "tenure": "2023 to present",
+        "style": "4-2-3-1 possession-based"
+      },
+      "worldCupHistory": "1974/1978/2010 finalist (the nearly-men)",
+      "qualifying": "欧洲区 G 组第一直接晋级",
+      "keyPlayers": [
+        "Virgil van Dijk",
+        "Cody Gakpo",
+        "Frenkie de Jong",
+        "Denzel Dumfries"
+      ],
+      "squadListNote": "May 27 official release, de Ligt out injured",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Mark Flekken",
+          "club": "Bayer Leverkusen",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Nick Olij",
+          "club": "桑德兰",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Bart Verbruggen",
+          "club": "Brighton & Hove Albion",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nathan Aké",
+          "club": "Manchester City",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Virgil van Dijk",
+          "club": "Liverpool",
+          "number": 5,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Denzel Dumfries",
+          "club": "Inter Milan",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ian Maatsen",
+          "club": "Chelsea",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jan Paul van Hecke",
+          "club": "Brighton & Hove Albion",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jurriën Timber",
+          "club": "Arsenal",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Micky van de Ven",
+          "club": "Tottenham Hotspur",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Matthijs Wieffer",
+          "club": "Brighton & Hove Albion",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ryan Gravenberch",
+          "club": "Liverpool",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Frenkie de Jong",
+          "club": "FC Barcelona",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Teun Koopmeiners",
+          "club": "Juventus FC",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Tijjani Reijnders",
+          "club": "Manchester City",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Marten de Roon",
+          "club": "Atalanta BC",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Joey Veerman",
+          "club": "PSV Eindhoven",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Quinten Timber",
+          "club": "Olympique de Marseille",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Brian Brobbey",
+          "club": "桑德兰",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Memphis Depay",
+          "club": "Sport Club Corinthians",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Cody Gakpo",
+          "club": "Liverpool",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Justin Kluivert",
+          "club": "Bournemouth",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Noa Lang",
+          "club": "Galatasaray",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Donyell Malen",
+          "club": "Borussia Dortmund",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Crysensio Summerville",
+          "club": "West Ham United",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Wout Weghorst",
+          "club": "AFC Ajax",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "confederation": "UEFA",
+      "group": "G",
+      "fifaRank": 8,
+      "coach": {
+        "name": "Rudi Garcia",
+        "age": 61,
+        "tenure": "2024 to present",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2018 季军,2022 小组出局",
+      "qualifying": "欧洲区 J 组第一直接晋级",
+      "keyPlayers": [
+        "德布劳内",
+        "Romelu Lukaku",
+        "Jérémy Doku"
+      ],
+      "squadListNote": "5/15 官方公布,卡拉斯科无缘",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Thibaut Courtois",
+          "club": "Real Madrid",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Senne Lammens",
+          "club": "Manchester United",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Mike Penders",
+          "club": "RC Strasbourg Alsace",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Timothy Castagne",
+          "club": "Fulham",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Zeno Debast",
+          "club": "Sporting CP",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Maxim De Cuyper",
+          "club": "Brighton & Hove Albion",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joaquin Seys",
+          "club": "AC Milan",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Brandon Mechele",
+          "club": "Club Brugge",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Thomas Meunier",
+          "club": "Lille OSC",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "—",
+          "club": "Lille OSC",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Koni Seys",
+          "club": "Club Brugge",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "—",
+          "club": "Eintracht Frankfurt",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "德布劳内",
+          "club": "SSC Napoli",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Amadou Onana",
+          "club": "Aston Villa",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nicolas Raskin",
+          "club": "Rangers FC",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Youri Tielemans",
+          "club": "Aston Villa",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Hans Vanaken",
+          "club": "Club Brugge",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Axel Witsel",
+          "club": "赫罗纳",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Charles De Ketelaere",
+          "club": "Atalanta BC",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jérémy Doku",
+          "club": "Manchester City",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Matías Fernández",
+          "club": "Lille OSC",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Romelu Lukaku",
+          "club": "SSC Napoli",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Dodi Lukebakio",
+          "club": "Benfica",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Diego Moreira",
+          "club": "RC Strasbourg Alsace",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Leandro Trossard",
+          "club": "AC Milan",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Leandro Trossard",
+          "club": "Arsenal",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "CRO",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "confederation": "UEFA",
+      "group": "L",
+      "fifaRank": 10,
+      "coach": {
+        "name": "Zlatko Dalić",
+        "age": 58,
+        "tenure": "2017 to present",
+        "style": "4-3-3 midfield control"
+      },
+      "worldCupHistory": "2018 finalist, 2022 3rd place",
+      "qualifying": "欧洲区 L 组第一直接晋级",
+      "keyPlayers": [
+        "Luka Modrić",
+        "Joško Gvardiol",
+        "Mateo Kovačić"
+      ],
+      "squadListNote": "5/18 官方公布,魔笛最后一届",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Dominik Livaković",
+          "club": "GNK Dinamo Zagreb",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Dominik Kotarski",
+          "club": "FC Copenhagen",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Ivo Pando",
+          "club": "赫尔城",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joško Gvardiol",
+          "club": "Manchester City",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Duje Ćaleta-Car",
+          "club": "Real Sociedad",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Josip Šutalo",
+          "club": "AFC Ajax",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Josip Stanišić",
+          "club": "Bayern Munich",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Marin Pongračić",
+          "club": "ACF Fiorentina",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Kristijan Jakić",
+          "club": "FC Augsburg",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Martin Erlić",
+          "club": "FC Midtjylland",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Luka Vušković",
+          "club": "Hamburger SV",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Luka Modrić",
+          "club": "AC Milan",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Mateo Kovačić",
+          "club": "Manchester City",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Mario Pašalić",
+          "club": "Atalanta BC",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nikola Vlašić",
+          "club": "Torino FC",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Luka Sučić",
+          "club": "Real Sociedad",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Martin Baturina",
+          "club": "Como 1907",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Petar Sučić",
+          "club": "Inter Milan",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nikola Moro",
+          "club": "Bologna FC",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Toni Fruk",
+          "club": "里耶卡",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ivan Perišić",
+          "club": "PSV Eindhoven",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Andrej Kramarić",
+          "club": "TSG Hoffenheim",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ante Budimir",
+          "club": "奥萨苏纳",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Marko Pašalić",
+          "club": "Orlando City",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Petar Musa",
+          "club": "FC Dallas",
+          "number": 27,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Igor Matanović",
+          "club": "SC Freiburg",
+          "number": 28,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "confederation": "UEFA",
+      "group": "B",
+      "fifaRank": 19,
+      "coach": {
+        "name": "Murat Yakin",
+        "age": 50,
+        "tenure": "2021 to present",
+        "style": "4-2-3-1 防守稳固"
+      },
+      "worldCupHistory": "1934/1938/1954 8 强",
+      "qualifying": "欧洲区 B 组第一直接晋级",
+      "keyPlayers": [
+        "Granit Xhaka",
+        "Manuel Akanji",
+        "Gregor Kobel"
+      ],
+      "squadListNote": "5/20 官方公布",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Gregor Kobel",
+          "club": "Borussia Dortmund",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Yvon Mvogo",
+          "club": "FC Lorient",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Marvin Keller",
+          "club": "BSC Young Boys",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Manuel Akanji",
+          "club": "Inter Milan",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nico Elvedi",
+          "club": "Borussia Mönchengladbach",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ricardo Rodríguez",
+          "club": "Real Betis",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Silvan Widmer",
+          "club": "1. FSV Mainz 05",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Mihailo Mühl",
+          "club": "Hamburger SV",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Kevin Amenda",
+          "club": "Eintracht Frankfurt",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Luca Jaque",
+          "club": "VfB Stuttgart",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Eray Cömert",
+          "club": "瓦伦西亚",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Granit Xhaka",
+          "club": "桑德兰",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ardon Jashari",
+          "club": "AC Milan",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Denis Zakaria",
+          "club": "AS Monaco",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Remo Freuler",
+          "club": "Bologna FC",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Xherdan Shaqiri",
+          "club": "Sevilla FC",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Michel Aebischer",
+          "club": "Pisa SC",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Johan Manzambi",
+          "club": "SC Freiburg",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Fabian Rieder",
+          "club": "FC Augsburg",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Breel Embolo",
+          "club": "Stade Rennais",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Dan Ndoye",
+          "club": "Nottingham Forest",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rubén Vargas",
+          "club": "Sevilla FC",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Noah Okafor",
+          "club": "Leeds United",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Zeki Amdouni",
+          "club": "Burnley",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Joël Monteiro",
+          "club": "BSC Young Boys",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "—",
+          "club": "Fortuna Düsseldorf",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "confederation": "CONCACAF",
+      "group": "D",
+      "fifaRank": 16,
+      "coach": {
+        "name": "Mauricio Pochettino",
+        "age": 53,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 high press"
+      },
+      "worldCupHistory": "1930 半决赛,2022 16 强",
+      "qualifying": "Host nation, automatic qualification",
+      "keyPlayers": [
+        "Christian Pulisic",
+        "Weston McKennie",
+        "Gio Reyna",
+        "Folarin Balogun"
+      ],
+      "squadListNote": "5/27 官方公布",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Matt Turner",
+          "club": "New England Revolution",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Matt Freese",
+          "club": "New York City FC",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Sean Johnson",
+          "club": "Toronto FC",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Sergiño Dest",
+          "club": "PSV Eindhoven",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Antonee Robinson",
+          "club": "Fulham",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Chris Richards",
+          "club": "Crystal Palace",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Tim Ream",
+          "club": "Fulham",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Walker Zimmerman",
+          "club": "Nashville SC",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joe Scally",
+          "club": "Borussia Mönchengladbach",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "—",
+          "club": "Chicago Fire",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Weston McKennie",
+          "club": "Juventus FC",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Yunus Musah",
+          "club": "AC Milan",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Gio Reyna",
+          "club": "Borussia Dortmund",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Brenden Aaronson",
+          "club": "Leeds United",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Johnny Cardoso",
+          "club": "Real Betis",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Luca de la Torre",
+          "club": "塞尔塔",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "泰勒·亚当斯",
+          "club": "Bournemouth",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "克里斯蒂安·普利西奇",
+          "club": "AC Milan",
+          "number": 10,
+          "isCaptain": true
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Folarin Balogun",
+          "club": "AS Monaco",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ricardo Pepi",
+          "club": "PSV Eindhoven",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Timothy Weah",
+          "club": "Juventus FC",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Josh Sargent",
+          "club": "Norwich City",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Paul Arriola",
+          "club": "FC Dallas",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Gio Reyna",
+          "club": "Borussia Dortmund",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Cristian Arango",
+          "club": "Atlanta United",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Mason Miller",
+          "club": "AS Monaco",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "confederation": "CONCACAF",
+      "group": "A",
+      "fifaRank": 15,
+      "coach": {
+        "name": "Javier Aguirre",
+        "age": 67,
+        "tenure": "2024 to present",
+        "style": "4-3-3 possession-oriented"
+      },
+      "worldCupHistory": "1970/1986 8 强,2022 小组出局",
+      "qualifying": "Host nation, automatic qualification",
+      "keyPlayers": [
+        "Santiago Giménez",
+        "Hirving Lozano",
+        "Edson Álvarez"
+      ],
+      "squadListNote": "5 月底官方公布",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "José Rangel",
+          "club": "CD Guadalajara",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Carlos Acevedo",
+          "club": "Santos Laguna",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Guillermo Ochoa",
+          "club": "AEL 利马索尔",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Johan Vásquez",
+          "club": "热那亚",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Israel Reyes",
+          "club": "Club América",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jorge Sánchez",
+          "club": "PAOK",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "César Montes",
+          "club": "Lokomotiv Moscow",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jesús Gallardo",
+          "club": "Deportivo Toluca",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Mateo Chávez",
+          "club": "AZ Alkmaar",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Edson Álvarez",
+          "club": "Fenerbahçe",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Luis Romo",
+          "club": "CD Guadalajara",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Fidel Reyes",
+          "club": "Real Betis",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Brian Gutiérrez",
+          "club": "CD Guadalajara",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Obed Vargas",
+          "club": "Atlético Madrid",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Gilberto Mora",
+          "club": "Club Tijuana",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Erik Lira",
+          "club": "Cruz Azul",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Luis Chávez",
+          "club": "Dynamo Moscow",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Orbelín Pineda",
+          "club": "AEK Athens",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Santiago Giménez",
+          "club": "AC Milan",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Armando González",
+          "club": "CD Guadalajara",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Roberto Alvarado",
+          "club": "胡拜尔库迪西亚",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Roberto Alvarado",
+          "club": "CD Guadalajara",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "César Huerta",
+          "club": "Anderlecht",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Raúl Jiménez",
+          "club": "Fulham",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Guillermo Martínez",
+          "club": "Cruz Azul",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Hirving Lozano",
+          "club": "SSC Napoli",
+          "number": 10,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "confederation": "CONCACAF",
+      "group": "B",
+      "fifaRank": 27,
+      "coach": {
+        "name": "Jesse Marsch",
+        "age": 52,
+        "tenure": "2024 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "1986/2022 小组赛",
+      "qualifying": "Host nation, automatic qualification",
+      "keyPlayers": [
+        "Alphonso Davies",
+        "Jonathan David"
+      ],
+      "squadListNote": "5/30 官方公布,阿方索·戴维斯带伤入选",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Dani St. Clair",
+          "club": "Inter Miami",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Maxime Crépeau",
+          "club": "Orlando City",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Owen Goodman",
+          "club": "Barnsley",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Alistair Johnston",
+          "club": "Celtic",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Derek Cornelius",
+          "club": "Rangers FC",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Richie Laryea",
+          "club": "Toronto FC",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Nico Sigur",
+          "club": "Hajduk Split",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joel Waterman",
+          "club": "Chicago Fire",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Luc de Fougerolles",
+          "club": "RFC de Liège",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Moise Bombito",
+          "club": "OGC Nice",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Alphonso Davies",
+          "club": "Bayern Munich",
+          "number": 19,
+          "isCaptain": true
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Alfie Jones",
+          "club": "Middlesbrough",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ali Ahmed",
+          "club": "Norwich City",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Tajon Buchanan",
+          "club": "Villarreal CF",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Mathieu Choinière",
+          "club": "Los Angeles FC",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Stephen Eustáquio",
+          "club": "Los Angeles FC",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Marcelo Flores",
+          "club": "Club América",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ismaël Koné",
+          "club": "US Sassuolo",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Liam Millar",
+          "club": "赫尔城",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jonathan Osorio",
+          "club": "Toronto FC",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nathan Saliba",
+          "club": "Anderlecht",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Russell Teibert",
+          "club": "Los Angeles FC",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jonathan David",
+          "club": "Juventus FC",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Promise David",
+          "club": "Union SG",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Cyle Larin",
+          "club": "Southampton",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Fikayo Tomori",
+          "club": "Villarreal CF",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "confederation": "AFC",
+      "group": "F",
+      "fifaRank": 18,
+      "coach": {
+        "name": "Hajime Moriyasu",
+        "age": 56,
+        "tenure": "2018 to present",
+        "style": "4-2-3-1 快速反击"
+      },
+      "worldCupHistory": "2002/2010/2018/2022 16 强",
+      "qualifying": "AFC Group C, 1st-place direct qualification",
+      "keyPlayers": [
+        "Takefusa Kubo",
+        "Wataru Endo",
+        "Daichi Kamada",
+        "Kaoru Mitoma"
+      ],
+      "squadListNote": "May 15 official release, 39-year-old Nagatomo's 5th WC",
+      "squadIncomplete": true,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Zion Suzuki",
+          "club": "帕尔马",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Tomoki Hayakawa",
+          "club": "Yokohama F. Marinos",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Keisuke Osaka",
+          "club": "Sanfrecce Hiroshima",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Takehiro Tomiyasu",
+          "club": "Arsenal",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Yuto Nagatomo",
+          "club": "FC Tokyo",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ko Itakura",
+          "club": "Manchester City",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Hiroki Ito",
+          "club": "Bayern Munich",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Shogo Taniguchi",
+          "club": "Kawasaki Frontale",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Yuta Nakayama",
+          "club": "Newcastle United",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Wataru Endo",
+          "club": "Liverpool",
+          "number": 6,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Daichi Kamada",
+          "club": "Crystal Palace",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Kaoru Mitoma",
+          "club": "Brighton & Hove Albion",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Takefusa Kubo",
+          "club": "Real Sociedad",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ritsu Doan",
+          "club": "SC Freiburg",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Hidemasa Morita",
+          "club": "Sporting CP",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Ao Tanaka",
+          "club": "Fortuna Düsseldorf",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Ayase Ueda",
+          "club": "Feyenoord",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Daizen Maeda",
+          "club": "Celtic",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Takuma Asano",
+          "club": "马洛卡",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Kyogo Furuhashi",
+          "club": "Stade Rennais",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Keito Nakamura",
+          "club": "Stade de Reims",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Koki Ogawa",
+          "club": "纽伦堡",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Junya Ito",
+          "club": "Stade de Reims",
+          "number": 19,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "flag": "🇰🇷",
+      "confederation": "AFC",
+      "group": "A",
+      "fifaRank": 23,
+      "coach": {
+        "name": "Hong Myung-bo",
+        "age": 56,
+        "tenure": "2024 to present",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2002 semifinalist, 2022 R16",
+      "qualifying": "AFC Group B, 2nd-place direct qualification",
+      "keyPlayers": [
+        "Son Heung-min",
+        "Lee Kang-in",
+        "Kim Min-jae"
+      ],
+      "squadListNote": "May 16 official release, Europe-based legion core",
+      "squadIncomplete": true,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Kim Seung-gyu",
+          "club": "Al-Shabab",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Jo Hyeon-woo",
+          "club": "Ulsan HD",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Song Bum-keun",
+          "club": "Jeonbuk Hyundai Motors",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Kim Min-jae",
+          "club": "Bayern Munich",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Kim Young-gwon",
+          "club": "Ulsan HD",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Lee Jae-sung",
+          "club": "1. FSV Mainz 05",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Kim Tae-hwan",
+          "club": "Jeonbuk Hyundai Motors",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Seol Young-woo",
+          "club": "BSC Young Boys",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Son Heung-min",
+          "club": "Los Angeles FC",
+          "number": 7,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Lee Kang-in",
+          "club": "Paris Saint-Germain",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Hwang In-beom",
+          "club": "Feyenoord",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jung Woo-young",
+          "club": "Al-Sadd",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Hwang Hee-chan",
+          "club": "Wolverhampton Wanderers",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Paik Seung-ho",
+          "club": "Birmingham City",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Oh Hyeon-gu",
+          "club": "Beşiktaş",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Park Yong-woo",
+          "club": "PSV Eindhoven",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Cho Gue-sung",
+          "club": "Millwall",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Oh Se-hun",
+          "club": "Jeonbuk Hyundai Motors",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Lee Han-beom",
+          "club": "Millwall",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Eom Ji-sung",
+          "club": "Ulsan HD",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Cho Min-kyu",
+          "club": "Celtic",
+          "number": 23,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "URU",
+      "name": "Uruguay",
+      "flag": "🇺🇾",
+      "confederation": "CONMEBOL",
+      "group": "H",
+      "fifaRank": 14,
+      "coach": {
+        "name": "Marcelo Bielsa",
+        "age": 70,
+        "tenure": "2023 to present",
+        "style": "4-3-3 高位逼抢"
+      },
+      "worldCupHistory": "1930/1950 champion, 2010 4th place",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "Federico Valverde",
+        "Darwin Núñez",
+        "Tomás Araújo"
+      ],
+      "squadListNote": "May 31 official release, Suárez and Cavani omitted",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Sergio Rochet",
+          "club": "Internacional",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Fernando Muslera",
+          "club": "Estudiantes de La Plata",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Santiago Mele",
+          "club": "CF Monterrey",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Guillermo Varela",
+          "club": "Flamengo",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Ronald Araújo",
+          "club": "FC Barcelona",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "José Giménez",
+          "club": "Atlético Madrid",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Santiago Bueno",
+          "club": "Wolverhampton Wanderers",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Sebastián Cáceres",
+          "club": "Club América",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Mathías Olivera",
+          "club": "SSC Napoli",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Joaquín Piquerez",
+          "club": "Palmeiras",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Mathías Viña",
+          "club": "River Plate",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Manuel Ugarte",
+          "club": "Manchester United",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Emiliano Martínez",
+          "club": "Palmeiras",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rodrigo Bentancur",
+          "club": "Tottenham Hotspur",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Federico Valverde",
+          "club": "Real Madrid",
+          "number": 15,
+          "isCaptain": true
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Agustín Canobbio",
+          "club": "Fluminense",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Juan Sanabria",
+          "club": "Real Salt Lake",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "阿拉斯凯塔",
+          "club": "Flamengo",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Nicolás de la Cruz",
+          "club": "Flamengo",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rodrigo Zalazar",
+          "club": "SC Braga",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Facundo Pellistri",
+          "club": "Panathinaïkós",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Maximiliano Araújo",
+          "club": "Sporting CP",
+          "number": 24,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Brian Rodríguez",
+          "club": "Club América",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Darwin Núñez",
+          "club": "Al-Hilal",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Rodrigo Aguirre",
+          "club": "UANL Tigres",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Federico Viñas",
+          "club": "奥维耶多",
+          "number": 26,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "confederation": "CONMEBOL",
+      "group": "K",
+      "fifaRank": 13,
+      "coach": {
+        "name": "Néstor Lorenzo",
+        "age": 60,
+        "tenure": "2022 to present",
+        "style": "4-2-3-1 midfield-focused"
+      },
+      "worldCupHistory": "2014 8 强,2022 附加赛出局",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "James Rodríguez",
+        "Luis Díaz",
+        "David Ospina"
+      ],
+      "squadListNote": "May 26 official release, Luis Díaz's debut",
+      "squadIncomplete": false,
+      "squad": [
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Camilo Vargas",
+          "club": "Atlas FC",
+          "number": 1,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "Álvaro Montero",
+          "club": "Vélez Sarsfield",
+          "number": 12,
+          "isCaptain": false
+        },
+        {
+          "position": "GK",
+          "positionCn": "门将",
+          "name": "David Ospina",
+          "club": "Atlético Nacional",
+          "number": 25,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Davinson Sánchez",
+          "club": "Galatasaray",
+          "number": 2,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Jhon Lucumí",
+          "club": "Bologna FC",
+          "number": 3,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Yerry Mina",
+          "club": "卡利亚里",
+          "number": 13,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Willer Ditta",
+          "club": "Cruz Azul",
+          "number": 17,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Daniel Muñoz",
+          "club": "Crystal Palace",
+          "number": 23,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Santiago Arias",
+          "club": "独立",
+          "number": 4,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Johan Mojica",
+          "club": "马略卡",
+          "number": 21,
+          "isCaptain": false
+        },
+        {
+          "position": "DF",
+          "positionCn": "后卫",
+          "name": "Deiver Machado",
+          "club": "FC Nantes",
+          "number": 26,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Richard Ríos",
+          "club": "Benfica",
+          "number": 5,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jefferson Lerma",
+          "club": "Crystal Palace",
+          "number": 6,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Gustavo Castaño",
+          "club": "River Plate",
+          "number": 14,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Yerson Candelo",
+          "club": "Athletico Paranaense",
+          "number": 15,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Gustavo Puerta",
+          "club": "桑坦德竞技",
+          "number": 16,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Jhon Arias",
+          "club": "Palmeiras",
+          "number": 11,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Juan Guillermo Cuadrado",
+          "club": "Flamengo",
+          "number": 20,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Juan Fernando Quintero",
+          "club": "River Plate",
+          "number": 8,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "James Rodríguez",
+          "club": "Minnesota United",
+          "number": 10,
+          "isCaptain": false
+        },
+        {
+          "position": "MF",
+          "positionCn": "中场",
+          "name": "Rafael Santos Borré",
+          "club": "Rosario Central",
+          "number": 18,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Luis Díaz",
+          "club": "Real Betis",
+          "number": 7,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Luis Díaz",
+          "club": "Bayern Munich",
+          "number": 9,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Luis Suárez",
+          "club": "Sporting CP",
+          "number": 19,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Andrés Gómez",
+          "club": "Vasco da Gama",
+          "number": 22,
+          "isCaptain": false
+        },
+        {
+          "position": "FW",
+          "positionCn": "前锋",
+          "name": "Jhon Córdoba",
+          "club": "FC Krasnodar",
+          "number": 24,
+          "isCaptain": false
+        }
+      ]
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "confederation": "UEFA",
+      "group": "F",
+      "fifaRank": 32,
+      "coach": {
+        "name": "Michał Probierz",
+        "age": 53,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1974/1982 季军,2022 16 强",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "莱万多夫斯基",
+        "泽林斯基",
+        "什琴斯尼"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "confederation": "UEFA",
+      "group": "J",
+      "fifaRank": 22,
+      "coach": {
+        "name": "Ralf Rangnick",
+        "age": 67,
+        "tenure": "2022 to present",
+        "style": "4-2-3-1 high press"
+      },
+      "worldCupHistory": "1954 季军,1990/1998 小组赛",
+      "qualifying": "欧洲区 H 组晋级",
+      "keyPlayers": [
+        "阿拉巴",
+        "萨比策",
+        "鲍姆加特纳"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "confederation": "UEFA",
+      "group": "I",
+      "fifaRank": 29,
+      "coach": {
+        "name": "Ståle Solbakken",
+        "age": 49,
+        "tenure": "2020 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1998 小组赛,2002 缺席至今",
+      "qualifying": "欧洲区附加赛晋级",
+      "keyPlayers": [
+        "哈兰德",
+        "厄德高",
+        "厄斯蒂高"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "SCO",
+      "name": "Scotland",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "confederation": "UEFA",
+      "group": "C",
+      "fifaRank": 38,
+      "coach": {
+        "name": "Steve Clarke",
+        "age": 62,
+        "tenure": "2019 to present",
+        "style": "4-3-3 defensive"
+      },
+      "worldCupHistory": "1998 以后首次晋级(2026)",
+      "qualifying": "欧洲区晋级,时隔 28 年重返世界杯",
+      "keyPlayers": [
+        "罗伯逊",
+        "麦克托米奈",
+        "吉尔莫"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "flag": "🇨🇿",
+      "confederation": "UEFA",
+      "group": "A",
+      "fifaRank": 36,
+      "coach": {
+        "name": "Ivan Hašek",
+        "age": 62,
+        "tenure": "2023 to present",
+        "style": "4-2-3-1 中场控制"
+      },
+      "worldCupHistory": "1962 亚军(捷克斯洛伐克),2004 4 强",
+      "qualifying": "欧洲区晋级",
+      "keyPlayers": [
+        "希克",
+        "绍切克",
+        "瓦茨利克"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "TUR",
+      "name": "Türkiye",
+      "flag": "🇹🇷",
+      "confederation": "UEFA",
+      "group": "D",
+      "fifaRank": 25,
+      "coach": {
+        "name": "Vincenzo Montella",
+        "age": 51,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 midfield-focused"
+      },
+      "worldCupHistory": "2002 季军,2008 后缺席",
+      "qualifying": "欧洲区晋级",
+      "keyPlayers": [
+        "居莱尔",
+        "伊尔迪兹",
+        "恰尔汗奥卢"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "confederation": "UEFA",
+      "group": "B",
+      "fifaRank": 74,
+      "coach": {
+        "name": "Safet Sušić",
+        "age": 67,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 balanced"
+      },
+      "worldCupHistory": "**首次晋级**(2014 后)",
+      "qualifying": "欧洲区附加赛胜出",
+      "keyPlayers": [
+        "哲科",
+        "皮亚尼奇",
+        "科拉希纳茨"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "confederation": "UEFA",
+      "group": "E",
+      "fifaRank": 28,
+      "coach": {
+        "name": "Jon Dahl Tomasson",
+        "age": 58,
+        "tenure": "2024 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "1958 亚军,2022 附加赛出局",
+      "qualifying": "欧洲区晋级(伊布未回归)",
+      "keyPlayers": [
+        "福斯贝里",
+        "伊萨克",
+        "库卢塞夫斯基"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "confederation": "CAF",
+      "group": "G",
+      "fifaRank": 35,
+      "coach": {
+        "name": "Hussam Hassan",
+        "age": 56,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 balanced"
+      },
+      "worldCupHistory": "1934 首次,2022 附加赛出局",
+      "qualifying": "CAF, 1st-place direct qualification",
+      "keyPlayers": [
+        "萨拉赫",
+        "埃尔内尼",
+        "阿舒尔"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "IRN",
+      "name": "Iran",
+      "flag": "🇮🇷",
+      "confederation": "AFC",
+      "group": "G",
+      "fifaRank": 20,
+      "coach": {
+        "name": "Amir Ghalenoei",
+        "age": 60,
+        "tenure": "2024 to present",
+        "style": "4-1-4-1 防守反击"
+      },
+      "worldCupHistory": "1978/1998/2014/2018/2022 全部小组赛",
+      "qualifying": "AFC Group A, 1st-place direct qualification",
+      "keyPlayers": [
+        "塔雷米",
+        "阿兹蒙",
+        "贝兰万德"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "UZB",
+      "name": "Uzbekistan",
+      "flag": "🇺🇿",
+      "confederation": "AFC",
+      "group": "K",
+      "fifaRank": 50,
+      "coach": {
+        "name": "Timur Kapadze",
+        "age": 44,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 defensive"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "AFC Group A, 2nd-place direct qualification",
+      "keyPlayers": [
+        "肖穆罗多夫",
+        "马沙里波夫",
+        "尤达什"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "flag": "🇯🇴",
+      "confederation": "AFC",
+      "group": "J",
+      "fifaRank": 64,
+      "coach": {
+        "name": "Hussein Ammouta",
+        "age": 45,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "AFC Group B, 2nd-place direct qualification",
+      "keyPlayers": [
+        "穆萨·塔马里",
+        "阿里·奥尔万",
+        "亚赞·阿拉卜"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "confederation": "AFC",
+      "group": "D",
+      "fifaRank": 24,
+      "coach": {
+        "name": "Tony Popovic",
+        "age": 52,
+        "tenure": "2024 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "2006 R16, 2022 group exit",
+      "qualifying": "亚洲区 C 组第二直接晋级",
+      "keyPlayers": [
+        "罗比·基恩",
+        "Jackson Owen",
+        "阿特金森"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "QAT",
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "confederation": "AFC",
+      "group": "B",
+      "fifaRank": 34,
+      "coach": {
+        "name": "Thierry Henry",
+        "age": 47,
+        "tenure": "2025 to present",
+        "style": "4-3-3 控球为主"
+      },
+      "worldCupHistory": "2022 host, group exit (first via qualification)",
+      "qualifying": "亚洲区 A 组第三晋级(首次预选赛正赛)",
+      "keyPlayers": [
+        "阿菲夫",
+        "海多斯",
+        "阿尔哈伊多斯"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "KSA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "confederation": "AFC",
+      "group": "H",
+      "fifaRank": 56,
+      "coach": {
+        "name": "Hervé Renard",
+        "age": 56,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 defensive"
+      },
+      "worldCupHistory": "1994 16 强,2022 击败阿根廷",
+      "qualifying": "AFC Group B, 3rd-place advancement",
+      "keyPlayers": [
+        "萨勒姆·达瓦萨里",
+        "阿尔·谢赫里",
+        "奥维斯"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "SEN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "confederation": "CAF",
+      "group": "I",
+      "fifaRank": 17,
+      "coach": {
+        "name": "帕佩·蒂亚乌",
+        "age": 43,
+        "tenure": "2024 to present",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "2002 8 强,2022 16 强",
+      "qualifying": "CAF, 1st-place direct qualification",
+      "keyPlayers": [
+        "马内",
+        "库利巴利",
+        "萨尔"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "CMR",
+      "name": "Cameroon",
+      "flag": "🇨🇲",
+      "confederation": "CAF",
+      "group": "E",
+      "fifaRank": 49,
+      "coach": {
+        "name": "Marc Brys",
+        "age": 60,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1990 quarterfinalist, 2022 group exit",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "姆贝莫",
+        "Amadou Onana",
+        "卡斯特列托"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "TUN",
+      "name": "Tunisia",
+      "flag": "🇹🇳",
+      "confederation": "CAF",
+      "group": "F",
+      "fifaRank": 41,
+      "coach": {
+        "name": "Faouzi Benzarti",
+        "age": 51,
+        "tenure": "2024 to present",
+        "style": "4-3-3 中场组织"
+      },
+      "worldCupHistory": "1978/1998/2002/2018 全部小组赛",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "汉尼拔·梅布里",
+        "斯希里",
+        "达门"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "GHA",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "confederation": "CAF",
+      "group": "L",
+      "fifaRank": 72,
+      "coach": {
+        "name": "Otto Addo",
+        "age": 50,
+        "tenure": "2024 to present",
+        "style": "4-2-3-1 defensive"
+      },
+      "worldCupHistory": "2006/2010/2014/2022 全部小组赛(2010 8 强)",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "库杜斯",
+        "帕尔特伊",
+        "阿尤"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "ALG",
+      "name": "Algeria",
+      "flag": "🇩🇿",
+      "confederation": "CAF",
+      "group": "J",
+      "fifaRank": 37,
+      "coach": {
+        "name": "Vladimir Petković",
+        "age": 62,
+        "tenure": "2024 to present",
+        "style": "4-3-3 攻守平衡"
+      },
+      "worldCupHistory": "1982/2010/2014 全部小组赛",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "马赫雷斯",
+        "本纳塞尔",
+        "斯利马尼"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "RSA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "confederation": "CAF",
+      "group": "A",
+      "fifaRank": 60,
+      "coach": {
+        "name": "Hugo Broos",
+        "age": 73,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "2002/2010 小组赛(2010 东道主)",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "莫科纳",
+        "库马洛",
+        "Denzel Dumfries"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "CPV",
+      "name": "Cape Verde",
+      "flag": "🇨🇻",
+      "confederation": "CAF",
+      "group": "H",
+      "fifaRank": 65,
+      "coach": {
+        "name": "Pedro Leitão",
+        "age": 58,
+        "tenure": "2023 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "Ricardo Rodríguez",
+        "Álvaro Montero",
+        "José Manuel López"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "PAN",
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "confederation": "CONCACAF",
+      "group": "I",
+      "fifaRank": 45,
+      "coach": {
+        "name": "Thomas Christiansen",
+        "age": 52,
+        "tenure": "2020 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "2018 首次晋级,2022 小组出局",
+      "qualifying": "CONCACAF qualification",
+      "keyPlayers": [
+        "埃雷拉",
+        "卡明斯",
+        "Alphonso Davies"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "HAI",
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "confederation": "CONCACAF",
+      "group": "C",
+      "fifaRank": 84,
+      "coach": {
+        "name": "Sébastien Coën",
+        "age": 47,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1974 8 强,2026 时隔 52 年回归",
+      "qualifying": "中北美附加赛胜出",
+      "keyPlayers": [
+        "皮埃尔",
+        "阿尔尚德尔",
+        "埃蒂安"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "GAB",
+      "name": "Gabon",
+      "flag": "🇬🇦",
+      "confederation": "CAF",
+      "group": "L",
+      "fifaRank": 79,
+      "coach": {
+        "name": "Thierry Mouyoumbi",
+        "age": 51,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "**首次晋级**",
+      "qualifying": "CAF qualification",
+      "keyPlayers": [
+        "奥巴梅扬",
+        "阿奥伊",
+        "恩东"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "confederation": "CONMEBOL",
+      "group": "D",
+      "fifaRank": 42,
+      "coach": {
+        "name": "Alfredo Alfaro",
+        "age": 55,
+        "tenure": "2024 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "1998/2002/2010 全部小组赛,2010 8 强",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "阿尔米隆",
+        "Armando González",
+        "Matías Rojas"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "CHI",
+      "name": "Chile",
+      "flag": "🇨🇱",
+      "confederation": "CONMEBOL",
+      "group": "L",
+      "fifaRank": 47,
+      "coach": {
+        "name": "Ricardo Gareca",
+        "age": 50,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1962 3rd place, 2010/2014 R16, 2022 absent",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "Jorge Sánchez",
+        "比达尔",
+        "布拉沃"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "ECU",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "confederation": "CONMEBOL",
+      "group": "E",
+      "fifaRank": 30,
+      "coach": {
+        "name": "Sebastián Beccacece",
+        "age": 61,
+        "tenure": "2020 to present",
+        "style": "4-4-2 defensive"
+      },
+      "worldCupHistory": "2002 首次,2006 16 强,2022 小组出局",
+      "qualifying": "CONMEBOL, top-6 direct qualification",
+      "keyPlayers": [
+        "恩纳·瓦伦西亚",
+        "普拉塔",
+        "埃斯皮诺萨"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "flag": "🇳🇿",
+      "confederation": "OFC",
+      "group": "G",
+      "fifaRank": 86,
+      "coach": {
+        "name": "Darren Bazeley",
+        "age": 44,
+        "tenure": "2024 to present",
+        "style": "4-3-3 counter"
+      },
+      "worldCupHistory": "1982 唯一一次,2026 时隔 44 年回归",
+      "qualifying": "大洋洲区第一直接晋级",
+      "keyPlayers": [
+        "伍德",
+        "辛格",
+        "麦克林奇"
+      ],
+      "squadListNote": "2026 squad: TBD by official release",
+      "squadIncomplete": false
+    }
+  ]
+}

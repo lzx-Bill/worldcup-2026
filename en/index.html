@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 FIFA World Cup · Live Coverage</title>
+  <meta name="description" content="2026 FIFA World Cup showcase: 48 teams, 12 groups, standings, 16 host cities, live schedule, team profiles, title favorites, China team status, tournament history, ticketing & broadcast." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link rel="stylesheet" href="../styles/custom.css" />
+</head>
+<body class="bg-mesh">
+
+  <!-- ============ Language switcher (top-right) ============ -->
+  <a href="../index.html" class="lang-switch" aria-label="Switch to Chinese">
+    <span class="lang-flag">🇨🇳</span><span class="lang-text">中文</span>
+  </a>
+
+  <!-- ============ Side nav (persistent) ============ -->
+  <nav class="side-nav" id="sideNav" aria-label="Page navigation">
+    <div class="nav-label">Nav</div>
+    <a href="#top" data-target="top"><span class="nav-icon">🏠</span><span class="nav-text">Top</span></a>
+    <a href="#stats" data-target="stats"><span class="nav-icon">📊</span><span class="nav-text">Stats</span></a>
+    <a href="#format" data-target="format"><span class="nav-icon">📐</span><span class="nav-text">Format</span></a>
+    <a href="#groups" data-target="groups"><span class="nav-icon">🅰️</span><span class="nav-text">Groups</span></a>
+    <a href="#standings" data-target="standings"><span class="nav-icon">🏆</span><span class="nav-text">Standings</span></a>
+    <a href="#favorites" data-target="favorites"><span class="nav-icon">⭐</span><span class="nav-text">Favorites</span></a>
+    <a href="#matches" data-target="matches"><span class="nav-icon">⚽</span><span class="nav-text">Matches</span></a>
+    <a href="#cities" data-target="cities"><span class="nav-icon">🌆</span><span class="nav-text">Cities</span></a>
+    <a href="#teams" data-target="teams"><span class="nav-icon">👕</span><span class="nav-text">Teams</span></a>
+    <a href="#team-detail" data-target="team-detail"><span class="nav-icon">📋</span><span class="nav-text">Profiles</span></a>
+    <a href="#china" data-target="china"><span class="nav-icon">🇨🇳</span><span class="nav-text">China</span></a>
+    <a href="#history" data-target="history"><span class="nav-icon">📜</span><span class="nav-text">History</span></a>
+    <a href="#tickets" data-target="tickets"><span class="nav-icon">🎫</span><span class="nav-text">Tickets</span></a>
+    <a href="#travel" data-target="travel"><span class="nav-icon">✈️</span><span class="nav-text">Travel</span></a>
+  </nav>
+
+  <a id="top"></a>
+
+  <!-- ============ Hero ============ -->
+  <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="flag-orbit" style="top: 15%; left: 8%; animation-delay: 0s;">🇺🇸</div>
+    <div class="flag-orbit" style="top: 20%; right: 12%; animation-delay: 1.5s;">🇨🇦</div>
+    <div class="flag-orbit" style="bottom: 22%; left: 15%; animation-delay: 3s;">🇲🇽</div>
+    <div class="flag-orbit" style="bottom: 18%; right: 8%; animation-delay: 4.5s;">🏆</div>
+    <div class="flag-orbit" style="top: 45%; right: 30%; animation-delay: 6s; font-size: 2.5rem;">⚽</div>
+
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <div class="status-badge mb-6" id="stageBadge">
+        <span class="pulse"></span>
+        <span id="stageBadgeText">Loading…</span>
+      </div>
+      <h1 class="hero-title text-6xl md:text-8xl mb-6" id="heroTitle">
+        2026<br />World Cup
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-300 mb-3">
+        FIFA World Cup · 23rd Edition · First-Ever Tri-Nation · First 48 Teams
+      </p>
+      <p class="text-gray-400 text-lg mb-10" id="heroDates">Loading…</p>
+
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="#matches" class="px-8 py-3 bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 font-bold rounded-full hover:scale-105 transition shadow-lg">View Live Matches</a>
+        <a href="#favorites" class="px-8 py-3 border border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition">Title Favorites</a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-gray-500 text-sm animate-bounce">
+      ↓ Scroll down
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ============ Key stats ============ -->
+    <section id="stats" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        Tournament <span class="text-yellow-400">Numbers</span>
+      </h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+          <div class="stat-number" id="statMatches">104</div>
+          <div class="stat-label">Matches</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-number" id="statTeams">48</div>
+          <div class="stat-label">Teams</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-number" id="statCities">16</div>
+          <div class="stat-label">Host Cities</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-number" id="statDays">39</div>
+          <div class="stat-label">Days</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Format ============ -->
+    <section id="format" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        How the <span class="text-yellow-400">Format Works</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        48 teams → 12 groups → top 32 → Round of 16 → QF → SF → Final, over 39 days
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-3 mb-10" id="formatStages">
+        <!-- rendered by JS -->
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="0">
+          <h4>📋 Group Stage Rules</h4>
+          <ul>
+            <li>12 groups × 4 teams, single round-robin</li>
+            <li>Win 3 pts · Draw 1 pt · Loss 0 pt</li>
+            <li>Tiebreakers: goal difference → goals scored → head-to-head</li>
+            <li>72 matches total, runs 12 days</li>
+          </ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🚪 Qualification</h4>
+          <ul>
+            <li>Top 2 per group advance directly (24 teams)</li>
+            <li>8 best 3rd-placed teams also advance</li>
+            <li>32 teams enter the knockout stage</li>
+            <li>16 more slots than the 32-team era</li>
+          </ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="200">
+          <h4>⚔ Knockout Stage</h4>
+          <ul>
+            <li>Round of 32 → R16 (single match, 90 min)</li>
+            <li>Draws go to 30-min extra time, then penalties</li>
+            <li>5 rounds from R16 to the Final</li>
+            <li>Champion plays 8 games (was 7)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12 Groups ============ -->
+    <section id="groups" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        12 <span class="text-yellow-400">Groups</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        Groups A through L — 48 teams in their slots
+      </p>
+      <div id="groupsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ============ Standings ============ -->
+    <section id="standings" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        Group <span class="text-yellow-400">Standings</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        Started groups · sorted by points · live sync
+      </p>
+      <div id="standingsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ============ Favorites ============ -->
+    <section id="favorites" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        Title <span class="text-yellow-400">Favorites</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        Top 6 by bookmaker odds + key stars
+      </p>
+      <div id="favoritesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ============ Matches ============ -->
+    <section id="matches" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+        <h2 class="text-3xl md:text-4xl font-bold" data-aos="fade-right">
+          Live <span class="text-yellow-400">Matches</span>
+        </h2>
+        <div class="text-sm text-gray-500" data-aos="fade-left">
+          <span id="lastUpdate">Loading…</span>
+          <span class="ml-3">· Auto-refresh every 30 s</span>
+        </div>
+      </div>
+      <p class="text-gray-400 mb-10" data-aos="fade-up">
+        Match data is loaded from <code class="text-yellow-400 bg-gray-800 px-2 py-0.5 rounded text-sm">data/matches.json</code>. Edit the file to update scores.
+      </p>
+
+      <h3 class="text-xl font-bold mb-4 text-red-400 flex items-center gap-2" data-aos="fade-up">
+        <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>Live Now
+      </h3>
+      <div id="liveMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+        <p class="text-gray-500 text-sm">No matches currently live</p>
+      </div>
+
+      <h3 class="text-xl font-bold mb-4 text-blue-400" data-aos="fade-up">Upcoming</h3>
+      <div id="upcomingMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+        <p class="text-gray-500 text-sm">Loading…</p>
+      </div>
+
+      <h3 class="text-xl font-bold mb-4 text-gray-400" data-aos="fade-up">Finished</h3>
+      <div id="finishedMatches" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <p class="text-gray-500 text-sm">Loading…</p>
+      </div>
+    </section>
+
+    <!-- ============ 16 Cities ============ -->
+    <section id="cities" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        16 Host <span class="text-yellow-400">Cities</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        11 USA + 3 Mexico + 2 Canada · 4 time zones · 104 matches
+      </p>
+      <div id="citiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ============ 48 Teams overview ============ -->
+    <section id="teams" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        48 Teams <span class="text-yellow-400">Overview</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        Grouped by confederation · ⭐ = title favorite · number = FIFA rank
+      </p>
+      <div id="confederations"></div>
+    </section>
+
+    <!-- ============ Team Profiles ============ -->
+    <section id="team-detail" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        48 Teams <span class="text-yellow-400">Profile</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-4" data-aos="fade-up" data-aos-delay="100">
+        Click any team card → open profile (26-man squad, coach, qualifying path)
+      </p>
+
+      <div class="disclaimer-bar" data-aos="fade-up" data-aos-delay="200">
+        <span class="disclaimer-icon">⚠️</span>
+        <div>
+          <strong>Information subject to official FIFA announcements</strong> · Player data is based on official 26-man rosters published May–June 2026 (the 2026 rule). 18 top teams have been verified with full squads; the remaining 30 teams carry basic info (group / coach / qualifying path) only — their squad fields will be added once FIFA publishes them.
+        </div>
+      </div>
+
+      <div class="text-center my-6 text-sm text-gray-400" data-aos="fade-up">
+        📌 Top teams pinned first · ⭐ = title favorite · click into <code class="text-yellow-400 bg-gray-800 px-2 py-0.5 rounded">team.html?code=BRA</code> profile
+      </div>
+
+      <div id="teamsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ============ China ============ -->
+    <section id="china" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        China · <span class="text-gray-400">Did Not Qualify</span>
+      </h2>
+      <div class="china-card" data-aos="fade-up">
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <div class="china-stat" id="chinaConsecutive">6</div>
+            <div class="china-stat-label">Tournaments missed in a row</div>
+          </div>
+          <div>
+            <div class="china-stat">24</div>
+            <div class="china-stat-label">Years since 2002 (Korea/Japan)</div>
+          </div>
+          <div>
+            <div class="china-stat" id="chinaGroup">18-team Group C</div>
+            <div class="china-stat-label" id="chinaStanding">5th/6th · Eliminated early</div>
+          </div>
+        </div>
+        <p class="relative z-10 mt-6 text-white/90 leading-relaxed max-w-3xl" id="chinaSummary">Loading…</p>
+
+        <div class="relative z-10 mt-6">
+          <h4 class="font-bold text-yellow-300 mb-3">Key Matches Reviewed</h4>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3" id="chinaKeyMatches"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ History ============ -->
+    <section id="history" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        World Cup <span class="text-yellow-400">History &amp; Records</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        22 editions since 1930 · Brazil leads with 5 titles
+      </p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+        <div class="tip-card" data-aos="fade-up">
+          <h4>🏆 Recent Champions (last 6 editions)</h4>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm mt-2">
+              <thead><tr class="text-gray-400 text-left">
+                <th class="py-1">Year</th><th>Host</th><th>Champion</th><th>Runner-up</th>
+              </tr></thead>
+              <tbody id="historyTrophies"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>🥇 Titles by Country</h4>
+          <div class="space-y-2 mt-2" id="historyMostTitles"></div>
+        </div>
+      </div>
+
+      <div class="tip-card" data-aos="fade-up">
+        <h4>🌟 Records Set in 2026</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-2" id="historyRecords"></div>
+      </div>
+    </section>
+
+    <!-- ============ Tickets & Broadcast ============ -->
+    <section id="tickets" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4" data-aos="fade-up">
+        Tickets &amp; <span class="text-yellow-400">Broadcast</span>
+      </h2>
+      <p class="text-center text-gray-400 mb-12" data-aos="fade-up" data-aos-delay="100">
+        Ticketing phases · price ranges · global broadcast partners
+      </p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="tip-card" data-aos="fade-up">
+          <h4>🎫 Ticketing Phases</h4>
+          <div class="space-y-2 mt-2" id="ticketPhases"></div>
+          <p class="text-xs text-gray-500 mt-3" id="ticketPriceRange"></p>
+        </div>
+
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>📺 Global Broadcast</h4>
+          <div class="space-y-2 mt-2" id="ticketBroadcast"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Travel ============ -->
+    <section id="travel" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+        Spectator <span class="text-yellow-400">Travel Tips</span>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="0">
+          <h4>🛂 Visa Policy</h4>
+          <ul id="visaList"><li>Loading…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="100">
+          <h4>💵 Currency</h4>
+          <ul id="currencyList"><li>Loading…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="200">
+          <h4>🕐 Time Zones</h4>
+          <ul><li id="tzText">Loading…</li></ul>
+        </div>
+        <div class="tip-card" data-aos="fade-up" data-aos-delay="300">
+          <h4>🗣 Language</h4>
+          <ul id="langList"><li>Loading…</li></ul>
+        </div>
+        <div class="tip-card md:col-span-2" data-aos="fade-up" data-aos-delay="400">
+          <h4>⚠ Tips</h4>
+          <ul id="tipsList"><li>Loading…</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <div>Sources: <span id="sourceList">FIFA, ESPN, Xinhua, CCTV, China Daily</span></div>
+        <div class="mt-1">Non-commercial fan project · For educational and personal use only</div>
+      </div>
+      <div class="data-refresh">
+        <span class="dot"></span>
+        <span>Auto-refresh every 30 s · Live schedule sync</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>window.LANG = 'en'; window.DATA_BASE = './data';</script>
+  <script src="../scripts/app.js?v=en1"></script>
+</body>
+</html>
